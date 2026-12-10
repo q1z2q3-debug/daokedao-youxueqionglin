@@ -11,7 +11,7 @@ from dui_paint import (cloud, sun, sun_clear, mountain_layers, mountain_steep, s
                        wind_reed, w_dog_cow, w_dipper_sun, moon_allnight, halberd_sun,
                        w_cloud_star_water, w_wind_rain_bell, tiger, jade_bi, gorge_water,
                        red_door, bridge, ox_gorge, deer_marsh, qingluo_dai, w_pass_water, w_wall_pass,
-                       yuanliang_zhai, chu_guan, w_mount_river, gate)
+                       yuanliang_zhai, chu_guan, w_mount_river, gate, w_wind_water, incense_burner, east_mountain)
 
 
 def person(d, box):
@@ -80,5 +80,29 @@ BANDS = {
          cell(mountain_layers, w_mount_river), "东岳泰山，西岳华山，南岳衡山，北岳恒山，中岳嵩山，此为天下之五岳；饶州之鄱阳，岳州之青草，润州之丹阳，鄂州之洞庭，苏州之太湖，此为天下之五湖。"),
         (cell(w_wall_pass, qingluo_dai), "金城汤池，谓城池之巩固；砺山带河，乃封建之誓盟。",
          cell(red_door, yuanliang_zhai), "帝都曰京师，故乡曰梓里。"),
+    ]),
+    8: ("蓬莱弱水", "卷一", "课", [
+        (cell(gorge_water, mountain_steep), "蓬莱弱水，惟飞仙可渡；方壶员峤，乃仙子所居。",
+         cell(w_mount_river, sun_clear), "沧海桑田，谓世事之多变；河清海晏，兆天下之升平。"),
+        (cell(w_wind_water, incense_burner), "水神曰冯夷，又曰阳侯；火神曰祝融，又曰回禄。",
+         cell(moon_water, stream_curves), "海神曰海若，海眼曰尾闾。"),
+        (cell(moon_water, w_mount_river), "望人包容，曰海涵；谢人恩泽，曰河润。",
+         cell(stream_curves, person), "无系累者，曰江湖散人；负豪气者，曰湖海之士。"),
+    ]),
+    9: ("中流砥柱", "卷一", "课", [
+        (cell(yuanliang_zhai, mountain_steep), "问舍求田，原无大志；掀天揭地，方是奇才。",
+         cell(wind_sweep, ox_gorge), "凭空起事，谓之平地风波；独立不移，谓之中流砥柱。"),
+        (cell(gorge_water, w_pass_water), "黑子弹丸，漫言至小之邑；咽喉右臂，皆言要害之区。",
+         cell(yuanliang_zhai, chu_guan), "独立难持，曰一木焉能支大厦；英雄自恃，曰丸泥亦可封函关。"),
+        (cell(sun_clear, mountain_layers), "事先败而后成，曰失之东隅，收之桑榆；事将成而终止，曰为山九仞，功亏一篑。",
+         cell(moon_water, birds_far), "以蠡测海，喻人之见小；精卫衔石，比人之徒劳。"),
+    ]),
+    10: ("跋涉康庄", "卷一", "课", [
+        (cell(mountain_layers, bridge), "跋涉谓行路艰难，康庄谓道路平坦。",
+         cell(mountain_steep, deer_marsh), "硗地曰不毛之地，美田曰膏腴之田。"),
+        (cell(mountain_layers, w_pass_water), "得物无所用，曰如获石田；为学已大成，曰诞登道岸。",
+         cell(stream_curves, qingluo_dai), "淄渑之滋味可辨，泾渭之清浊当分。"),
+        (cell(stream_curves, east_mountain), "泌水乐饥，隐居不仕；东山高卧，谢职求安。",
+         cell(qingluo_dai, mountain_steep), "圣人出则黄河清，太守廉则越石见。"),
     ]),
 }
