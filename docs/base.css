@@ -33,10 +33,15 @@ rt{font-size:.36em;color:var(--ink2);letter-spacing:0;font-family:“Helvetica N
 .steps li{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;margin:8px 0;
  background:#f4f1e6;border-left:3px solid var(--kid);font-size:15.5px}
 .steps li b{flex:0 0 2.4em;color:var(--kid);letter-spacing:.1em}
-.zirow{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
-.zibox{flex:1;min-width:96px;text-align:center;background:#f4f1e6;padding:12px 8px;border-radius:2px}
-.zibox .z{font-size:44px;line-height:1.2;letter-spacing:.04em;display:block}
-.zibox .s{font-size:12.5px;color:var(--ink2);letter-spacing:.04em}
+.zirow{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+.zibox{flex:1 1 30%;min-width:104px;text-align:center;background:#f4f1e6;padding:12px 6px 10px;border-radius:2px}
+.tian{position:relative;width:82px;height:82px;margin:0 auto;background:#fffdf7;border:1.5px solid #c9bfa9}
+.tian .th{position:absolute;left:0;right:0;top:50%;border-top:1px dashed #cbbfa7}
+.tian .tv{position:absolute;top:0;bottom:0;left:50%;border-left:1px dashed #cbbfa7}
+.tian .z{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+ font-size:48px;line-height:1;color:var(--ink)}
+.zibox .p{display:block;margin-top:9px;font-size:14.5px;letter-spacing:.08em;color:var(--red)}
+.zibox .s{display:block;margin-top:5px;font-size:12.5px;line-height:1.65;color:var(--ink2);text-align:left}
 .draw{margin-top:22px;border:1px dashed #c9bfa9;height:150px;display:flex;align-items:center;justify-content:center;
  color:#a99f8b;font-size:13px;letter-spacing:.14em}
 /* 家长版 */

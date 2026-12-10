@@ -190,9 +190,10 @@ def lesson_page(d, svg):
     what = "\n".join(f"  <p>{p}</p>" for p in d["kid"]["what"])
     steps = "\n".join(f'    <li><b>{a}</b>{b}</li>' for a, b in d["kid"]["steps"])
     zis = "\n".join(
-        (f'    <div class="zibox"><span class="z">{z[0]}</span><span class="p">{z[1]}</span><span class="s">{z[2]}</span></div>'
+        (f'    <div class="zibox"><div class="tian"><i class="th"></i><i class="tv"></i><span class="z">{z[0]}</span></div>'
+         f'<span class="p">{z[1]}</span><span class="s">{z[2]}</span></div>'
          if len(z) == 3 else
-         f'    <div class="zibox"><span class="z">{z[0]}</span><span class="s">{z[1]}</span></div>')
+         f'    <div class="zibox"><div class="tian"><i class="th"></i><i class="tv"></i><span class="z">{z[0]}</span></div></div>')
         for z in d["kid"]["zi"])
     why = "\n".join(f"  <p>{p}</p>" for p in d["par"]["why"])
     struct = "\n".join(
