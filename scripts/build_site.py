@@ -386,7 +386,7 @@ def index_page(lessons):
              if o["no"] in done else
              f'<span class="seg todo">{o["tag"]}<i>{o["no"]:03d}</i></span>')
             for o in items)
-        blocks.append(f'  <div class="sec"><h2>{vol}（{len(items)} 课 · 三十三类之「{items[0]["sec"]}」起）</h2>\n'
+        blocks.append(f'  <div class="sec"><h2>{vol}（{len(items)} 课 · {items[0]["sec"]}{"至"+items[-1]["sec"] if items[-1]["sec"]!=items[0]["sec"] else ""}）</h2>\n'
                       f'  <div class="yunlist">\n<div class="yunrow"><span class="segs">{cells}</span></div>\n  </div></div>')
     total = len(OUTLINE)
     html = f"""{HEAD.format(title="润泽说 道可道之幼学琼林 · 蒙学读本",
