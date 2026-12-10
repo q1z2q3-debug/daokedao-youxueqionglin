@@ -3,15 +3,15 @@
 
 BANDS = {no: (课名, 卷, "课", [(左具, 句, 右具, 句), ×3])}
 """
-from dui_paint import (cloud, sun, sun_clear, mountain_layers, mountain_steep,
-                       stream_curves, birds_far, moon_water, figure,
-                       rain_sky, rainbow, duo, flash_light, chrys_frost,
-                       thunder_cloud, cart, w_moon_stars, sun_crow,
-                       star_north, stars_east, w_cloud_rise, rain,
-                       dog_sit, w_ox, rabbit, ice_floes,
-                       w_snow_bamboo, w_snow_thaw, wind_sweep, wind_reed, w_dog_cow, w_dipper_sun,
-                       moon_allnight, halberd_sun, w_cloud_star_water,
-                       w_wind_rain_bell)
+from dui_paint import (cloud, sun, sun_clear, mountain_layers, mountain_steep, stream_curves,
+                       birds_far, moon_water, figure, rain_sky, rainbow, duo,
+                       flash_light, chrys_frost, thunder_cloud, cart, w_moon_stars,
+                       sun_crow, star_north, stars_east, w_cloud_rise, rain, dog_sit,
+                       w_ox, rabbit, ice_floes, w_snow_bamboo, w_snow_thaw, wind_sweep,
+                       wind_reed, w_dog_cow, w_dipper_sun, moon_allnight, halberd_sun,
+                       w_cloud_star_water, w_wind_rain_bell, tiger, jade_bi, gorge_water,
+                       red_door, bridge, ox_gorge, deer_marsh, qingluo_dai, w_pass_water, w_wall_pass,
+                       yuanliang_zhai, chu_guan, w_mount_river, gate)
 
 
 def person(d, box):
@@ -54,5 +54,31 @@ BANDS = {
          cell(w_snow_thaw, sun_clear), "感救死之恩，曰再造；诵再生之德，曰二天。"),
         (cell(ice_floes, mountain_layers), "势易尽者若冰山，事相悬者如天壤。",
          cell(stars_east, thunder_cloud), "晨星谓贤人廖落，雷同谓言语相符。"),
+    ]),
+    5: ("杞人忧天", "卷一", "课", [
+        (cell(person, sun_crow), "心多过虑，何异杞人忧天；事不量力，不殊夸父追日。",
+         cell(sun_clear, w_snow_thaw), "如夏日之可畏，是谓赵盾；如冬日之可爱，是谓赵衰。"),
+        (cell(gate, chrys_frost), "齐妇含冤，三年不雨；邹衍下狱，六月飞霜。",
+         cell(star_north, sun), "父仇不共戴天，子道须当爱日。"),
+        (cell(sun_clear, stars_east), "盛世黎民，嬉游于光天化日之下；太平天子，上召夫景星庆云之祥。",
+         cell(rain, rainbow), "夏时大禹在位，上天雨金；春秋孝经既成，赤虹化玉。"),
+        (cell(wind_sweep, tiger), "箕好风，毕好雨，比庶人愿欲不同；风从虎，云从龙，比君臣会合不偶。",
+         cell(rain, sun_clear), "雨旸时若，系是休徵；天地交泰，称斯盛世。"),
+    ]),
+    6: ("黄帝画野", "卷一", "课", [
+        (cell(w_wall_pass, gorge_water), "黄帝画野，始分都邑；夏禹治水，初奠山川。",
+         cell(mountain_layers, red_door), "宇宙之江山不改，古今之称谓各殊。"),
+        (cell(chu_guan, bridge), "北京原属幽燕，金台是其异号；南京原为建业，金陵又是别名。",
+         cell(stream_curves, w_mount_river), "浙江是武林之区，原为越国；江西是豫章之地，又曰吴皋。"),
+        (cell(w_mount_river, ox_gorge), "福建省属闽中，湖广地名三楚。",
+         cell(mountain_steep, w_pass_water), "东鲁西鲁，即山东山西之分；东粤西粤，乃广东广西之域。"),
+    ]),
+    7: ("五岳五湖", "卷一", "课", [
+        (cell(gorge_water, w_wall_pass), "河南在华夏之中，故曰中州；陕西即长安之地，原为秦境。",
+         cell(ox_gorge, deer_marsh), "四川为西蜀，云南为古滇。"),
+        (cell(mountain_steep, stream_curves), "贵州省近蛮方，自古名为黔地。",
+         cell(mountain_layers, w_mount_river), "东岳泰山，西岳华山，南岳衡山，北岳恒山，中岳嵩山，此为天下之五岳；饶州之鄱阳，岳州之青草，润州之丹阳，鄂州之洞庭，苏州之太湖，此为天下之五湖。"),
+        (cell(w_wall_pass, qingluo_dai), "金城汤池，谓城池之巩固；砺山带河，乃封建之誓盟。",
+         cell(red_door, yuanliang_zhai), "帝都曰京师，故乡曰梓里。"),
     ]),
 }

@@ -957,17 +957,21 @@ def build(no, title, yun, seg, bands, out):
     # 题头
     f1, f2, f3 = font(52), font(26), font(24)
     d.text((90, 96), title, font=f1, fill=INK + (240,))
-    d.text((92, 168), f"{yun} · 六句一课　明 · 程登吉《幼学琼林》", font=f2, fill=INK2 + (235,))
+    nrow = len(bands)
+    cn_d = "〇一二三四五六七八九十"
+    cap = (cn_d[nrow * 2] if nrow * 2 <= 10 else str(nrow * 2)) + "句一课"
+    d.text((92, 168), f"{yun} · {cap}　明 · 程登吉《幼学琼林》", font=f2, fill=INK2 + (235,))
     d.text((W - 210, 104), f"{no:03d}", font=font(64), fill=(170, 160, 140, 200))
     seal(d, W - 150, 196, 66, "文")
     y = 300
+    h = 400 if nrow <= 3 else 1200 // nrow
     for (lf, ll, rf, rl) in bands:
-        draw_band(d, y, lf, ll, rf, rl)
-        y += 400
+        draw_band(d, y, lf, ll, rf, rl, h=h)
+        y += h
     # 题款
     d.line([(120, 1596), (W - 120, 1596)], fill=(190, 182, 162, 160), width=1)
     d.text((120, 1616), "润泽说 道可道之幼学琼林", font=f2, fill=INK2 + (235,))
-    d.text((120, 1652), "六句一课；左为上句，右为下句，中缝即一对。", font=f3, fill=(140, 132, 116, 220))
+    d.text((120, 1652), f"{cap}；左为上句，右为下句，中缝即一对。", font=f3, fill=(140, 132, 116, 220))
     cn = "〇一二三四五六七八九"
     lab = "".join(cn[int(c)] for c in f"{no:03d}")
     d.text((W - 260, 1652), f"第{lab}课", font=f3, fill=INK2 + (220,))
