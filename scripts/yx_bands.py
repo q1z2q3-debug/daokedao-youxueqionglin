@@ -352,3 +352,35 @@ BANDS[35] = ("燕翼贻谋", "卷二", "课", [
     (cell(padded_jacket, book_window), "和丸教子，仲郢母之贤；戏彩娱亲，老莱子之孝。",
      cell(scroll, w_cane_zheng), "毛义捧檄，为亲之存；伯俞泣杖，因母之老。"),
 ])
+
+from dui_paint import (ding, jade_bi, w_stove_lamp, cricket, w_sorghum_melon, w_birds_pair,
+                       cassia_branch, blossom, peony_butterfly, w_flute_jia, geese_pass,
+                       axe_robe, crane, curtain_pillow, grass_root, willow, jia, qin)
+
+BANDS[36] = ("倚门倚闾", "卷二", "课", [
+    (cell(red_door, mountain_steep), "慈母望子，倚门倚闾；游子思亲，陟岵陟屺。",
+     cell(child_horns, child_loose), "爱无差等，曰兄子如邻子；分有相同，曰吾翁即若翁。"),
+    (cell(jia, hall_wind), "长男为主器，令子可克家。",
+     cell(red_door, w_stove_lamp), "子光前曰充闾，子过父曰跨灶。"),
+    (cell(jade_bi, child_loose), "宁馨英畏，皆是羡人之儿；国器掌珠，悉是称人之子。",
+     cell(cricket, w_sorghum_melon), "可爱者子孙之多，若螽斯之蛰蛰；堪羡者后人之盛，如瓜瓞之绵绵。"),
+])
+
+BANDS[37] = ("玉昆金友", "卷二", "课", [
+    (cell(willow, child_loose), "天下无不是底父母，世间最难得者兄弟。",
+     cell(w_birds_pair, cassia_branch), "须贻同气之光，无伤手足之雅。"),
+    (cell(jade_bi, qin), "玉昆金友，羡兄弟之俱贤；伯埙仲篪，谓声气之相应。",
+     cell(blossom, peony_butterfly), "兄弟既翕，谓之花萼相辉；兄弟联芳，谓之棠棣竞秀。"),
+    (cell(w_birds_pair, geese_pass), "患难相顾，似鹡鸰之在原；手足分离，如雁行之折翼。",
+     cell(stele, book_window), "元芳季芳俱盛德，祖太丘称为难弟难兄；宋郊宋祁俱中元，当时人号为大宋小宋。"),
+])
+
+BANDS[38] = ("八龙三凤", "卷二", "课", [
+    (cell(peacock, crane), "荀氏兄弟，得八龙之佳誉；河东伯仲，有三凤之美名。",
+     cell(halberd_sun, child_loose), "东征破斧，周公大义灭亲；遇贼争死，赵孝以身代弟。"),
+    (cell(flame, w_sorghum_melon), "煮豆燃萁，谓其相害；斗粟尺布，讥其不容。",
+     cell(w_wall_pass, w_birds_pair), "兄弟阋墙，谓兄弟之斗狠；天生羽翼，谓兄弟之相亲。"),
+    (cell(curtain_pillow, flame), "姜家大被以同眠，宋君灼艾而分痛。",
+     cell(wutong_citrus, grass_root), "田氏分财，忽瘁庭前之荆树；夷齐让国，共采首阳之蕨薇。"),
+    (cell(cassia_branch, person), "虽曰安宁之日，不如友生；其实凡今之人，莫如兄弟。"),
+])
