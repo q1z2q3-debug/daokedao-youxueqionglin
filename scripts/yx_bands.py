@@ -1,7 +1,9 @@
 from dui_paint import (melon_fruit, two_ducks, long_robe, w_auspice, w_moon_stars, stars_east,
                        w_sunset_cloud, white_general, eyes_brows, w_snow_frost_hair,
                        w_cane_zheng, w_dipper_sun, water_clock, stele, w_dawn_dusk,
-                       grass_root, w_ink_paper, lips, rainbow, dragon, tiger,
+                       grass_root, w_ink_paper, lips, rainbow, dragon, tiger, ivory_comb, flame, coins,
+                       guest_bed, hat_robe, flag, wine_house, w_herb_bath, lotus_bud, stream_curves,
+                       hoe_man, elephant, porridge_pot, straw_sandal,
                        halberd_sun, w_pine_cypress, w_pine_cypress, star_crown, crane,
                        sun_clear, moon_west, bow, mountain_layers, empty_ladle,
                        bell, moss_step, egg_case, swallow_pin, moon_allnight,
@@ -675,4 +677,30 @@ BANDS[61] = ("重瞳骈胁", "卷二", "课", [
      cell(dragon, tiger), "文王龙颜而虎眉，汉高斗胸而隆准。"),
     (cell(head_hollow, chest_four), "孔圣之顶若芋，文王之胸四乳。",
      cell(armor, halberd_sun), "周公反握，作兴周之相；重耳骈胁，为霸晋之君。"),
+])
+BANDS[62] = ("怒发冲冠", "卷二", "课", [
+    (cell(face_side, stele), "此皆古圣之英姿，不凡之贵品。",
+     cell(ivory_comb, face_side), "至若发肤不可毁伤，曾子常以守身为大；待人须当量大，师德贵于唾面自干。"),
+    (cell(flame, coins), "谗口中伤，金可铄而骨可销；虐政诛求，敲其肤而吸其髓。",
+     cell(arm_four, face_side), "受人牵制曰掣肘，不知羞愧曰厚颜。"),
+    (cell(lips, guest_bed), "好生议论，曰摇唇鼓舌；共话衷肠，曰促膝谈心。",
+     cell(flag, flame), "怒发冲冠，蔺相如之英气勃勃；炙手可热，唐崔铉之贵势炎炎。"),
+])
+
+BANDS[63] = ("口蜜腹剑", "卷二", "课", [
+    (cell(lips, armor), "貌虽瘦而天下肥，唐玄宗之自谓；口有蜜而腹有剑，李林甫之为人。",
+     cell(armor, ivory_comb), "赵子龙一身都是胆，周灵王初生便有须。"),
+    (cell(wine_house, chest_four), "来俊臣注醋于囚鼻，法外行凶；严子陵加足于帝腹，忘其尊贵。",
+     cell(stele, arm_four), "久不屈兹膝，郭子仪尊居宰相；不为米折腰，陶渊明不拜吏胥。"),
+    (cell(face_side, lotus), "断送老头皮，杨璞得妻送之诗；新剥鸡头肉，明皇爱贵妃之乳。",
+     cell(grass_root, stream_curves), "纤指如春笋，媚眼若秋波。"),
+])
+
+BANDS[64] = ("玉楼银海", "卷二", "课", [
+    (cell(chest_four, face_side), "肩曰玉楼，眼名银海；泪曰玉箸，顶曰珠庭。",
+     cell(hoe_man, elephant), "歇担曰息肩，不服曰强项。"),
+    (cell(ivory_comb, flame), "丁谓与人拂须，何其谄也；彭乐截肠决战，不亦勇乎。",
+     cell(porridge_pot, straw_sandal), "剜肉医疮，权济目前之急；伤胸扪足，计安众士之心。"),
+    (cell(ear_three, w_herb_bath), "汉张良蹑足附耳，东方朔洗髓伐毛。",
+     cell(face_side, jade_gui), "尹维伦，契丹称为黑面大王；博尧俞，宋后称为金玉君子。"),
 ])
