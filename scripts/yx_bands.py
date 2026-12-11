@@ -322,3 +322,33 @@ BANDS[32] = ("胯下之辱", "卷一", "课", [
      cell(w_deep_shallow, w_high_low), "总之君子之身，可大可小；丈夫之志，能屈能伸。"),
     (cell(armor, book_window), "自古英雄，难以枚举；欲详将略，须读武经。"),
 ])
+
+from dui_paint import (child_horns, child_loose, cassia_branch, laurel, loom_cut,
+                       w_wasp_butterfly, magpie_nest, w_cane_zheng)
+
+BANDS[33] = ("五伦九族", "卷二", "课", [
+    (cell(book_window, scroll), "何谓五伦，君臣、父子、兄弟、夫妇、朋友；何谓九族，高、曾、祖、考、己身、子、孙、曾、玄。",
+     cell(stele, child_loose), "始祖曰鼻祖，远孙曰耳孙。"),
+    (cell(palace, child_horns), "父子创造，曰肯构肯堂；父子俱贤，曰是父是子。",
+     cell(person, hat), "祖称王父，父曰严君。"),
+    (cell(cassia_branch, laurel), "父母俱存，谓之椿萱并茂；子孙发达，谓之兰桂腾芳。",
+     cell(wutong_citrus, willow), "桥木高而仰，似父之道；梓木低而俯，如子之卑。"),
+])
+
+BANDS[34] = ("阿家阿翁", "卷二", "课", [
+    (cell(person, gate), "不痴不聋，不作阿家阿翁；得亲顺亲，方可为人为子。",
+     cell(hoe_man, w_wasp_butterfly), "盖父愆，名为干蛊；育义子，乃曰螟蛉。"),
+    (cell(child_horns, white_general), "生子当如孙仲谋，曹操羡孙权之语；生子须如李亚子，朱温叹存勖之词。",
+     cell(porridge_pot, book_window), "菽水承欢，贫士养亲之乐；义方是训，父亲教子之严。"),
+    (cell(loom_cut, stele), "绍箕裘，子承父业；恢先绪，子振家声。",
+     cell(lamp, red_door), "具庆下，父母俱存；重庆下，祖父俱在。"),
+])
+
+BANDS[35] = ("燕翼贻谋", "卷二", "课", [
+    (cell(magpie_nest, stele), "燕翼贻谋，乃称裕后之祖；克绳祖武，是称象贤之孙。",
+     cell(peacock, cassia_branch), "称人有令子，曰麟趾呈祥；称宦有贤郎，曰凤毛济美。"),
+    (cell(sword, child_loose), "弑父自立，隋杨广之天性何存；杀子媚君，齐易牙之人心何在。",
+     cell(child_horns, white_general), "分甘以娱目，王羲之弄孙自乐；问安惟点颔，郭子仪厥孙最多。"),
+    (cell(padded_jacket, book_window), "和丸教子，仲郢母之贤；戏彩娱亲，老莱子之孝。",
+     cell(scroll, w_cane_zheng), "毛义捧檄，为亲之存；伯俞泣杖，因母之老。"),
+])
