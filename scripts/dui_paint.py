@@ -882,6 +882,33 @@ BANDS = {
 }
 
 
+LABEL_MAX = 2
+
+
+def _wrap(text, d, fs, avail, max_lines):
+    """按「，；。」断句贪心折行，行数不超过 max_lines；不成则 None。"""
+    f = font(fs)
+    lines, cur = [], ""
+    for ch in text:
+        if d.textlength(cur + ch, font=f) <= avail:
+            cur += ch
+        else:
+            cut = max(cur.rfind("；"), cur.rfind("，"), cur.rfind("、"))
+            if cut > 0:
+                lines.append(cur[:cut + 1])
+                cur = cur[cut + 1:] + ch
+            else:
+                lines.append(cur)
+                cur = ch
+        if len(lines) > max_lines:
+            return None
+    if cur:
+        lines.append(cur)
+    if len(lines) > max_lines:
+        return None
+    return lines
+
+
 def panel(d, box, draw_fn, label):
     x0, y0, x1, y1 = box
     d.rectangle([x0, y0, x1, y1], fill=(249, 246, 236, 255))
@@ -902,6 +929,19 @@ def panel(d, box, draw_fn, label):
     while fs > 15 and d.textlength(label, font=font(fs)) > avail:
         fs -= 1
     f = font(fs)
+    if d.textlength(label, font=f) > avail and LABEL_MAX > 2:
+        lines = _wrap(label, d, fs, avail, LABEL_MAX)
+        while lines is None and fs > 12:
+            fs -= 1
+            f = font(fs)
+            lines = _wrap(label, d, fs, avail, LABEL_MAX)
+        if lines is None:
+            lines = _wrap(label, d, 12, avail, LABEL_MAX) or [label]
+        f = font(fs)
+        for i, ln in enumerate(lines):
+            tw = d.textlength(ln, font=f)
+            d.text((x0 + (x1 - x0 - tw) / 2, y1 + 6 + i * (fs + 4)), ln, font=f, fill=INK2 + (230,))
+        return
     if d.textlength(label, font=f) > avail:
         for cut in range(len(label) // 2, 2, -1):
             if label[cut] in "，；":
@@ -951,7 +991,14 @@ def draw_band(d, y, left_fn, left_label, right_fn, right_label, h=380):
     d.ellipse([xm - 7, y + h / 2 - 7, xm + 7, y + h / 2 + 7], fill=RED + (170,))
 
 
+LONG_NO = {53, 54, 55, 57, 59, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71,
+           72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87,
+           88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100}
+
+
 def build(no, title, yun, seg, bands, out):
+    global LABEL_MAX
+    LABEL_MAX = 3 if no in LONG_NO else 2
     img, d = paper()
     frame(d)
     # 题头

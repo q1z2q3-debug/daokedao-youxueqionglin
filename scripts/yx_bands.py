@@ -1,3 +1,9 @@
+from dui_paint import (catkin, profile, w_wall_pass, peony_butterfly, small_lotus, lotus, willow, willow_pond,
+                       w_ice_moon, porridge_pot, incense_burner, stone_chime,
+                       girl_swing, shears_hair, merge2, mock_self, w_square_rule,
+                       w_new_old, powder_rouge, wine_house, crowd_door, fan,
+                       seal_ribbon, jade_gui, cart, w_visit, tea_wine, guest_bed, armor, coins, lamp, w_ink_paper,
+                       w_horse_peng)
 # -*- coding: utf-8 -*-
 """幼学琼林「六格句图」画具分配：一课三排六格，一格一句（一句内含上下半句）。
 
@@ -529,4 +535,30 @@ BANDS[52] = ("女中丈夫", "卷二", "课", [
      cell(w_stove_lamp, red_door), "妇主中馈，烹治饮食之名；女子归宁，回家省亲之谓。"),
     (cell(scroll, w_four_books), "何谓三从，从父从夫从子；何谓四德，妇德妇言妇工妇容。",
      cell(temple_gate, flame), "周家母仪，太王有周姜，王季有太妊，文王有太姒；三代亡国，夏桀以妹喜，商纣以妲己，周幽以褒姒。"),
+])
+BANDS[53] = ("柳絮才", "卷二", "课", [
+    (cell(blossom, catkin), "兰蕙质，柳絮才，皆女人之美誉；冰雪心，柏舟操，悉孀妇之清声。",
+     cell(peony_butterfly, w_wall_pass), "女貌娇娆，谓之尤物；妇容妖媚，实可倾城。"),
+    (cell(lotus, willow_pond), "潘妃步朵朵莲花，小蛮腰纤纤杨柳。",
+     cell(w_ice_moon, porridge_pot), "张丽华发光可鉴，吴绛仙秀色可餐。"),
+    (cell(incense_burner, ice_floes), "丽娟气馥如兰，呵气结成香雾；太真泪红于血，滴时更结红冰。",
+     cell(stone_chime, girl_swing), "孟光力大，石臼可擎；飞燕身轻，掌上可舞。"),
+])
+
+BANDS[54] = ("贞淫妍丑", "卷二", "课", [
+    (merge2(shears_hair, armor), "至若缇萦上书而救父，卢氏冒刃而卫姑，此女之孝者；侃母截发以延宾，村媪杀鸡而谢客，此女之贤者；韩玖英恐贼秽而自投于秽，陈仲妻恐陨德而宁陨于崖，此女之烈者；"),
+    (merge2(w_ink_paper, coins), "王凝妻被牵，断臂投地，曹令女誓志，引刀割鼻，此女之节者；曹大家续完汉帙，徐惠妃援笔成文，此女之才者；戴女之练裳竹笥，孟光之荆钗裙布，此女之贫者；柳氏秃妃之发，郭氏绝夫之嗣，此女之妒者；贾女偷韩寿之香，齐女致袄庙之毁，此女之淫者。"),
+    (cell(mock_self, w_ice_moon), "东施效颦而可厌，无盐刻画以难堪，此女之丑者。",
+     cell(w_square_rule, w_new_old), "自古贞淫各异，人生妍丑不齐。"),
+    (cell(lamp, wine_house), "是故生菩萨，九子母，鸠盘荼，谓妇态之更变可畏；钱树子，一点红，无廉耻，谓青楼之妓女殊名。",
+     cell(crowd_door, fan), "此固不列于人群，亦可附之以博笑。"),
+])
+
+BANDS[55] = ("冰清玉润", "卷二", "课", [
+    (cell(red_door, cart), "帝女乃公侯主婚，故有公主之称；帝婿非正驾之车，乃是附马之职。",
+     cell(scroll, jade_gui), "郡主县君，皆宗女之谓；仪宾国宾，皆宗婿之称。"),
+    (cell(w_visit, tea_wine), "旧好曰通家，好亲曰懿戚。",
+     cell(w_ice_moon, mountain_steep), "冰清玉润，丈人女婿同荣；泰水泰山，岳母岳父两号。"),
+    (cell(guest_bed, w_horse_peng), "新婿曰娇客，贵婿曰乘龙。",
+     cell(hut_fence, w_four_books), "赘婚曰馆甥，贤婚曰快婚。"),
 ])
