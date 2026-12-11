@@ -312,3 +312,13 @@ BANDS[31] = ("凯旋", "卷一", "课", [
     (cell(horse, stream_curves), "苻坚自夸将广，投鞭可以断流；毛遂自荐才奇，处囊便当脱颖。",
      cell(sword, boat_wave), "羞与哙等伍，韩信降作淮阴；无面见江东，项羽羞归故里。"),
 ])
+
+from dui_paint import (straw_sandal, hen_pig, dog_sit, wutong_citrus, w_square_rule, w_deep_shallow, w_high_low)
+
+BANDS[32] = ("胯下之辱", "卷一", "课", [
+    (cell(person, straw_sandal), "韩信受胯下之辱，张良有进履之谦。",
+     cell(hen_pig, dog_sit), "卫青为牧猪之奴，樊哙为屠狗之辈。"),
+    (cell(wutong_citrus, w_square_rule), "求士莫求全，毋以二卵弃干城之将；用人如用木，毋以寸朽弃连抱之材。",
+     cell(w_deep_shallow, w_high_low), "总之君子之身，可大可小；丈夫之志，能屈能伸。"),
+    (cell(armor, book_window), "自古英雄，难以枚举；欲详将略，须读武经。"),
+])
