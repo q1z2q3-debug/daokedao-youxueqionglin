@@ -18,7 +18,8 @@ from dui_paint import (cloud, sun, sun_clear, mountain_layers, mountain_steep, s
                        flame, stele, mountain_steep, mountain_layers, sun_peak, moon_water,
                        w_flute_jia, wutong_citrus, crescent, moon_allnight, water_clock,
                        w_dawn_dusk, w_cloud_rise, sun_crow, sun, hat, w_drunk_chess, snow_door,
-                       jade_bi, palace, sword, dragon, tiger, gate,
+                       jade_bi, palace, sword, dragon, tiger, gate, scroll, hall_wind, eyes_brows, w_teeth_lips, qilin,
+                       thorn_hairpin, short_robe, tang_drum, star_north, tower, xiezhi, axe_robe, w_bell_maid, qin,
                        tea_wine, wine_house, lamp, bridge, moon_water, equinox_solstice, rain_sky,
                        hen_pig, book_window, sun_peak, boat_wave, lotus_leaf, magpie_nest,
                        crowd_door, traveler, mountain_steep, stream_curves, talisman, stele,
@@ -198,4 +199,30 @@ BANDS[19] = ("三皇五帝", "卷一", "课", [
      cell(person, stele), "官天下，乃以位让贤，家天下，是以位传子。"),
     (cell(palace, w_wall_pass), "陛下，尊称天子；殿下，尊重宗藩。",
      cell(dragon, tiger), "皇帝即位曰龙飞，人臣觐君曰虎拜。"),
+])
+
+
+BANDS[20] = ("纶音懿旨", "卷一", "课", [
+    (cell(scroll, palace), "皇帝之言，谓之纶音；皇后之命，乃称懿旨。",
+     cell(red_door, hall_wind), "椒房是皇后所居，枫宸乃人君所莅。"),
+    (cell(eyes_brows, w_teeth_lips), "天子尊崇，故称元首；臣邻辅翼，故曰股肱。",
+     cell(dragon, qilin), "龙之种，麟之角，俱誉宗藩；君之储，国之贰，首称太子。"),
+    (cell(palace, jade_bi), "帝子爰立青宫，帝印乃是玉玺。",
+     cell(stars_east, book_window), "宗室之派，演于天潢；帝胄之谱，名为玉牒。"),
+])
+
+BANDS[21] = ("前星耀彩", "卷一", "课", [
+    (cell(stars_east, mountain_steep), "前星耀彩，共祝太子以千秋；嵩岳效灵，三呼天子以万岁。",
+     cell(jade_bi, w_bell_maid), "神器大宝，皆言帝位；妃嫔媵嫱，总是宫娥。"),
+    (cell(thorn_hairpin, short_robe), "姜后脱簪而待罪，世称哲后；马后练服以鸣俭，共仰贤妃。",
+     cell(sun_peak, qin), "唐放勋德配昊天，遂动华封之三祝；汉太子恩覃少海，乃兴乐府之四歌。"),
+])
+
+BANDS[22] = ("三公三台", "卷一", "课", [
+    (cell(mountain_layers, sun_crow), "帝王有出震向离之象，大臣有补天浴日之功。",
+     cell(stars_east, star_north), "三公上应三台，郎官上应列宿。"),
+    (cell(tower, w_square_rule), "宰相位居台铉，吏部职掌铨衡。",
+     cell(book_window, w_sorghum_melon), "吏部天官大冢宰，户部地官大司徒。"),
+    (cell(incense_burner, sword), "礼部春官大宗伯，兵部夏官大司马。",
+     cell(xiezhi, axe_robe), "刑部秋官大司寇，工部冬官大司空。"),
 ])
