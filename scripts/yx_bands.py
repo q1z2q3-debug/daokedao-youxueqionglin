@@ -417,3 +417,33 @@ BANDS[41] = ("画眉举案", "卷二", "课", [
      cell(empty_ladle, moon_allnight), "可怪者买臣之妻，因贫求去，不思覆水难收；可丑者相如之妻，夤夜私奔，但识丝桐有意。"),
     (cell(book_window, hut_tower), "要知身修而后家齐，夫义自然妇顺。"),
 ])
+
+from dui_paint import (brush, alley, long_robe, child_horns, hall_wind, sword_sabre, w_gold_jade,
+                       curtain_pillow, tang_hall, bell, w_ink_paper, pine_bamboo, blossom, guest_bed, scroll, hut_fence, coins,
+                       peach_branch, ice_floes, w_bamboo_chrys, padded_jacket, snow_door,
+                       w_book_case_stove)
+
+BANDS[42] = ("兰玉子侄", "卷二", "课", [
+    (cell(long_robe, child_loose), "曰诸父，曰亚父，皆叔父之辈；曰犹子，曰比儿，俱侄儿之称。",
+     cell(brush, horse), "阿大中郎，道韫雅称叔父；吾家龙文，杨昱比美侄儿。"),
+    (cell(alley, horse), "乌衣诸郎君，江东称王谢之子弟；吾家千里驹，符坚羡苻朗为侄儿。",
+     cell(pine_bamboo, blossom), "竹林叔侄之称，兰玉子侄之誉。"),
+    (cell(child_horns, hall_wind), "存侄弃儿，悲伯道之无后；视叔犹父，羡公绰之居官。",
+     cell(hut_tower, sword_sabre), "卢迈无儿，以侄而主身之后；张范遇贼，以子而代侄之生。"),
+])
+
+BANDS[43] = ("绛帐杏坛", "卷二", "课", [
+    (cell(w_ink_paper, tang_hall), "马融设绛帐，前授生徒，后列女乐；孔子居杏坛，贤人七十，弟子三千。",
+     cell(bell, porridge_pot), "称教馆曰设帐，又曰振铎；谦教馆曰糊口，又曰舌耕。"),
+    (cell(guest_bed, scroll), "师曰西宾，师席曰函丈。",
+     cell(hut_fence, coins), "学曰家塾，学俸曰束修。"),
+    (cell(peach_branch, grass), "桃李在公门，称人弟子之多；苜蓿长阑干，奉师饮食之薄。",
+     cell(ice_floes, w_bamboo_chrys), "冰生于水而寒于水，比学生过于先生；青出于蓝而胜于蓝，谓弟子优于师傅。"),
+])
+
+BANDS[44] = ("立雪程门", "卷二", "课", [
+    (cell(w_wall_pass, padded_jacket), "未得及门，曰宫墙外望；称得秘授，曰衣钵真传。",
+     cell(stele, book_window), "人称杨震为关西夫子，世称贺循为当世儒宗。"),
+    (cell(w_ink_paper, snow_door), "负笈千里，苏章从师之殷；立雪程门，游、杨敬师之至。",
+     cell(wind_sweep, rain_sky), "弟子称师之善教，曰如坐春风之中；学业感师之造成，曰仰沾时雨之化。"),
+])
