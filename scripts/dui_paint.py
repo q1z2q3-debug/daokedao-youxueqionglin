@@ -959,14 +959,18 @@ def build(no, title, yun, seg, bands, out):
     d.text((90, 96), title, font=f1, fill=INK + (240,))
     nrow = len(bands)
     cn_d = "〇一二三四五六七八九十"
-    cap = (cn_d[nrow * 2] if nrow * 2 <= 10 else str(nrow * 2)) + "句一课"
+    ncap = sum(1 if len(b) == 2 else 2 for b in bands)
+    cap = (cn_d[ncap] if ncap <= 10 else str(ncap)) + "句一课"
     d.text((92, 168), f"{yun} · {cap}　明 · 程登吉《幼学琼林》", font=f2, fill=INK2 + (235,))
     d.text((W - 210, 104), f"{no:03d}", font=font(64), fill=(170, 160, 140, 200))
     seal(d, W - 150, 196, 66, "文")
     y = 300
     h = 400 if nrow <= 3 else 1200 // nrow
-    for (lf, ll, rf, rl) in bands:
-        draw_band(d, y, lf, ll, rf, rl, h=h)
+    for band in bands:
+        if len(band) == 2:                      # 单句一排：整幅一图
+            panel(d, (120, y, W - 120, y + h - 60), band[0], band[1])
+        else:
+            draw_band(d, y, band[0], band[1], band[2], band[3], h=h)
         y += h
     # 题款
     d.line([(120, 1596), (W - 120, 1596)], fill=(190, 182, 162, 160), width=1)

@@ -11,7 +11,14 @@ from dui_paint import (cloud, sun, sun_clear, mountain_layers, mountain_steep, s
                        wind_reed, w_dog_cow, w_dipper_sun, moon_allnight, halberd_sun,
                        w_cloud_star_water, w_wind_rain_bell, tiger, jade_bi, gorge_water,
                        red_door, bridge, ox_gorge, deer_marsh, qingluo_dai, w_pass_water, w_wall_pass,
-                       yuanliang_zhai, chu_guan, w_mount_river, gate, w_wind_water, incense_burner, east_mountain)
+                       yuanliang_zhai, chu_guan, w_mount_river, gate, w_wind_water, incense_burner, east_mountain,
+                       alley, crowd_door, stele, horse, hoe_man, ox_plow, road_end, talisman,
+                       w_lane_road_song, w_chant, w_square_rule, w_deep_shallow, willow_lane,
+                       hut_fence, sun_clear, spring_grass, red_door, bamboo, flame, stars_east, w_sorghum_melon, grass, small_lotus,
+                       tea_wine, wine_house, lamp, bridge, moon_water, equinox_solstice, rain_sky,
+                       hen_pig, book_window, sun_peak, boat_wave, lotus_leaf, magpie_nest,
+                       crowd_door, traveler, mountain_steep, stream_curves, talisman, stele,
+                       road_end, horse, cart, alley, w_new_old, blossom, palace)
 
 
 def person(d, box):
@@ -106,3 +113,32 @@ BANDS = {
          cell(qingluo_dai, mountain_steep), "圣人出则黄河清，太守廉则越石见。"),
     ]),
 }
+
+
+BANDS[11] = ("美俗仁里", "卷一", "课", [
+    (cell(willow_lane, crowd_door), "美俗曰仁里，恶俗曰互乡。",
+     cell(stele, cart), "里名胜母，曾子不入；邑号朝歌，墨翟回车。"),
+    (cell(hoe_man, ox_plow), "击壤而歌，尧帝黎民之自得；让畔而耕，文王百姓之相推。",
+     cell(road_end, stele), "费长房有缩地之方，秦始皇有鞭石之法。"),
+    (cell(stream_curves, sun_clear), "尧有九年之水患，汤有七年之旱灾。",
+     cell(w_square_rule, stream_curves), "商鞅不仁而阡陌开，夏桀无道而伊洛竭。"),
+    (cell(spring_grass, stream_curves), "道不拾遗，由在上有善政；海不扬波，知中国有圣人。",),
+])
+
+BANDS[12] = ("爆竹除旧", "卷一", "课", [
+    (cell(bamboo, talisman), "爆竹一声除旧，桃符万户更新。",
+     cell(sun_clear, person), "履端，是初一元旦；人日，是初七灵辰。"),
+    (cell(blossom, tea_wine), "元日献君以椒花颂，为祝遐龄；元日饮人以屠苏酒，可除疠疫。",
+     cell(w_new_old, spring_grass), "新岁曰王春，去年曰客岁。"),
+    (cell(lamp, bridge), "火树银花合，谓元宵灯火之辉煌；星桥铁锁开，谓元夕金吾之不禁。",
+     cell(equinox_solstice, stream_curves), "二月朔为中和节，三月三为上巳辰。"),
+])
+
+BANDS[13] = ("寒食初伏", "卷一", "课", [
+    (cell(equinox_solstice, rain_sky), "冬至百六是清明，立春五戊为春社。",
+     cell(willow_lane, sun_clear), "寒食节是清明前一日，初伏日是夏至第三庚。"),
+    (cell(w_sorghum_melon, small_lotus), "四月乃是麦秋，端午却为蒲节。",
+     cell(book_window, sun_peak), "六月六日，节名天贶；五月五日，序号天中。"),
+    (cell(boat_wave, mountain_steep), "端阳竞渡，吊屈原之溺水；重九登高，效桓景之避灾。",
+     cell(hen_pig, magpie_nest), "五戊鸡豚宴社，处处饮治聋之酒；七夕牛女渡河，家家穿乞巧之针。"),
+])
