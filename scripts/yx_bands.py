@@ -506,3 +506,27 @@ BANDS[50] = ("雁币凤占", "卷二", "课", [
     (cell(ivory_comb, scroll), "执巾栉，奉箕帚，皆女家自谦之词；娴姆训，习内则，皆男家称女之说。",
      cell(green_window, red_door), "绿窗是贫女之室，红楼是富女之居。"),
 ])
+
+from dui_paint import (fading_flower, leaves_falling, palace, magpie_nest, w_stove_lamp,
+                       armor, mountain_steep, stream_curves, silk_reel, hut_fence, mountain_layers,
+                       peach_branch, blossom, w_four_books)
+
+BANDS[51] = ("桃夭摽梅", "卷二", "课", [
+    (cell(peach_branch, blossom), "桃夭谓婚姻之及时。",
+     cell(blossom, leaves_falling), "摽梅谓婚期之已过。"),
+    (cell(stream_curves, silk_reel), "御沟题叶，于祐始得宫娥；绣幕牵丝，元振幸获美女。",
+     cell(hut_tower, gold_ring), "汉武与景帝论妇，欲将金屋贮娇；韦固与月老论婚，始知赤绳系足。"),
+    (cell(hut_fence, palace), "朱陈一村而结好，秦晋两国以联姻。",
+     cell(mountain_layers, green_window), "蓝田种玉，雍伯之缘；宝窗选婚，林甫之女。"),
+    (cell(stars_east, peacock), "架鹊桥以渡河，牛女相会；射雀屏而中目，唐高得妻。",
+     cell(red_door, scroll), "至若礼重亲迎，所以正人伦之始；诗首好逑，所以崇王化之原。"),
+])
+
+BANDS[52] = ("女中丈夫", "卷二", "课", [
+    (cell(mountain_steep, stream_curves), "男子禀乾之刚，女子配坤之顺。",
+     cell(bun_mist, armor), "贤后称女中尧舜，烈女称女中丈夫。"),
+    (cell(blossom, silk_reel), "曰闺秀，曰淑媛，皆称贤女；曰阃范，曰懿德，并美佳人。",
+     cell(w_stove_lamp, red_door), "妇主中馈，烹治饮食之名；女子归宁，回家省亲之谓。"),
+    (cell(scroll, w_four_books), "何谓三从，从父从夫从子；何谓四德，妇德妇言妇工妇容。",
+     cell(temple_gate, flame), "周家母仪，太王有周姜，王季有太妊，文王有太姒；三代亡国，夏桀以妹喜，商纣以妲己，周幽以褒姒。"),
+])
