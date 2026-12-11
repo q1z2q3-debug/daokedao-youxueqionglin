@@ -384,3 +384,36 @@ BANDS[38] = ("八龙三凤", "卷二", "课", [
      cell(wutong_citrus, grass_root), "田氏分财，忽瘁庭前之荆树；夷齐让国，共采首阳之蕨薇。"),
     (cell(cassia_branch, person), "虽曰安宁之日，不如友生；其实凡今之人，莫如兄弟。"),
 ])
+
+from dui_paint import (bun_mist, long_robe, pair_walk, gold_ring, jade_gui, hut_tower, w_birds_pair, ivory_comb, silk_reel, moon_allnight, sun_crow, white_general,
+                       tea_wine, shears_hair, qin, thorn_hairpin, eyes_brows, lamp, guest_bed,
+                       w_qin_se, debate_pair, hen_pig, porridge_pot, w_loom_screen, drum,
+                       dusty_pot, empty_ladle, w_butterflies_orioles, w_bamboo_chrys)
+
+BANDS[39] = ("孤阴不生", "卷二", "课", [
+    (cell(moon_west, sun), "孤阴则不生，独阳则不长，故天地配以阴阳；男以女为室，女以男为家，故人生偶以夫妇。",
+     cell(rain_sky, hut_tower), "阴阳和而后雨泽降，夫妇和而后家道成。"),
+    (cell(bun_mist, long_robe), "夫谓妻曰拙荆，又曰内子；妻称夫曰藁砧，又曰良人。",
+     cell(w_birds_pair, gold_ring), "贺人娶妻，曰荣偕伉俪；留物与妻，曰归遗细君。"),
+    (cell(red_door, bun_mist), "受室即是娶妻，纳宠谓人娶妾。",
+     cell(sun, stars_east), "正妻谓之嫡，众妾谓之庶。"),
+])
+
+BANDS[40] = ("结发续弦", "卷二", "课", [
+    (cell(ivory_comb, bun_mist), "称人妻曰尊夫人，称人妾曰如夫人。",
+     cell(shears_hair, silk_reel), "结发系是初婚，续弦乃是再娶。"),
+    (cell(incense_burner, lamp), "妇人重婚曰再醮，男子无偶曰鳏居。",
+     cell(w_qin_se, debate_pair), "如鼓瑟琴，夫妻好合之谓；琴瑟不调，夫妇反目之词。"),
+    (cell(sun_crow, tiger), "牝鸡司晨，比妇人之主事；河东狮吼，讥男子之畏妻。",
+     cell(white_general, porridge_pot), "杀妻求将，吴起何其忍心；蒸梨出妻，曾子善全孝道。"),
+])
+
+BANDS[41] = ("画眉举案", "卷二", "课", [
+    (cell(eyes_brows, bun_mist), "张敞为妻画眉，媚态可哂；董氏为夫封发，贞节堪夸。",
+     cell(guest_bed, hoe_man), "冀郤缺夫妻，相敬如宾；陈仲子夫妇，灌园食力。"),
+    (cell(porridge_pot, tea_wine), "不弃槽糠，宋弘回光武之语；举案齐眉，梁鸿配孟光之贤。",
+     cell(silk_reel, drum), "苏蕙织回文，乐昌分破镜，是夫妇之生离；张瞻炊臼梦，庄子鼓盆歌，是夫妇之死别。"),
+    (cell(dusty_pot, cart), "鲍宣之妻，提瓮出汲，雅得顺从之道；齐御之妻，窥御激夫，可称内助之贤。",
+     cell(empty_ladle, moon_allnight), "可怪者买臣之妻，因贫求去，不思覆水难收；可丑者相如之妻，夤夜私奔，但识丝桐有意。"),
+    (cell(book_window, hut_tower), "要知身修而后家齐，夫义自然妇顺。"),
+])
