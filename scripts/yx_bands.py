@@ -1,4 +1,8 @@
-from dui_paint import (melon_fruit, two_ducks, long_robe, w_auspice, w_pine_cypress, star_crown, crane,
+from dui_paint import (melon_fruit, two_ducks, long_robe, w_auspice, w_moon_stars, stars_east,
+                       w_sunset_cloud, white_general, eyes_brows, w_snow_frost_hair,
+                       w_cane_zheng, w_dipper_sun, water_clock, stele, w_dawn_dusk,
+                       grass_root, w_ink_paper, lips, rainbow, dragon, tiger,
+                       halberd_sun, w_pine_cypress, w_pine_cypress, star_crown, crane,
                        sun_clear, moon_west, bow, mountain_layers, empty_ladle,
                        bell, moss_step, egg_case, swallow_pin, moon_allnight,
                        w_crane_turtle, tortoise_shell, dragon_pearl, jade_gui, earthworm_brick, bear, w_two_insects, blossom, bell,
@@ -9,10 +13,70 @@ from dui_paint import (melon_fruit, two_ducks, long_robe, w_auspice, w_pine_cypr
                        seal_ribbon, jade_gui, cart, w_visit, tea_wine, guest_bed, armor, coins, lamp, w_ink_paper,
                        w_horse_peng)
 # -*- coding: utf-8 -*-
-"""幼学琼林「六格句图」画具分配：一课三排六格，一格一句（一句内含上下半句）。
 
-BANDS = {no: (课名, 卷, "课", [(左具, 句, 右具, 句), ×3])}
-"""
+"""幼学琼林「六格句图」画具分配：一课三排六格，一格一句（一句内含上下半句）。"""
+
+
+def cell(a, b):
+    return duo(a, b, split_gap=0.06)
+
+# ── 身体类专供画具（061 起）：五官、耳、臂、头、胸 ──
+import dui_paint as _D
+
+_INK, _INK2 = _D.INK, _D.INK2
+
+
+def face_side(d, box):
+    """正面五官：眉目鼻口，眼眶双瞳（重瞳之形）。"""
+    _D.ellipse(d, box, 0.50, 0.50, 0.23, 0.30, fill=(240, 231, 214), outline=_INK, w=2, a=214)
+    for cx in (0.40, 0.60):
+        _D.ellipse(d, box, cx, 0.45, 0.045, 0.028, fill=(250, 247, 238), outline=_INK, w=2, a=215)
+        _D.ellipse(d, box, cx - 0.008, 0.450, 0.012, 0.014, fill=_INK, outline=None, w=0, a=225)
+        _D.ellipse(d, box, cx + 0.010, 0.452, 0.008, 0.010, fill=_INK, outline=None, w=0, a=200)
+        _D.line(d, box, [(cx - 0.070, 0.382), (cx + 0.070, 0.378)], col=_INK, w=2, a=180)
+    _D.line(d, box, [(0.500, 0.470), (0.480, 0.560), (0.508, 0.560)], col=_INK, w=2, a=190)
+    _D.line(d, box, [(0.440, 0.640), (0.500, 0.648), (0.560, 0.640)], col=(150, 90, 80), w=2, a=200)
+
+
+def ear_three(d, box):
+    """耳有三漏：一耳三孔。"""
+    _D.line(d, box, [(0.10, 0.84), (0.90, 0.84)], col=_INK2, w=1, a=130)
+    _D.ellipse(d, box, 0.50, 0.52, 0.13, 0.19, fill=(238, 226, 208), outline=_INK, w=2, a=214)
+    _D.line(d, box, [(0.40, 0.50), (0.34, 0.44), (0.36, 0.62)], col=_INK, w=2, a=190)
+    for (u, v) in [(0.52, 0.40), (0.56, 0.50), (0.52, 0.60)]:
+        _D.ellipse(d, box, u, v, 0.018, 0.014, fill=_INK2, outline=None, w=0, a=215)
+
+
+def arm_four(d, box):
+    """臂有四肘：一臂分四节。"""
+    _D.line(d, box, [(0.10, 0.84), (0.90, 0.84)], col=_INK2, w=1, a=130)
+    _D.poly(d, box, [(0.18, 0.74), (0.30, 0.36), (0.58, 0.30), (0.80, 0.66),
+                     (0.78, 0.76), (0.52, 0.46), (0.36, 0.52), (0.28, 0.78)],
+            fill=(238, 226, 208), outline=_INK, w=2, a=212)
+    for k in range(3):
+        u = 0.30 + k * 0.14
+        _D.line(d, box, [(u, 0.40 + k * 0.02), (u + 0.05, 0.62 - k * 0.02)], col=_INK, w=1, a=165)
+
+
+def head_hollow(d, box):
+    """顶若圩：一头，头顶中央低凹（圩者，凹也）。"""
+    _D.line(d, box, [(0.10, 0.84), (0.90, 0.84)], col=_INK2, w=1, a=130)
+    _D.ellipse(d, box, 0.50, 0.56, 0.22, 0.27, fill=(238, 226, 208), outline=_INK, w=2, a=214)
+    _D.line(d, box, [(0.34, 0.365), (0.42, 0.405), (0.50, 0.435), (0.58, 0.405), (0.66, 0.365)],
+            col=_INK, w=2, a=205)
+    _D.line(d, box, [(0.42, 0.60), (0.46, 0.645), (0.54, 0.645), (0.58, 0.60)], col=_INK, w=2, a=180)
+
+
+def chest_four(d, box):
+    """胸四乳：一胸四乳。"""
+    _D.line(d, box, [(0.10, 0.84), (0.90, 0.84)], col=_INK2, w=1, a=130)
+    _D.poly(d, box, [(0.22, 0.78), (0.28, 0.34), (0.72, 0.34), (0.78, 0.78)],
+            fill=(238, 226, 208), outline=_INK, w=2, a=212)
+    for (u, v) in [(0.40, 0.48), (0.60, 0.48), (0.40, 0.64), (0.60, 0.64)]:
+        _D.ellipse(d, box, u, v, 0.022, 0.016, fill=(206, 176, 160), outline=_INK, w=1, a=205)
+
+
+
 from dui_paint import (cloud, sun, sun_clear, mountain_layers, mountain_steep, stream_curves,
                        birds_far, moon_water, figure, rain_sky, rainbow, duo,
                        flash_light, chrys_frost, thunder_cloud, cart, w_moon_stars,
@@ -36,12 +100,9 @@ from dui_paint import (cloud, sun, sun_clear, mountain_layers, mountain_steep, s
                        road_end, horse, cart, alley, w_new_old, blossom, palace)
 
 
+
 def person(d, box):
     figure(d, box, 0.52, 0.60, 1.0)
-
-
-def cell(a, b):
-    return duo(a, b, split_gap=0.06)
 
 
 BANDS = {
@@ -590,4 +651,28 @@ BANDS[58] = ("梦熊梦罴", "卷二", "课", [
      cell(jade_gui, swallow_pin), "鳞吐玉书，天生孔子之瑞；王燕投怀，梦孕张说之奇。"),
     (cell(moon_allnight, w_crane_turtle), "弗陵太子，怀胎十四月而始生；老子道君，在孕八十一年而始诞。",
      cell(tortoise_shell, dragon_pearl), "晚年得子，谓之老蚌生珠；暮岁登科，正是龙头属老。"),
+])
+BANDS[59] = ("南极星辉", "卷二", "课", [
+    (cell(w_moon_stars, stars_east), "贺男寿曰南极星辉，贺女寿曰中天婺焕。",
+     cell(w_pine_cypress, w_sunset_cloud), "松柏节操，美其寿元之耐久；桑榆晚景，自谦老景之无多。"),
+    (cell(white_general, eyes_brows), "矍铄称人康健，聩眊自谦衰颓。",
+     cell(w_snow_frost_hair, w_cane_zheng), "黄发儿齿，有寿之征；龙钟潦倒，年高之状。"),
+    (cell(w_dipper_sun, water_clock), "日月逾迈，徒自伤悲；春秋几何，问人寿算。",
+     cell(blossom, stele), "称少年曰春秋鼎盛，羡高年曰齿德俱尊。"),
+])
+
+BANDS[60] = ("齿德俱尊", "卷二", "课", [
+    (merge2(w_dawn_dusk, water_clock), "行年五十，当知四十九年之非；在世百年，那有三万六千日之乐。"),
+    (merge2(stele, w_crane_turtle), "百岁曰上寿，八十曰中寿，六十曰下寿；八十曰耋，九十曰耄，百岁曰期颐。"),
+    (merge2(w_ink_paper, w_cane_zheng), "童子十岁就外傅，十三舞勺，成童舞系；老者六十杖于乡，七十杖于国，八十杖于朝。"),
+    (merge2(grass_root, w_cane_zheng), "后生固为可畏，而高年尤是当尊。"),
+])
+
+BANDS[61] = ("重瞳骈胁", "卷二", "课", [
+    (cell(face_side, lips), "百体皆血肉之躯，五官有贵贱之别。",
+     cell(rainbow, face_side), "尧眉分八彩，舜目有重瞳。"),
+    (cell(ear_three, arm_four), "耳有三漏，大禹之奇形；臂有四肘，成汤之异体。",
+     cell(dragon, tiger), "文王龙颜而虎眉，汉高斗胸而隆准。"),
+    (cell(head_hollow, chest_four), "孔圣之顶若芋，文王之胸四乳。",
+     cell(armor, halberd_sun), "周公反握，作兴周之相；重耳骈胁，为霸晋之君。"),
 ])
