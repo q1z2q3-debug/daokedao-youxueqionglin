@@ -14,7 +14,10 @@ from dui_paint import (cloud, sun, sun_clear, mountain_layers, mountain_steep, s
                        yuanliang_zhai, chu_guan, w_mount_river, gate, w_wind_water, incense_burner, east_mountain,
                        alley, crowd_door, stele, horse, hoe_man, ox_plow, road_end, talisman,
                        w_lane_road_song, w_chant, w_square_rule, w_deep_shallow, willow_lane,
-                       hut_fence, sun_clear, spring_grass, red_door, bamboo, flame, stars_east, w_sorghum_melon, grass, small_lotus,
+                       hut_fence, sun_clear, spring_grass, red_door, bamboo, flame, stars_east, w_sorghum_melon, grass, small_lotus, moon_west, hat, incense_burner, east_mountain, bamboo,
+                       flame, stele, mountain_steep, mountain_layers, sun_peak, moon_water,
+                       w_flute_jia, wutong_citrus, crescent, moon_allnight, water_clock,
+                       w_dawn_dusk, w_cloud_rise, sun_crow, sun, hat,
                        tea_wine, wine_house, lamp, bridge, moon_water, equinox_solstice, rain_sky,
                        hen_pig, book_window, sun_peak, boat_wave, lotus_leaf, magpie_nest,
                        crowd_door, traveler, mountain_steep, stream_curves, talisman, stele,
@@ -141,4 +144,32 @@ BANDS[13] = ("寒食初伏", "卷一", "课", [
      cell(book_window, sun_peak), "六月六日，节名天贶；五月五日，序号天中。"),
     (cell(boat_wave, mountain_steep), "端阳竞渡，吊屈原之溺水；重九登高，效桓景之避灾。",
      cell(hen_pig, magpie_nest), "五戊鸡豚宴社，处处饮治聋之酒；七夕牛女渡河，家家穿乞巧之针。"),
+])
+
+
+BANDS[14] = ("中秋月朗", "卷一", "课", [
+    (cell(moon_west, wind_sweep), "中秋月朗，明皇亲游于月殿；九日风高，孟嘉帽落于龙山。",
+     cell(incense_burner, talisman), "秦人岁终祭神曰腊，故至今以十二月为腊；始皇当年御讳曰政，故至今读正月为征。"),
+    (cell(bamboo, east_mountain), "东方之神曰太皞，乘震而司春，甲乙属木，木则旺于春，其色青，故春帝曰青帝。",
+     cell(flame, sun_clear), "南方之神曰祝融，居高而司夏，丙丁属火，火则旺于夏，其色赤，故夏帝曰赤帝。"),
+    (cell(stele, mountain_steep), "西方之神曰蓐收，当兑而司秋，庚辛属金，金则旺于秋，其色白，故秋帝曰白帝。",
+     cell(ice_floes, moon_water), "北方之神曰玄冥，乘坎而司冬，壬癸属水，水则旺于冬，其色黑，故冬帝曰黑帝。"),
+])
+
+BANDS[15] = ("葭灰候气", "卷一", "课", [
+    (cell(mountain_layers, spring_grass), "中央戊己属土，其色黄，故中央帝曰黄帝。",
+     cell(sun_peak, moon_water), "夏至一阴生，是以天时渐短；冬至一阳生，是以日晷初长。"),
+    (cell(w_flute_jia, wutong_citrus), "冬至到而葭灰飞，立秋至而梧叶落。",
+     cell(crescent, moon_west), "上弦谓月圆其半，系初八、九；下弦谓月缺其半，系廿二、三。"),
+    (cell(sun_crow, moon_water), "月光都尽谓之晦，三十日之名；月光复苏谓之朔，初一日之号；月与日对谓之望，十五日之称。",
+     cell(moon_allnight, crescent), "初一是死魄，初二旁死魄，初三哉生明，十六始生魄。"),
+])
+
+BANDS[16] = ("三浣三馀", "卷一", "课", [
+    (cell(sun_clear, spring_grass), "翌日、诘朝，言皆明日；谷旦、吉旦，悉是良辰。",
+     cell(water_clock, sun_peak), "片晌即谓片时，日曛乃云日暮。"),
+    (cell(w_dawn_dusk, road_end), "畴昔曩者，俱前日之谓；黎明昧爽，皆将曙之时。",
+     cell(moon_west, book_window), "月有三浣：初旬十日为上浣，中旬十日为中浣，下旬十日为下浣；学足三馀：夜者日之馀，冬者岁之馀，雨者晴之馀。"),
+    (cell(sun, moon_west), "以术愚人，曰朝三暮四；为学求益，曰日就月将。",
+     cell(lamp, moon_allnight), "焚膏继晷，日夜辛勤；俾昼作夜，晨昏颠倒。"),
 ])
