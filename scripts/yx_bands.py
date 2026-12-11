@@ -1,4 +1,8 @@
-from dui_paint import (catkin, profile, w_wall_pass, peony_butterfly, small_lotus, lotus, willow, willow_pond,
+from dui_paint import (melon_fruit, two_ducks, long_robe, w_auspice, w_pine_cypress, star_crown, crane,
+                       sun_clear, moon_west, bow, mountain_layers, empty_ladle,
+                       bell, moss_step, egg_case, swallow_pin, moon_allnight,
+                       w_crane_turtle, tortoise_shell, dragon_pearl, jade_gui, earthworm_brick, bear, w_two_insects, blossom, bell,
+                       catkin, profile, w_wall_pass, peony_butterfly, small_lotus, lotus, willow, willow_pond,
                        w_ice_moon, porridge_pot, incense_burner, stone_chime,
                        girl_swing, shears_hair, merge2, mock_self, w_square_rule,
                        w_new_old, powder_rouge, wine_house, crowd_door, fan,
@@ -561,4 +565,29 @@ BANDS[55] = ("冰清玉润", "卷二", "课", [
      cell(w_ice_moon, mountain_steep), "冰清玉润，丈人女婿同荣；泰水泰山，岳母岳父两号。"),
     (cell(guest_bed, w_horse_peng), "新婿曰娇客，贵婿曰乘龙。",
      cell(hut_fence, w_four_books), "赘婚曰馆甥，贤婚曰快婚。"),
+])
+BANDS[56] = ("东床半子", "卷二", "课", [
+    (cell(guest_bed, scroll), "凡属东床，俱称半子。",
+     cell(red_door, hut_tower), "女子号门楣，唐贵妃有光于父母；外甥称宅相，晋魏舒期报于母家。"),
+    (cell(melon_fruit, grass), "共叙旧姻，曰原有瓜葛之亲；自谦劣戚，曰忝在霞莩之末。",
+     cell(two_ducks, long_robe), "大乔小乔，皆姨夫之号；连襟连袂，亦姨夫之称。"),
+    (merge2(grass, w_pine_cypress), "蒹葭依玉树，自谦借戚属之光；茑萝施乔松，自幸得依附之所。"),
+])
+
+BANDS[57] = ("弄璋弄瓦", "卷二", "课", [
+    (cell(w_auspice, tortoise_shell), "不凡之子，必异其生；大德之人，必得其寿。",
+     cell(sun_clear, moon_west), "称人生日，曰初度之辰；贺人逢旬，曰生申令旦。"),
+    (cell(porridge_pot, coins), "三朝洗儿，曰汤饼之会；周岁试周，曰晬盘之期。",
+     cell(bow, long_robe), "男生辰曰悬弧令旦，女生辰曰设帨佳辰。"),
+    (cell(mountain_layers, empty_ladle), "贺人生子，曰嵩岳降神；自谦生女，曰缓急非益。",
+     cell(jade_gui, earthworm_brick), "生子曰弄璋，生女曰弄瓦。"),
+])
+
+BANDS[58] = ("梦熊梦罴", "卷二", "课", [
+    (cell(bear, w_two_insects), "梦熊梦罴，男子之兆；梦虺梦蛇，女子之祥。",
+     cell(blossom, bell), "梦兰叶吉，郑文公妾生穆公之奇；英物称奇，温峤闻声知桓温之异。"),
+    (cell(moss_step, egg_case), "姜嫄生稷，履大人之迹而有娠；简狄生契，吞玄鸟之卵而叶孕。",
+     cell(jade_gui, swallow_pin), "鳞吐玉书，天生孔子之瑞；王燕投怀，梦孕张说之奇。"),
+    (cell(moon_allnight, w_crane_turtle), "弗陵太子，怀胎十四月而始生；老子道君，在孕八十一年而始诞。",
+     cell(tortoise_shell, dragon_pearl), "晚年得子，谓之老蚌生珠；暮岁登科，正是龙头属老。"),
 ])
