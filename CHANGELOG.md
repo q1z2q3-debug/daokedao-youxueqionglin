@@ -1,3 +1,10 @@
+## v0.24.0 · 2026-12-12 · 身体五至七（065–067）
+- 新增 065 土木形骸、066 獐头鼠目、067 皮里春秋。全卷已刊六十七课。
+- 音轨：065 71.2 s、066 65.0 s、067 76.9 s，各七条（报题一＋六句），峰值 −1.8／−1.8／−1.9 dB。
+- 065 句4「侏儒谓人身矮，魁梧称人貌奇」因生僻字「侏、儒」两次误录（出「佾儒」「侏偎」），拆两半各录（「侏儒谓人身矮」＋「魁梧称人貌奇」）后 concat 合为一轨，页内文字未动。
+- 066 句2 亦一次误录（「足跂曰蹲跚」），当场重录为「足跛曰蹒跚」。
+- 065 句5 画具弃 `dragon`（缩图成一弯带，不成龙），改 `w_four_books` 对 `grass`（廊庙之彦／草野之夫），以义胜形。
+- 画具调用：`mountain_layers`、`stone_chime`、`eyes_brows`、`face_side`、`lotus`、`straw_sandal`、`hoe_man`、`elephant`、`w_four_books`、`grass`、`stele`、`jade_gui`、`ear_three`、`lips`、`w_ink_paper`、`w_square_rule`、`willow_pond`、`hen_pig`、`dog_sit`、`w_teeth_lips`、`ice_floes`、`chest_four`、`mountain_steep`、`incense_burner`、`moon_allnight`、`guest_bed`、`porridge_pot`、`arm_four`。
 ## v0.23.0 · 2026-12-12 · 身体二至四（062–064）
 - 新增 062 怒发冲冠、063 口蜜腹剑、064 玉楼银海。全卷已刊六十四课。
 - 底本讹字三处已正：062「曾**于**常以守身为大」→「曾**子**常」（曾参守身，见《孝经》）；064「尹**维**伦」→「尹**继**伦」（宋将，契丹号黑面大王）；064「**博**尧俞」→「**傅**尧俞」（宋臣，号金玉君子）。改 `yx_source.py` 后重跑 `outline.py`，仍 164 课／964 句。

@@ -1,7 +1,8 @@
 from dui_paint import (melon_fruit, two_ducks, long_robe, w_auspice, w_moon_stars, stars_east,
                        w_sunset_cloud, white_general, eyes_brows, w_snow_frost_hair,
                        w_cane_zheng, w_dipper_sun, water_clock, stele, w_dawn_dusk,
-                       grass_root, w_ink_paper, lips, rainbow, dragon, tiger, ivory_comb, flame, coins,
+                       grass_root, w_ink_paper, lips, w_teeth_lips, dog_sit, w_square_rule, w_four_books,
+                       ice_floes, mountain_steep, willow_pond, hen_pig, rainbow, dragon, tiger, ivory_comb, flame, coins,
                        guest_bed, hat_robe, flag, wine_house, w_herb_bath, lotus_bud, stream_curves,
                        hoe_man, elephant, porridge_pot, straw_sandal,
                        halberd_sun, w_pine_cypress, w_pine_cypress, star_crown, crane,
@@ -703,4 +704,30 @@ BANDS[64] = ("玉楼银海", "卷二", "课", [
      cell(porridge_pot, straw_sandal), "剜肉医疮，权济目前之急；伤胸扪足，计安众士之心。"),
     (cell(ear_three, w_herb_bath), "汉张良蹑足附耳，东方朔洗髓伐毛。",
      cell(face_side, jade_gui), "尹维伦，契丹称为黑面大王；博尧俞，宋后称为金玉君子。"),
+])
+BANDS[65] = ("土木形骸", "卷二", "课", [
+    (cell(mountain_layers, stone_chime), "土木形骸，不自妆饰；铁石心肠，秉性坚刚。",
+     cell(eyes_brows, face_side), "叙会晤曰得挹芝眉，叙契阔曰久违颜范。"),
+    (cell(lotus, straw_sandal), "请女客曰奉迓金莲，邀亲友曰敢攀玉趾。",
+     cell(hoe_man, elephant), "侏儒谓人身矮，魁梧称人貌奇。"),
+    (cell(w_four_books, grass), "龙章凤姿，廊庙之彦；獐头鼠目，草野之夫。",
+     cell(face_side, stele), "恐惧过甚，曰畏首畏尾；感佩不忘，曰刻骨铭心。"),
+])
+
+BANDS[66] = ("獐头鼠目", "卷二", "课", [
+    (cell(face_side, jade_gui), "貌丑曰不扬，貌美曰冠玉。",
+     cell(straw_sandal, ear_three), "足跛曰蹒跚，耳聋曰重听。"),
+    (cell(lips, w_ink_paper), "期期艾艾，口讷之称；喋喋便便，言多之状。",
+     cell(w_square_rule, lips), "可嘉者小心翼翼，可鄙者大言不惭。"),
+    (cell(willow_pond, hen_pig), "腰细曰柳腰，身小曰鸡肋。",
+     cell(dog_sit, w_teeth_lips), "笑人齿缺，曰狗窦大开；讥人不决，曰鼠首偾事。"),
+])
+
+BANDS[67] = ("皮里春秋", "卷二", "课", [
+    (cell(lips, w_four_books), "口中雌黄，言事而多改移；皮里春秋，胸中自有褒贬。",
+     cell(w_teeth_lips, ice_floes), "唇亡齿寒，谓彼此之失依；足上首下，谓尊卑之颠倒。"),
+    (cell(eyes_brows, chest_four), "所为得意，曰吐气扬眉；待人诚心，曰推心置腹。",
+     cell(mountain_steep, incense_burner), "心荒曰灵台乱，醉倒曰玉山颓。"),
+    (cell(moon_allnight, guest_bed), "睡曰黑甜，卧曰偃息。",
+     cell(porridge_pot, arm_four), "口尚乳臭，谓世人年少无知；三折其肱，谓医士老成谙练。"),
 ])
