@@ -254,3 +254,31 @@ BANDS[25] = ("金花诰", "卷一", "课", [
     (cell(stele, horse), "府尹之禄二千石，太守之马五花骢。",
      cell(sun, xiezhi), "代天巡狩，赞称巡按；指日高升，预贺官僚。"),
 ])
+
+from dui_paint import (seal_ribbon, armor, brush, willow, fish, porridge_pot,
+                       grass_root, peacock, hound, padded_jacket, two_pheasants)
+
+BANDS[26] = ("下车解组", "卷一", "课", [
+    (cell(cart, seal_ribbon), "初到任曰下车，告致仕曰解组。",
+     cell(w_wall_pass, seal_ribbon), "藩垣屏翰，方伯犹古诸侯之国；墨绶铜章，令尹即古子男之邦。"),
+    (cell(gate, scroll), "太监掌阉门之禁令，故曰阉宦；朝臣皆缙笏于绅间，故曰缙绅。",
+     cell(sword, brush), "萧曹相汉高，曾为刀笔吏；汲黯相汉武，真是社稷臣。"),
+    (cell(willow, hut_fence), "召伯布文王之政，尝合甘棠之下，后人思其遗爱，不忍伐其树；孔明有王佐之才，尝隐草庐之中，先主慕其令名，乃三顾其庐。",
+     cell(fish, porridge_pot), "鱼头参政，鲁宗道秉性骨鲠；伴食宰相，卢怀慎居位无能。"),
+])
+
+BANDS[27] = ("黑王相公", "卷一", "课", [
+    (cell(person, armor), "王德用，人称黑王相公；赵清献，世号铁面御史。",
+     cell(grass_root, horse), "汉刘宽责民，蒲鞭示辱；项仲山洁己，饮马投钱。"),
+    (cell(peacock, hound), "李善感直言不讳，竟称鸣凤朝阳；汉张纲弹劾无私，直斥豺狼当道。",
+     cell(crowd_door, cart), "民爱邓侯之政，挽之不留；人言谢令之贪，推之不去。"),
+    (cell(padded_jacket, w_sorghum_melon), "廉范守蜀郡，民歌五裤；张堪守渔阳，麦穗两歧。",
+     cell(two_pheasants, horse), "鲁恭为中牟令，桑下有驯雉之异；郭汲为并州守，儿童有竹马之迎。"),
+])
+
+BANDS[28] = ("一路福星", "卷一", "课", [
+    (cell(star_north, incense_burner), "鲜于子骏，宁非一路福星；司马温公，真是万家生佛。",
+     cell(peacock, blossom), "鸾凤不栖枳棘，羡仇番之为主簿；河阳遍种桃花，乃潘岳之为县官。"),
+    (cell(flame, ox_plow), "刘昆宰江陵，昔日反风灭火；龚遂守渤海，令民卖刀买牛。",
+     cell(stele, person), "此皆德政可歌，是以令名攸著。"),
+])
