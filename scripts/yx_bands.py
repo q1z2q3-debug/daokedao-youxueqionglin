@@ -447,3 +447,34 @@ BANDS[44] = ("立雪程门", "卷二", "课", [
     (cell(w_ink_paper, snow_door), "负笈千里，苏章从师之殷；立雪程门，游、杨敬师之至。",
      cell(wind_sweep, rain_sky), "弟子称师之善教，曰如坐春风之中；学业感师之造成，曰仰沾时雨之化。"),
 ])
+
+from dui_paint import (guest_bed, stream_curves, armor, w_books_wine, fish, w_grasses, boatman,
+                       w_face_heart_friend, lips, star_north, mountain_layers, guan_robe,
+                       pavilion_farewell, hemp_shoe, w_wine_pot_tea_stove)
+
+BANDS[45] = ("金兰丽泽", "卷二", "课", [
+    (cell(debate_pair, guest_bed), "取善辅仁，皆资朋友；往来交际，迭为主宾。",
+     cell(blossom, stream_curves), "尔我同心，曰金兰；朋友相资，曰丽泽。"),
+    (cell(hut_tower, scroll), "东家曰东主，师傅曰西宾。",
+     cell(long_robe, armor), "父所交游，尊为父执；己所共事，谓之同袍。"),
+    (cell(w_books_wine, tea_wine), "心志相孚为莫逆，老幼相交曰忘年。",
+     cell(sword_sabre, child_horns), "刎颈交，相如与廉颇；总角好，孙策与周瑜。"),
+])
+
+BANDS[46] = ("芝兰鲍肆", "卷二", "课", [
+    (cell(hen_pig, w_grasses), "胶漆相投，陈重之与雷义；鸡黍之约，元伯之与巨卿。",
+     cell(blossom, fish), "与善人交，如入芝兰之室，久而不闻其香；与恶人交，如入鲍鱼之肆，久而不闻其臭。"),
+    (cell(w_face_heart_friend, lips), "肝胆相照，斯为腹心之友；意气不孚，谓之口头之交。",
+     cell(stars_east, ice_floes), "彼此不合，谓之参商；尔我相仇，如同冰炭。"),
+    (cell(mountain_layers, stele), "民之失德，乾糇以愆；他山之石，可以攻玉。",
+     cell(moon_west, w_cloud_rise), "落月屋梁，相思颜色；暮云春树，想望丰仪。"),
+])
+
+BANDS[47] = ("折梅寄春", "卷二", "课", [
+    (cell(guan_robe, sword_sabre), "王阳在位，贡禹弹冠以待荐；杜伯非罪，左儒宁死不徇君。",
+     cell(boatman, gate), "分首判袂，叙别之辞；拥彗扫门，迎迓之敬。"),
+    (cell(peach_branch, willow), "陆凯折梅逢驿使，聊寄江南一枝春；王维折柳赠行人，遂唱阳关三叠曲。",
+     cell(tea_wine, guest_bed), "频来无忌，乃云入慕之宾；不请自来，谓之不速之客。"),
+    (cell(w_wine_pot_tea_stove, cart), "醴酒不设，楚王戊待士之意怠；投辖于井，汉陈遵留客之心诚。",
+     cell(hemp_shoe, long_robe), "蔡邕倒屣以迎宾，周公握发而待士。"),
+])
