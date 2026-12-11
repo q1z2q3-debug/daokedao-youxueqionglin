@@ -19,7 +19,7 @@ from dui_paint import (cloud, sun, sun_clear, mountain_layers, mountain_steep, s
                        w_flute_jia, wutong_citrus, crescent, moon_allnight, water_clock,
                        w_dawn_dusk, w_cloud_rise, sun_crow, sun, hat, w_drunk_chess, snow_door,
                        jade_bi, palace, sword, dragon, tiger, gate, scroll, hall_wind, eyes_brows, w_teeth_lips, qilin,
-                       thorn_hairpin, short_robe, tang_drum, star_north, tower, xiezhi, axe_robe, w_bell_maid, qin,
+                       thorn_hairpin, short_robe, tang_drum, star_north, tower, xiezhi, axe_robe, w_bell_maid, qin, army_camp, coins, jia, peony_butterfly, envoy_boat,
                        tea_wine, wine_house, lamp, bridge, moon_water, equinox_solstice, rain_sky,
                        hen_pig, book_window, sun_peak, boat_wave, lotus_leaf, magpie_nest,
                        crowd_door, traveler, mountain_steep, stream_curves, talisman, stele,
@@ -225,4 +225,32 @@ BANDS[22] = ("三公三台", "卷一", "课", [
      cell(book_window, w_sorghum_melon), "吏部天官大冢宰，户部地官大司徒。"),
     (cell(incense_burner, sword), "礼部春官大宗伯，兵部夏官大司马。",
      cell(xiezhi, axe_robe), "刑部秋官大司寇，工部冬官大司空。"),
+])
+
+
+BANDS[23] = ("都宪中丞", "卷一", "课", [
+    (cell(xiezhi, book_window), "都宪中丞，都御史之号；内翰学士，翰林院之称。",
+     cell(envoy_boat, stele), "天使，誉称行人；司成，尊称祭酒。"),
+    (cell(hall_wind, xiezhi), "称都堂曰大抚台，称巡按曰大柱史。",
+     cell(gate, stele), "方伯、藩侯，左右布政之号；宪台、廉宪，提刑按察之称。"),
+    (cell(w_square_rule, scroll), "宗师称为大文衡，副使称为大宪副。",
+     cell(palace, tower), "郡侯、邦伯，知府名尊；郡丞、贰侯，同知誉美。"),
+])
+
+BANDS[24] = ("郡宰别驾", "卷一", "课", [
+    (cell(cart, xiezhi), "郡宰、别驾，乃称通判；司理、廌史，赞美推官。",
+     cell(horse, gate), "刺史、州牧，乃知州之两号；廌史、台谏，即知县之以称。"),
+    (cell(red_door, hoe_man), "乡宦曰乡绅，农官曰田畯。",
+     cell(scroll, army_camp), "钧座、台座，皆称仕宦；帐下、麾下，并美武官。"),
+    (cell(stele, w_bell_maid), "秩官既分九品，命妇亦有七阶。",
+     cell(thorn_hairpin, peony_butterfly), "一品曰夫人，二品亦夫人，三品曰淑人，四品曰恭人，五品曰宜人，六品曰安人，七品曰孺人。"),
+])
+
+BANDS[25] = ("金花诰", "卷一", "课", [
+    (cell(scroll, blossom), "妇人受封曰金花诰，状元报捷曰紫泥封。",
+     cell(jia, coins), "唐玄宗以金瓯覆宰相之名，宋真宗以美珠箝谏臣之口。"),
+    (cell(horse, red_door), "金马玉堂，羡翰林之声价；朱幡皂盖，仰郡守之威仪。",
+     cell(tower, hall_wind), "台辅曰紫阁名公，知府曰黄堂太守。"),
+    (cell(stele, horse), "府尹之禄二千石，太守之马五花骢。",
+     cell(sun, xiezhi), "代天巡狩，赞称巡按；指日高升，预贺官僚。"),
 ])
