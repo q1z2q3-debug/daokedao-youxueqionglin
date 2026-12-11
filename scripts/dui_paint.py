@@ -965,7 +965,7 @@ def build(no, title, yun, seg, bands, out):
     d.text((W - 210, 104), f"{no:03d}", font=font(64), fill=(170, 160, 140, 200))
     seal(d, W - 150, 196, 66, "文")
     y = 300
-    h = 400 if nrow <= 3 else 1200 // nrow
+    h = {2: 648, 3: 400}.get(nrow) or 1200 // nrow
     for band in bands:
         if len(band) == 2:                      # 单句一排：整幅一图
             panel(d, (120, y, W - 120, y + h - 60), band[0], band[1])

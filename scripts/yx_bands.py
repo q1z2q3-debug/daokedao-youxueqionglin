@@ -17,7 +17,8 @@ from dui_paint import (cloud, sun, sun_clear, mountain_layers, mountain_steep, s
                        hut_fence, sun_clear, spring_grass, red_door, bamboo, flame, stars_east, w_sorghum_melon, grass, small_lotus, moon_west, hat, incense_burner, east_mountain, bamboo,
                        flame, stele, mountain_steep, mountain_layers, sun_peak, moon_water,
                        w_flute_jia, wutong_citrus, crescent, moon_allnight, water_clock,
-                       w_dawn_dusk, w_cloud_rise, sun_crow, sun, hat,
+                       w_dawn_dusk, w_cloud_rise, sun_crow, sun, hat, w_drunk_chess, snow_door,
+                       jade_bi, palace, sword, dragon, tiger, gate,
                        tea_wine, wine_house, lamp, bridge, moon_water, equinox_solstice, rain_sky,
                        hen_pig, book_window, sun_peak, boat_wave, lotus_leaf, magpie_nest,
                        crowd_door, traveler, mountain_steep, stream_curves, talisman, stele,
@@ -172,4 +173,29 @@ BANDS[16] = ("三浣三馀", "卷一", "课", [
      cell(moon_west, book_window), "月有三浣：初旬十日为上浣，中旬十日为中浣，下旬十日为下浣；学足三馀：夜者日之馀，冬者岁之馀，雨者晴之馀。"),
     (cell(sun, moon_west), "以术愚人，曰朝三暮四；为学求益，曰日就月将。",
      cell(lamp, moon_allnight), "焚膏继晷，日夜辛勤；俾昼作夜，晨昏颠倒。"),
+])
+
+
+BANDS[17] = ("虚延岁月", "卷一", "课", [
+    (cell(road_end, w_dawn_dusk), "自愧无成，曰虚延岁月；与人共语，曰少叙寒暄。",
+     cell(flame, ice_floes), "可憎者，人情冷暖；可厌者，世态炎凉。"),
+    (cell(snow_door, flame), "周末无寒年，因东周之懦弱；秦亡无燠岁，由嬴氏之凶残。",
+     cell(stars_east, spring_grass), "泰阶星平曰泰平，时序调和曰玉烛。"),
+    (cell(hut_fence, hen_pig), "岁歉曰饥馑之岁，年丰曰大有之年。",
+     cell(w_drunk_chess, hut_fence), "唐德宗之饥年，醉人为瑞；梁惠王之凶岁，野莩堪怜。"),
+])
+
+BANDS[18] = ("丰年玉谷", "卷一", "课", [
+    (cell(jade_bi, w_sorghum_melon), "丰年玉，荒年谷，言人品之可珍；薪如桂，食如玉，言薪米之腾贵。",
+     cell(incense_burner, hoe_man), "春祈秋报，农夫之常规；夜寐夙兴，吾人之勤事。"),
+    (cell(sun, moon_west), "韶华不再，吾辈须当惜阴；日月其除，志士正宜待旦。",),
+])
+
+BANDS[19] = ("三皇五帝", "卷一", "课", [
+    (cell(stele, palace), "三皇为皇，五帝为帝。",
+     cell(book_window, sword), "以德行仁者王，以力假仁者霸。"),
+    (cell(sun, palace), "天子天下之主，诸侯一国之君。",
+     cell(person, stele), "官天下，乃以位让贤，家天下，是以位传子。"),
+    (cell(palace, w_wall_pass), "陛下，尊称天子；殿下，尊重宗藩。",
+     cell(dragon, tiger), "皇帝即位曰龙飞，人臣觐君曰虎拜。"),
 ])
