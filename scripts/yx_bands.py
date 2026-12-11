@@ -282,3 +282,33 @@ BANDS[28] = ("一路福星", "卷一", "课", [
     (cell(flame, ox_plow), "刘昆宰江陵，昔日反风灭火；龚遂守渤海，令民卖刀买牛。",
      cell(stele, person), "此皆德政可歌，是以令名攸著。"),
 ])
+
+from dui_paint import (bow, tiger_tally, white_general, w_drum_soldiers, book_window,
+                       boat_wave, halberd_sun, drum, sword_play, w_geese_eagle, envoy_boat)
+
+BANDS[29] = ("韩柳欧苏", "卷一", "课", [
+    (cell(brush, armor), "韩柳欧苏，固文人之最著；起翦颇牧，乃武将之多奇。",
+     cell(armor, w_drum_soldiers), "范仲淹胸中具数万甲兵，楚项羽江东有八千子弟。"),
+    (cell(halberd_sun, tiger_tally), "孙膑吴起，将略堪夸；穰苴尉缭，兵机莫测。",
+     cell(book_window, scroll), "姜太公有《六韬》，黄石公有《三略》。"),
+    (cell(army_camp, crowd_door), "韩信将兵，多多益善；毛遂讥众，碌碌无奇。",
+     cell(armor, white_general), "大将曰干城，武士曰武弁。"),
+])
+
+BANDS[30] = ("大镇国", "卷一", "课", [
+    (cell(white_general, drum), "都督称为大镇国，总兵称为大总戎。",
+     cell(sword, armor), "都阃即是都司，参戎即是参将。"),
+    (cell(seal_ribbon, scroll), "千户有户侯之仰，百户有百宰之称。",
+     cell(cart, scroll), "以车为户曰辕门，显揭战功曰露布。"),
+    (cell(sword, army_camp), "下杀上谓之弑，上伐下谓之征。",
+     cell(sword_play, envoy_boat), "交锋为对垒，求和曰求成。"),
+])
+
+BANDS[31] = ("凯旋", "卷一", "课", [
+    (cell(drum, army_camp), "战胜而回，谓之凯旋；战败而走，谓之奔北。",
+     cell(sword, palace), "为君泄恨曰敌忾；为国救难曰勤王。"),
+    (cell(wind_sweep, w_geese_eagle), "胆破心寒，比敌人慑服之状；风声鹤唳，惊士卒败北之魂。",
+     cell(willow, army_camp), "汉冯异当论功，独立大树下，不夸己绩；汉文帝尝劳军，亲幸细柳营，按辔徐行。"),
+    (cell(horse, stream_curves), "苻坚自夸将广，投鞭可以断流；毛遂自荐才奇，处囊便当脱颖。",
+     cell(sword, boat_wave), "羞与哙等伍，韩信降作淮阴；无面见江东，项羽羞归故里。"),
+])
