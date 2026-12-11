@@ -478,3 +478,31 @@ BANDS[47] = ("折梅寄春", "卷二", "课", [
     (cell(w_wine_pot_tea_stove, cart), "醴酒不设，楚王戊待士之意怠；投辖于井，汉陈遵留客之心诚。",
      cell(hemp_shoe, long_robe), "蔡邕倒屣以迎宾，周公握发而待士。"),
 ])
+
+from dui_paint import (w_qin_sword, go_board, gold_ring, goose_letter, temple_gate,
+                       hat_robe, coins, tea_wine, w_books_wine, green_window, red_door, ivory_comb, star_north, peacock, w_duck_goose)
+
+BANDS[48] = ("下榻倾盖", "卷二", "课", [
+    (cell(guest_bed, cart), "陈蕃器重徐稚，下榻相延；孔子道遇程生，倾盖而语。",
+     cell(w_qin_sword, go_board), "伯牙绝弦失子期，更无知音之辈；管宁割席拒华歆，谓非同志之人。"),
+    (cell(coins, long_robe), "分金多与，鲍叔独知管仲之贫；绨袍垂爱，须贾深怜范叔之窘。",
+     cell(tea_wine, w_books_wine), "要知主宾联以情，须尽东南之美；朋友合以义，当展切偲之诚。"),
+])
+
+BANDS[49] = ("良缘由夙缔", "卷二", "课", [
+    (cell(blossom, gold_ring), "良缘由夙缔，佳偶自天成。",
+     cell(goose_letter, scroll), "蹇修与柯人，皆是煤妁之号；冰人与掌判，悉是传言之人。"),
+    (cell(tea_wine, goose_letter), "礼须六礼之周，好合二姓之好。",
+     cell(bun_mist, guan_robe), "女嫁曰于归，男婚曰完娶。"),
+    (cell(coins, book_window), "婚姻论财，夷虏之道；同姓不婚，周礼则然。",
+     cell(hat_robe, temple_gate), "女家受聘礼，谓之许缨；新妇谒祖先，谓之庙见。"),
+])
+
+BANDS[50] = ("雁币凤占", "卷二", "课", [
+    (cell(goose_letter, hut_tower), "文定纳采，皆为行聘之名；女嫁男婚，谓了子平之愿。",
+     cell(w_duck_goose, peacock), "聘仪曰雁币，卜妻曰凤占。"),
+    (cell(stars_east, moon_allnight), "成婚之日曰星期，传命之人曰月老。",
+     cell(coins, tea_wine), "下采即是纳币，合卺系是交杯。"),
+    (cell(ivory_comb, scroll), "执巾栉，奉箕帚，皆女家自谦之词；娴姆训，习内则，皆男家称女之说。",
+     cell(green_window, red_door), "绿窗是贫女之室，红楼是富女之居。"),
+])
