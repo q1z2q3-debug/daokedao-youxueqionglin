@@ -2,7 +2,7 @@ from dui_paint import (melon_fruit, two_ducks, long_robe, w_auspice, w_moon_star
                        w_sunset_cloud, white_general, eyes_brows, w_snow_frost_hair,
                        w_cane_zheng, w_dipper_sun, water_clock, stele, w_dawn_dusk,
                        grass_root, w_ink_paper, lips, w_teeth_lips, dog_sit, w_square_rule, w_four_books,
-                       ice_floes, mountain_steep, egg_case, empty_ladle, tortoise_shell, halberd_sun, cart, lamp, willow_pond, hen_pig, rainbow, dragon, tiger, ivory_comb, flame, coins,
+                       ice_floes, mountain_steep, egg_case, guan_robe, short_robe, long_robe, hat, hemp_shoe, horn_belt, rolled_sleeve, jade_gui, w_four_books, w_child_hat_angler_coat, loom_cut, coins, swallow_pin, straw_sandal, empty_ladle, tortoise_shell, halberd_sun, cart, lamp, willow_pond, hen_pig, rainbow, dragon, tiger, ivory_comb, flame, coins,
                        guest_bed, hat_robe, flag, wine_house, w_herb_bath, lotus_bud, stream_curves,
                        hoe_man, elephant, porridge_pot, straw_sandal,
                        halberd_sun, w_pine_cypress, w_pine_cypress, star_crown, crane,
@@ -756,4 +756,30 @@ BANDS[70] = ("行尸走肉", "卷二", "课", [
      cell(empty_ladle, stele), "无功食禄，谓之尸位素餐；谫劣无能，谓之行尸走肉。"),
     (cell(w_cane_zheng, w_pine_cypress), "老当益壮，宁知白首之心；穷且益坚，不坠青云之志。",
      cell(lamp, stele), "一息尚存，此志不容少懈；十手所指，此心安可自欺。"),
+])
+BANDS[71] = ("冠称元服", "卷二", "课", [
+    (cell(guan_robe, long_robe), "冠称元服，衣曰身章。",
+     cell(hat, hemp_shoe), "曰弁曰冔曰冕，皆冠之号；曰履曰舄曰屣，悉鞋之名。"),
+    (cell(long_robe, coins), "上公命服有九锡，士人初冠有三加。",
+     cell(guan_robe, long_robe), "簪缨缙绅，仕宦之称；章甫缝掖，儒者之服。"),
+    (cell(short_robe, w_four_books), "布衣即白丁之谓，青衿乃生员之称。",
+     cell(ice_floes, long_robe), "葛屦履霜，诮俭啬之过甚；绿衣黄里，讥贵贱之失伦。"),
+])
+
+BANDS[72] = ("锦衣夜行", "卷二", "课", [
+    (cell(long_robe, short_robe), "上服曰衣，下服曰裳；衣前曰襟，衣后曰裾。",
+     cell(hemp_shoe, long_robe), "敝衣曰褴褛，美服曰华裾。"),
+    (cell(w_child_hat_angler_coat, long_robe), "襁褓乃小儿之衣，弁髦亦小儿之饰。",
+     cell(short_robe, guan_robe), "左衽是夷狄之服，短后是武夫之衣；尊卑失序，如冠履倒置；富贵不归，如锦衣夜行。"),
+    (cell(long_robe, coins), "狐裘三十年，俭称晏子；锦幛四十里，富羡石崇。",
+     cell(straw_sandal, swallow_pin), "孟尝君珠履三千客，牛僧孺金钗十二行。"),
+])
+
+BANDS[73] = ("三河领袖", "卷二", "课", [
+    (cell(short_robe, loom_cut), "千金之裘，非一狐之腋；绮罗之辈，非养蚕之人。",
+     cell(guest_bed, hemp_shoe), "贵着重裀叠褥，贫者裋褐不完。"),
+    (cell(hemp_shoe, guest_bed), "卜子夏甚贫，鹑衣百结；公孙弘甚俭，布被十年。",
+     cell(guan_robe, long_robe), "南州冠冕，德操称庞统之迈众；三河领袖，崔浩羡裴骏之超群。"),
+    (cell(long_robe, short_robe), "虞舜制衣裳，所以命有德；昭侯藏敝裤，所以待有功。",
+     cell(w_herb_bath, short_robe), "唐文宗袖经三浣，晋文公衣不重裘。"),
 ])
