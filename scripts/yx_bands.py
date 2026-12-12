@@ -2,7 +2,7 @@ from dui_paint import (melon_fruit, two_ducks, long_robe, w_auspice, w_moon_star
                        w_sunset_cloud, white_general, eyes_brows, w_snow_frost_hair,
                        w_cane_zheng, w_dipper_sun, water_clock, stele, w_dawn_dusk,
                        grass_root, w_ink_paper, lips, w_teeth_lips, dog_sit, w_square_rule, w_four_books,
-                       ice_floes, mountain_steep, willow_pond, hen_pig, rainbow, dragon, tiger, ivory_comb, flame, coins,
+                       ice_floes, mountain_steep, egg_case, empty_ladle, tortoise_shell, halberd_sun, cart, lamp, willow_pond, hen_pig, rainbow, dragon, tiger, ivory_comb, flame, coins,
                        guest_bed, hat_robe, flag, wine_house, w_herb_bath, lotus_bud, stream_curves,
                        hoe_man, elephant, porridge_pot, straw_sandal,
                        halberd_sun, w_pine_cypress, w_pine_cypress, star_crown, crane,
@@ -730,4 +730,30 @@ BANDS[67] = ("皮里春秋", "卷二", "课", [
      cell(mountain_steep, incense_burner), "心荒曰灵台乱，醉倒曰玉山颓。"),
     (cell(moon_allnight, guest_bed), "睡曰黑甜，卧曰偃息。",
      cell(porridge_pot, arm_four), "口尚乳臭，谓世人年少无知；三折其肱，谓医士老成谙练。"),
+])
+BANDS[68] = ("西子捧心", "卷二", "课", [
+    (cell(chest_four, eyes_brows), "西子捧心，愈见增妍；丑妇效颦，弄巧反拙。",
+     cell(eyes_brows, face_side), "慧眼始知道骨，肉眼不识贤人。"),
+    (cell(arm_four, lips), "婢膝奴颜，谄容可厌；胁肩谄笑，媚态难堪。",
+     cell(porridge_pot, w_teeth_lips), "忠臣披肝，为君之药；妇人长舌，为厉之阶。"),
+    (cell(jade_gui, face_side), "事遂心曰如愿，事可愧曰汗颜。",
+     cell(lips, melon_fruit), "人多言，曰饶舌，物堪食，曰可口。"),
+])
+
+BANDS[69] = ("泽及枯骨", "卷二", "课", [
+    (cell(stele, incense_burner), "泽及枯骨，西伯之深仁；灼艾分痛，宋祖之友爱。",
+     cell(ivory_comb, w_teeth_lips), "唐太宗为臣疗病，亲剪其须；颜杲卿骂贼不辍，贼断其舌。"),
+    (cell(w_square_rule, tortoise_shell), "不较横逆，曰置之度外；洞悉虏情，曰已入掌中。",
+     cell(eyes_brows, face_side), "马良有白眉，独出乎众；阮籍作青眼，厚待乎人。"),
+    (cell(jade_gui, halberd_sun), "咬牙封雍齿，计安众将之心；含泪斩丁公，法正叛臣之罪。",
+     cell(cart, melon_fruit), "掷果盈车，潘安仁美姿可爱；投石满载，张孟阳丑态堪憎。"),
+])
+
+BANDS[70] = ("行尸走肉", "卷二", "课", [
+    (cell(ivory_comb, egg_case), "事之可怪，妇人生须；事所骇闻，男人诞子。",
+     cell(flame, lips), "求物济用，谓燃眉之急；悔事无成，曰噬脐何及。"),
+    (cell(mountain_layers, porridge_pot), "情不相关，如秦越人之视肥瘠；事当探本，如善医者只论精神。",
+     cell(empty_ladle, stele), "无功食禄，谓之尸位素餐；谫劣无能，谓之行尸走肉。"),
+    (cell(w_cane_zheng, w_pine_cypress), "老当益壮，宁知白首之心；穷且益坚，不坠青云之志。",
+     cell(lamp, stele), "一息尚存，此志不容少懈；十手所指，此心安可自欺。"),
 ])

@@ -1,3 +1,8 @@
+## v0.25.0 · 2026-12-12 · 身体八至十（068–070）
+- 新增 068 西子捧心、069 泽及枯骨、070 行尸走肉。**身体六十句至此全收**（061 起十课）。全卷已刊七十课。
+- 音轨：068 70.9 s、069 85.2 s、070 82.2 s，各七条（报题一＋六句），峰值 −1.7／−1.8／−1.8 dB。
+- 画具：`chest_four`、`eyes_brows`、`arm_four`、`lips`、`porridge_pot`、`w_teeth_lips`、`jade_gui`、`melon_fruit`、`stele`、`incense_burner`、`ivory_comb`、`w_square_rule`、`tortoise_shell`、`halberd_sun`、`cart`、`egg_case`、`flame`、`mountain_layers`、`empty_ladle`、`w_cane_zheng`、`w_pine_cypress`、`lamp`。
+- 070 为身体收卷课，末二句（老当益壮、一息尚存）既是警语，也是由形入神的转轴，页内「按」特加一句收卷意。
 ## v0.24.0 · 2026-12-12 · 身体五至七（065–067）
 - 新增 065 土木形骸、066 獐头鼠目、067 皮里春秋。全卷已刊六十七课。
 - 音轨：065 71.2 s、066 65.0 s、067 76.9 s，各七条（报题一＋六句），峰值 −1.8／−1.8／−1.9 dB。
