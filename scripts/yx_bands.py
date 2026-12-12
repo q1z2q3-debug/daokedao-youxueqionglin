@@ -810,7 +810,7 @@ BANDS[76] = ("云程发轫", "卷三", "课", [
 ])
 BANDS[77] = ("祖饯洗尘", "卷三", "课", [
     (cell(incense_burner, stele), "贺寿仪曰祝敬，吊死礼曰奠仪。",
-     cell(wine_house, cart), "请人远归曰洗尘，携酒进行曰祖饯。"),
+     cell(wine_house, cart), "请人远归曰洗尘，携酒送行曰祖饯。"),
     (cell(flag, lips), "犒仆夫，谓之旌使；演戏文，谓之俳优。",
      cell(scroll, lips), "谢人寄书，曰辱承华翰；谢人致问，曰多蒙寄声。"),
     (cell(gold_ring, coins), "望人寄信，曰早赐玉音；谢人许物，曰已蒙金诺。",
@@ -833,4 +833,35 @@ BANDS[79] = ("耳提面命", "卷三", "课", [
      cell(cart, straw_sandal), "借重鼎言，是托人言事；望移玉趾，是浼人亲行。"),
     (cell(flag, cart), "多蒙推毂，谢人引荐之辞；望作领袖，托人倡首之说。",
      cell(stone_chime, moon_allnight), "言辞不爽，谓之金石语；乡党公论，谓之月旦评。"),
+])
+
+from dui_paint import (teeth, lips, profile, fan, sleep_scholar, thorn_weed, gorge_water, coins, go_board, bamboo, grass, eyes_brows,
+                       flag, crowd_door, empty_ladle, w_four_books, bamboo_book, sun_clear,
+                       ice_floes, gold_ring, guest_bed, hall_wind, stele, stream_curves, cart)
+
+BANDS[80] = ("逢人说项斯", "卷三", "课", [
+    (cell(stele, lips), "逢人说项斯，表扬善行；名下无虚士，果是贤人。",
+     cell(coins, go_board), "党恶为非，曰朋奸；尽财赌博，曰孤注。"),
+    (cell(empty_ladle, bamboo_book), "徒了事，曰但求塞责。",
+     cell(eyes_brows, thorn_weed), "戒明察，曰不可苛求。"),
+    (cell(face_side, flag), "方命是逆人之言，执拗是执己之性。",
+     cell(eyes_brows, crowd_door), "曰觊觎，曰睥睨，总是私心之窥望；曰倥偬，曰旁午，皆言人事之纷纭。"),
+])
+
+BANDS[81] = ("吹毛求疵", "卷三", "课", [
+    (cell(eyes_brows, stele), "小过必察，谓之吹毛求疵；乘患相攻，谓之落井下石。",
+     cell(gorge_water, empty_ladle), "欲心难厌如溪壑，财物易尽若漏卮。"),
+    (cell(grass, lips), "望开茅塞，是求人之教导；多蒙药石，是谢人之箴规。",
+     cell(w_four_books, bamboo_book), "芳规芳躅，皆善行之可慕；格言至言，悉嘉言之可听。"),
+    (cell(lips, sun_clear), "无言曰缄默，息怒曰霁威。",
+     cell(stream_curves, cart), "包拯寡色笑，人比其笑为黄河清；商鞅最凶残，常见论囚而渭水赤。"),
+])
+
+BANDS[82] = ("结草衔环", "卷三", "课", [
+    (cell(lips, face_side), "仇深曰切齿，人笑曰解颐。",
+     cell(face_side, profile), "人微笑曰莞尔，掩口笑曰胡卢。"),
+    (cell(sleep_scholar, crowd_door), "大笑曰绝倒，众笑曰哄堂。",
+     cell(guest_bed, hall_wind), "留位待贤，谓之虚左；官僚共署，谓之同寅。"),
+    (cell(stele, ice_floes), "人失信曰爽约，又曰食言；人忘誓曰寒盟，又曰反汗。",
+     cell(gold_ring, grass), "铭心镂骨，感德难忘；结草衔环，知恩必报。"),
 ])
