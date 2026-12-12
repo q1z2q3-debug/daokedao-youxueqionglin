@@ -835,7 +835,7 @@ BANDS[79] = ("耳提面命", "卷三", "课", [
      cell(stone_chime, moon_allnight), "言辞不爽，谓之金石语；乡党公论，谓之月旦评。"),
 ])
 
-from dui_paint import (teeth, lips, profile, fan, sleep_scholar, thorn_weed, gorge_water, coins, go_board, bamboo, grass, eyes_brows,
+from dui_paint import (teeth, lips, profile, fan, sleep_scholar, thorn_weed, gorge_water, coins, empty_ladle, go_board, bamboo, grass, eyes_brows,
                        flag, crowd_door, empty_ladle, w_four_books, bamboo_book, sun_clear,
                        ice_floes, gold_ring, guest_bed, hall_wind, stele, stream_curves, cart)
 
@@ -864,4 +864,36 @@ BANDS[82] = ("结草衔环", "卷三", "课", [
      cell(guest_bed, hall_wind), "留位待贤，谓之虚左；官僚共署，谓之同寅。"),
     (cell(stele, ice_floes), "人失信曰爽约，又曰食言；人忘誓曰寒盟，又曰反汗。",
      cell(gold_ring, grass), "铭心镂骨，感德难忘；结草衔环，知恩必报。"),
+])
+
+from dui_paint import (flame, fish, w_convex_concave, lips, moss_step, bamboo_book, wine_house, crane, goose_flock, dust_pot, thorn_hairpin, w_jade_cinnabar, gate, w_face_heart_friend, incense_burner, hoe_man, willow,
+                       jade_bi, hut_tower, geese_pass, pair_walk, loom_cut, patched_child,
+                       straw_sandal, dragon_pearl, halberd_sun, w_cane_zheng, axe_robe,
+                       high_tower, alley, palace, moon_water, armor)
+
+BANDS[83] = ("解衣抱火", "卷三", "课", [
+    (cell(flame, fish), "自惹其灾，谓之解衣抱火；幸离其害，真如脱网就渊。",
+     cell(w_convex_concave, ice_floes), "两不相入，谓之枘凿；两不相投，谓之冰炭。"),
+    (cell(lips, moss_step), "彼此不合曰龃龉，欲进不前曰趦趄。",
+     cell(grass, coins), "落落不合之词，区区自谦之语。"),
+    (cell(bamboo_book, wine_house), "竣者作事已毕之谓，醵者敛财饮食之名。",
+     cell(jade_bi, hut_tower), "赞襄其事，谓之玉成；分裂难完，谓之瓦解。"),
+])
+
+BANDS[84] = ("问道于盲", "卷三", "课", [
+    (cell(cart, goose_flock), "事有低昂曰轩轾，力相上下曰颉颃。",
+     cell(armor, pair_walk), "凭空起事曰作俑，仍踵前弊曰效尤。"),
+    (cell(loom_cut, dust_pot), "手口共作曰拮据，不暇修容曰鞅掌。",
+     cell(straw_sandal, moss_step), "手足并行曰匍匐，俯首而思曰低徊。"),
+    (cell(w_jade_cinnabar, halberd_sun), "明珠投暗，大屈才能；入室操戈，自相鱼肉。",
+     cell(w_cane_zheng, jade_bi), "求教于愚人，是问道于盲；枉道以干主，是衒玉求售。"),
+])
+
+BANDS[85] = ("班门弄斧", "卷三", "课", [
+    (cell(w_four_books, lips), "智谋之士，所见略同；仁人之言，其利甚溥。",
+     cell(gate, high_tower), "班门弄斧，不知分量；岑楼齐末，不识高卑。"),
+    (cell(thorn_weed, w_face_heart_friend), "势延莫遏，谓之滋蔓难图；包藏祸心，谓之人心叵测。",
+     cell(alley, palace), "作舍道旁，议论多而难成；一国三公，权柄分而不一。"),
+    (cell(incense_burner, empty_ladle), "事有奇缘，曰三生有幸；事皆拂意，曰一事无成。",
+     cell(hoe_man, willow), "酒色是耽，如以双斧伐孤树；力量不胜，如以寸胶澄黄河。"),
 ])
