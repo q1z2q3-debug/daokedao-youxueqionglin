@@ -897,3 +897,34 @@ BANDS[85] = ("班门弄斧", "卷三", "课", [
     (cell(incense_burner, empty_ladle), "事有奇缘，曰三生有幸；事皆拂意，曰一事无成。",
      cell(hoe_man, willow), "酒色是耽，如以双斧伐孤树；力量不胜，如以寸胶澄黄河。"),
 ])
+
+from dui_paint import (flag, qin, tea_wine, w_four_books, path_flowers, gate, dragon_pearl,
+                       w_convex_concave, leaves_falling, ding, hut_fence, flame, hut_tower,
+                       bamboo, horse, pine, brush, pillow_dream, sword_sabre, palace,
+                       armor, jade_bi, w_gold_jade, long_robe, willow, hen_pig, sheep, porridge_pot)
+
+BANDS[86] = ("兼听则明", "卷三", "课", [
+    (cell(ear_three, crowd_door), "兼听则明，偏听则暗，此魏征之对太宗；众怒难犯，专欲难成，此子产之讽子孔。",
+     cell(qin, thorn_weed), "欲逞所长，谓之心烦技痒；绝无情欲，谓之槁木死灰。"),
+    (cell(tea_wine, w_four_books), "座上有江南，语言须谨；往来无白丁，交接皆贤。",
+     cell(path_flowers, face_side), "将近好处，曰渐入佳境；无端倨傲，曰旁若无人。"),
+    (cell(gate, coins), "借事宽役曰告假，将钱嘱托曰夤缘。",
+     cell(w_gold_jade, cart), "事有大利，曰奇货可居；事宜鉴前，曰覆车当戒。"),
+])
+BANDS[87] = ("破釜沉舟", "卷三", "课", [
+    (cell(long_robe, w_convex_concave), "外彼为此曰左袒；处事两可曰摸棱。",
+     cell(leaves_falling, porridge_pot), "敌甚易摧，曰发蒙振落；志在必胜，曰破釜沉舟。"),
+    (cell(hut_fence, flame), "曲突徙薪无恩泽，不念豫防之力大；焦头烂额为上客，徒知救急之功宏。",
+     cell(hut_tower, thorn_weed), "贼人曰梁上君子，强梗曰化外顽民。"),
+    (cell(bamboo, hen_pig), "木屑竹头，皆为有用之物；牛溲马渤，可备药石之资。",
+     cell(w_four_books, pine), "五经扫地，祝钦明自亵斯文；一木撑天，晋王敦未可擅动。"),
+])
+
+BANDS[88] = ("季布一诺", "卷三", "课", [
+    (cell(brush, pillow_dream), "题凤题午，讥友讥亲之隐词；破麦破梨，见夫见子之奇梦。",
+     cell(ding, coins), "毛遂片言九鼎，人重其言；季布一诺千金，人服其信。"),
+    (cell(armor, jade_bi), "岳飞背涅精忠报国，杨震惟以清白传家。",
+     cell(sheep, sword_sabre), "下强上弱，曰尾大不掉；上权下夺，曰太阿倒持。"),
+    (cell(palace, w_four_books), "当今之世，不但君择臣，臣亦择君；受命之主，不独创业难，守成亦不易。",
+     cell(stele, chest_four), "生平所为皆可对人言，司马光之自信；运用之妙惟存乎一心，岳武穆之论兵。"),
+])
