@@ -2,7 +2,7 @@ from dui_paint import (melon_fruit, two_ducks, long_robe, w_auspice, w_moon_star
                        w_sunset_cloud, white_general, eyes_brows, w_snow_frost_hair,
                        w_cane_zheng, w_dipper_sun, water_clock, stele, w_dawn_dusk,
                        grass_root, w_ink_paper, lips, w_teeth_lips, dog_sit, w_square_rule, w_four_books,
-                       ice_floes, mountain_steep, egg_case, guan_robe, short_robe, long_robe, hat, hemp_shoe, horn_belt, rolled_sleeve, jade_gui, w_four_books, w_child_hat_angler_coat, loom_cut, coins, swallow_pin, straw_sandal, gold_ring, flag, cart, hut_tower, w_square_rule, mountain_layers, grass, empty_ladle, tortoise_shell, halberd_sun, cart, lamp, willow_pond, hen_pig, rainbow, dragon, tiger, ivory_comb, flame, coins,
+                       ice_floes, mountain_steep, egg_case, guan_robe, short_robe, long_robe, hat, hemp_shoe, horn_belt, rolled_sleeve, jade_gui, w_four_books, w_child_hat_angler_coat, loom_cut, coins, swallow_pin, straw_sandal, gold_ring, flag, cart, hut_tower, wine_house, w_ink_paper, scroll, moss_step, stream_curves, stone_chime, moon_allnight, water_clock, w_square_rule, mountain_layers, grass, empty_ladle, tortoise_shell, halberd_sun, cart, lamp, willow_pond, hen_pig, rainbow, dragon, tiger, ivory_comb, flame, coins,
                        guest_bed, hat_robe, flag, wine_house, w_herb_bath, lotus_bud, stream_curves,
                        hoe_man, elephant, porridge_pot, straw_sandal,
                        halberd_sun, w_pine_cypress, w_pine_cypress, star_crown, crane,
@@ -807,4 +807,30 @@ BANDS[76] = ("云程发轫", "卷三", "课", [
      cell(grass, gold_ring), "谦送礼曰献芹，不受馈曰反璧。"),
     (cell(coins, grass), "谢人厚礼曰厚贶，自谦利薄曰菲仪。",
      cell(incense_burner, coins), "送行之礼，谓之赆仪；拜见之赀，名曰贽敬。"),
+])
+BANDS[77] = ("祖饯洗尘", "卷三", "课", [
+    (cell(incense_burner, stele), "贺寿仪曰祝敬，吊死礼曰奠仪。",
+     cell(wine_house, cart), "请人远归曰洗尘，携酒进行曰祖饯。"),
+    (cell(flag, lips), "犒仆夫，谓之旌使；演戏文，谓之俳优。",
+     cell(scroll, lips), "谢人寄书，曰辱承华翰；谢人致问，曰多蒙寄声。"),
+    (cell(gold_ring, coins), "望人寄信，曰早赐玉音；谢人许物，曰已蒙金诺。",
+     cell(scroll, w_ink_paper), "具名帖，曰投刺；发书函，曰开缄。"),
+])
+
+BANDS[78] = ("一日三秋", "卷三", "课", [
+    (cell(stele, w_four_books), "思暮久曰极切瞻韩，想望殷曰久怀慕蔺。",
+     cell(swallow_pin, gold_ring), "相识未真，曰半面之识；不期而会，曰邂逅之缘。"),
+    (cell(gold_ring, mountain_layers), "登龙门，得参名士；瞻山斗，仰望高贤。",
+     cell(moon_allnight, water_clock), "一日三秋，言思慕之甚切；渴尘万斛，言想望之久殷。"),
+    (cell(moss_step, grass), "暌违教命，乃云鄙吝复萌；来往无凭，则曰萍踪靡定。",
+     cell(lips, cart), "虞舜慕唐尧，见尧于羹，见尧于墙；门人学孔圣，孔步亦步，孔趋亦趋。"),
+])
+
+BANDS[79] = ("耳提面命", "卷三", "课", [
+    (cell(face_side, lips), "曾经会晤，曰向获承颜接辞；谢人指教，曰深蒙耳提面命。",
+     cell(mountain_layers, stream_curves), "求人涵容，曰望包荒；求人吹嘘，曰望汲引。"),
+    (cell(w_ink_paper, stele), "求人荐引，曰幸为先容；求人改文，曰望赐郢斫。",
+     cell(cart, straw_sandal), "借重鼎言，是托人言事；望移玉趾，是浼人亲行。"),
+    (cell(flag, cart), "多蒙推毂，谢人引荐之辞；望作领袖，托人倡首之说。",
+     cell(stone_chime, moon_allnight), "言辞不爽，谓之金石语；乡党公论，谓之月旦评。"),
 ])

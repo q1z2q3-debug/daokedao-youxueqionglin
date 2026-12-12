@@ -1,3 +1,9 @@
+## v0.28.0 · 2026-12-12 · 人事三至五（077–079）
+- 新增 077 祖饯洗尘、078 一日三秋、079 耳提面命。全卷已刊七十九课。
+- 正讹一处：077 句2「携酒**进**行曰祖饯」→「携酒**送**行」（送行饯别，改后音轨重录）。重跑 `outline.py` 仍 164 课／964 句。
+- 音轨：077 72.0 s、078 83.4 s、079 81.2 s，各七条（报题一＋六句），峰值皆 −1.8 dB。
+- 画具：`incense_burner`、`stele`、`wine_house`、`cart`、`flag`、`lips`、`scroll`、`w_ink_paper`、`gold_ring`、`coins`、`swallow_pin`、`w_four_books`、`mountain_layers`、`stream_curves`、`moon_allnight`、`water_clock`、`moss_step`、`grass`、`stone_chime`、`face_side`、`straw_sandal`。
+- 弃用再记：077 初稿三处并置 `w_ink_paper`（书案小童），同页重复太显，改 `scroll`（手卷）代之；078 句5 原 `cell(grass, grass)` 两草同形，改 `moss_step` 对 `grass`；079 句6 原 `gold_ring`（树挂环）义弱，改 `stone_chime` 对 `moon_allnight`（金石语／月旦评）。
 ## v0.27.0 · 2026-12-12 · 衣服收卷＋人事开卷（074–076）
 - 新增 074 服之不衷（五句，**衣服二十三句至此全收，卷二全收**）、075 出言有章（人事一，**卷三开卷**）、076 云程发轫（人事二）。全卷已刊七十六课。
 - 正讹二处：074「**三**章未遇」→「**王**章未遇」（《汉书·王章传》贫病卧牛衣）；075「**小**于莫先于应对」→「**小**子莫先于应对」。改后重跑 `outline.py` 仍 164 课／964 句。
