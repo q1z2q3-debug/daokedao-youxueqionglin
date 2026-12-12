@@ -2,7 +2,7 @@ from dui_paint import (melon_fruit, two_ducks, long_robe, w_auspice, w_moon_star
                        w_sunset_cloud, white_general, eyes_brows, w_snow_frost_hair,
                        w_cane_zheng, w_dipper_sun, water_clock, stele, w_dawn_dusk,
                        grass_root, w_ink_paper, lips, w_teeth_lips, dog_sit, w_square_rule, w_four_books,
-                       ice_floes, mountain_steep, egg_case, guan_robe, short_robe, long_robe, hat, hemp_shoe, horn_belt, rolled_sleeve, jade_gui, w_four_books, w_child_hat_angler_coat, loom_cut, coins, swallow_pin, straw_sandal, empty_ladle, tortoise_shell, halberd_sun, cart, lamp, willow_pond, hen_pig, rainbow, dragon, tiger, ivory_comb, flame, coins,
+                       ice_floes, mountain_steep, egg_case, guan_robe, short_robe, long_robe, hat, hemp_shoe, horn_belt, rolled_sleeve, jade_gui, w_four_books, w_child_hat_angler_coat, loom_cut, coins, swallow_pin, straw_sandal, gold_ring, flag, cart, hut_tower, w_square_rule, mountain_layers, grass, empty_ladle, tortoise_shell, halberd_sun, cart, lamp, willow_pond, hen_pig, rainbow, dragon, tiger, ivory_comb, flame, coins,
                        guest_bed, hat_robe, flag, wine_house, w_herb_bath, lotus_bud, stream_curves,
                        hoe_man, elephant, porridge_pot, straw_sandal,
                        halberd_sun, w_pine_cypress, w_pine_cypress, star_crown, crane,
@@ -782,4 +782,29 @@ BANDS[73] = ("三河领袖", "卷二", "课", [
      cell(guan_robe, long_robe), "南州冠冕，德操称庞统之迈众；三河领袖，崔浩羡裴骏之超群。"),
     (cell(long_robe, short_robe), "虞舜制衣裳，所以命有德；昭侯藏敝裤，所以待有功。",
      cell(w_herb_bath, short_robe), "唐文宗袖经三浣，晋文公衣不重裘。"),
+])
+BANDS[74] = ("服之不衷", "卷二", "课", [
+    (cell(hemp_shoe, long_robe), "衣履不敝，不肯更为，世称尧帝；衣不经新，何由得故，妇劝桓冲。",
+     cell(swallow_pin, chest_four), "王氏之眉贴花钿，被韦固之剑所刺；贵妃之乳服诃子，为禄山之爪所伤。"),
+    (cell(guest_bed, grass), "姜氏翕和，兄弟每宵同大被；三章未遇，夫妻寒夜卧牛衣。",
+     cell(long_robe, mountain_layers), "绶带轻裘，羊叔子乃斯文主将；葛巾野服，陶渊明真陆地神仙。"),
+    (merge2(short_robe, w_four_books), "服之不衷，身之灾也；缊袍不耻，志独超欤。",),
+])
+
+BANDS[75] = ("出言有章", "卷三", "课", [
+    (cell(w_four_books, lips), "大学首重夫明新，小于莫先于应对。",
+     cell(face_side, w_four_books), "其容固宜有度，出言尤贵有章。"),
+    (cell(w_square_rule, chest_four), "智欲圆而行欲方，胆欲大而心欲小。",
+     cell(hut_tower, stele), "阁下足下，并称人之辞；不佞鲰生，皆自谦之语。"),
+    (cell(lips, face_side), "恕罪曰原宥，惶恐曰主臣。",
+     cell(swallow_pin, coins), "大春元、大殿选、大会状，举人之称不一；大秋元、大经元、大三元，士人之誉多殊。"),
+])
+
+BANDS[76] = ("云程发轫", "卷三", "课", [
+    (cell(stele, w_four_books), "大掾史，推美吏员；大柱石，尊称乡宦。",
+     cell(cart, guan_robe), "贺入学曰云程发轫，贺新冠曰元服加荣。"),
+    (cell(flag, cart), "贺人荣归，谓之锦旋；作商得财，谓之稇载。",
+     cell(grass, gold_ring), "谦送礼曰献芹，不受馈曰反璧。"),
+    (cell(coins, grass), "谢人厚礼曰厚贶，自谦利薄曰菲仪。",
+     cell(incense_burner, coins), "送行之礼，谓之赆仪；拜见之赀，名曰贽敬。"),
 ])
