@@ -1173,3 +1173,32 @@ BANDS[109] = ("燃犀方镜", "卷三", "课·器用", [
      cell(scroll, sword_sabre), "传檄可定，极言敌之易破；迎刃而解，甚言事之易为。"),
     (cell(jade_bi, scroll), "以铜为鉴，可整衣冠；以古为鉴，可知兴替。"),
 ])
+
+from dui_paint import (dragon_pearl, flame, butterfly, thorn_hairpin, earthworm_brick, seal_ribbon, silk_reel, cricket, rolled_sleeve, bird)
+
+BANDS[110] = ("孔方家兄", "卷三", "课·珍宝", [
+    (cell(mountain_layers, cloud), "山川之精英，每泄为至宝；乾坤之瑞气，恒结为奇珍。",
+     cell(w_sorghum_melon, flame), "故玉足以庇嘉谷，明珠可以御火灾。"),
+    (cell(fish, dragon_pearl), "鱼目岂可混珠，碔砆焉能乱玉。",
+     cell(stream_curves, coins), "黄金生于丽水，白银出自朱提。"),
+    (cell(coins, lambda d, b: coins(d, b, small=False)), "曰孔方，曰家兄，仅为钱号；曰青蚨，曰鹅眼，亦是钱名。",
+     cell(dragon_pearl, jade_gui), "可贵者明月夜光之珠，可珍者璠玙琬琰之玉。"),
+])
+
+BANDS[111] = ("照乘连城", "卷三", "课·珍宝", [
+    (cell(stele, jade_gui), "宋人以燕石为玉，什袭缇巾之中；楚王以璞玉为石，两刖卞和之足。",
+     cell(dragon_pearl, cart), "惠王之珠，光能照乘；和氏之壁，价重连城。"),
+    (cell(dragon_pearl, scroll), "鲛人泣泪成珠，宋人削玉为楮。",
+     cell(jade_bi, nuan_xi), "贤乃国家之宝，儒为席上之珍。"),
+    (cell(jade_gui, jade_bi), "王者聘贤，束帛加壁；真儒抱道，怀瑾握瑜。",
+     cell(mountain_layers, fish_boat), "雍伯多缘，种玉于蓝田而得美妇；太公奇遇，钓璜于渭水而遇文王。"),
+])
+
+BANDS[112] = ("抛砖引玉", "卷三", "课·珍宝", [
+    (cell(dragon_pearl, rolled_sleeve), "剖腹藏珠，爱财而不爱命；缠头作锦，助舞而更助娇。",
+     cell(dragon_pearl, jade_bi), "孟尝廉洁，克俾合浦还珠；相如忠勇，能使秦廷归璧。"),
+    (cell(thorn_hairpin, bird), "玉钗作燕飞，汉宫之异事；金钱成蝶舞，唐库之奇传。",
+     cell(coins, incense_burner), "广钱固可以通神，营利乃为鬼所笑。"),
+    (cell(earthworm_brick, jade_bi), "以小致大，谓之抛砖引玉；不知所贵，谓之买椟还珠。",
+     cell(jade_bi, flame), "贤否罹害，如玉石俱焚；贪得无厌，虽辎珠必算。"),
+])
