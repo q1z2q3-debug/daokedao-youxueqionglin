@@ -1202,3 +1202,30 @@ BANDS[112] = ("抛砖引玉", "卷三", "课·珍宝", [
     (cell(earthworm_brick, jade_bi), "以小致大，谓之抛砖引玉；不知所贵，谓之买椟还珠。",
      cell(jade_bi, flame), "贤否罹害，如玉石俱焚；贪得无厌，虽辎珠必算。"),
 ])
+
+BANDS[113] = ("铜臭阿堵", "卷三", "课·珍宝", [
+    (cell(coins, long_robe), "崔烈以钱买官，人皆恶其铜臭；秦嫂不敢视叔，自言畏其多金。",
+     cell(rain, coins), "熊衮父亡，天乃雨钱助葬；仲儒家窘，天乃雨金济贫。"),
+    (cell(coins, silk_reel), "汉杨震畏四知而辞金，唐太宗因惩贪而赐绢。",
+     cell(scroll, coins), "晋鲁褒作钱神论，尝以钱为孔方兄；王夷甫口不言钱，乃谓钱为阿堵物。"),
+    (cell(guest_bed, coins), "然而床头金尽，壮士无颜；囊内钱空，阮郎羞涩。",
+     cell(jade_bi, coins), "但匹夫不可怀壁，人生孰不爱财。"),
+])
+
+BANDS[114] = ("贯朽粟陈", "卷三", "课·贫富", [
+    (cell(water_clock, cloud), "命之修短有数，人之富贵在天。",
+     cell(hut_fence, long_robe), "惟君子安贫，达人知命。"),
+    (cell(coins, w_sorghum_melon), "贯朽粟陈，称羡财多之谓；紫标黄榜，封记钱库之名。",
+     cell(coins, hut_tower), "贪爱钱物，谓之钱愚；好置由宅，谓之地癖。"),
+    (cell(coins, long_robe), "守钱虏，讥蓄财而不散；落魄夫，谓失业之无依。",
+     cell(hut_fence, mountain_layers), "贫者地无立锥，富者田连阡陌。"),
+])
+
+BANDS[115] = ("悬磬儋石", "卷三", "课·贫富", [
+    (cell(stone_chime, empty_ladle), "室如悬磬，言其甚窘；家无儋石，谓其极贫。",
+     cell(empty_ladle, stele), "无米曰在陈，守死曰待毙。"),
+    (cell(coins, water_clock), "富足曰殷实，命蹇曰数奇。",
+     cell(fish, empty_ladle), "甦涸鲋，乃济人之急；呼庚癸，是乞人之粮。"),
+    (cell(hut_fence, flame), "家徒壁立，司马相如之贫；扊扅为炊，秦百里奚之苦。",
+     cell(patched_child, flame), "鹄形菜色，皆穷民饥饿之形；炊骨爨骸，谓军中乏粮之惨。"),
+])
