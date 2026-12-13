@@ -1024,3 +1024,30 @@ BANDS[97] = ("羔酒自劳", "卷三", "课·饮食", [
     (cell(straw_sandal, melon_fruit), "安步可以当车，晚食可以当肉。",
      cell(grass_root, porridge_pot), "饮食贫难，曰半菽不饱；厚恩图报，曰每饭不忘。"),
 ])
+
+from dui_paint import (ice_floes, hall_wind, library_pavilion, w_gold_jade, scroll, pine,
+                       grass_root, moon_west, army_camp, hut_fence, bamboo, gate, stele)
+
+BANDS[98] = ("兵厨之扰", "卷三", "课·饮食", [
+    (cell(w_feast_fairy, grass_root), "谢扰人曰兵厨之扰，谦待薄曰草具之陈。",
+     cell(porridge_pot, w_gold_jade), "白饭青刍，待仆马之厚；炊金爨玉，谢款客之隆。"),
+    (cell(moon_west, ice_floes), "家贫待客，但知抹月披风；冬月邀宾，乃曰敲冰煮茗。",
+     cell(w_wine_pot_tea_stove, olive_grape), "君侧元臣，若作酒醴之麴蘖；朝中冢宰，若作和羹之盐梅。"),
+    (cell(crowd_door, porridge_pot), "宰肉甚均，陈平见重于父老；戛羹示尽，邱嫂心厌乎汉高。",
+     cell(w_drunk_chess, army_camp), "毕卓为吏部而盗酒，逸兴太豪；越王爱士卒而投醪，战气百倍。"),
+])
+
+BANDS[99] = ("惩羹吹齑", "卷三", "课·饮食", [
+    (cell(porridge_pot, w_books_wine), "惩羹吹齑，谓人惩前警后；酒囊饭袋，谓人少学多餐。",
+     cell(stream_curves, pillow_dream), "隐逸之士，漱石枕流；沉湎之夫，藉糟枕麴。"),
+    (cell(w_feast_fairy, grass_root), "昏庸桀纣，胡为酒池肉林；苦学仲淹，惟有断齑画粥。",),
+])
+
+BANDS[100] = ("洪荒之世", "卷三", "课·宫室", [
+    (cell(hut_fence, palace), "洪荒之世，野处穴居；有巢以后，上栋下宇。",
+     cell(bamboo, pine), "竹苞松茂，谓制度之得宜；鸟革翚飞，谓创造之尽善。"),
+    (cell(palace, gate), "朝廷曰紫宸，禁门曰青琐。",
+     cell(scroll, hall_wind), "宰相职掌丝纶，内居黄阁；百官具陈章疏，敷奏丹墀。"),
+    (cell(library_pavilion, stele), "木天署，学士所居，紫薇省，中书所莅。",
+     cell(w_gold_jade, gate), "金马玉堂，翰林院宇；柏台乌府，御史衙门。"),
+])
