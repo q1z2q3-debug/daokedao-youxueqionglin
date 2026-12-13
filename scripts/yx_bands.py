@@ -1080,3 +1080,35 @@ BANDS[100] = ("洪荒之世", "卷三", "课·宫室", [
     (cell(library_pavilion, deep_pavilion), "木天署，学士所居，紫薇省，中书所莅。",
      cell(pagoda, stele), "金马玉堂，翰林院宇；柏台乌府，御史衙门。"),
 ])
+
+from dui_paint import (w_birds_pair, tower, peach_branch, qin, hut_fence, incense_burner, deep_pavilion, brush,
+                       moon_tower, hut_tower, blossom, horse_mount, swallow_pin, red_door,
+                       guest_bed, pavilion_farewell, book_window, hall_wind, library_pavilion,
+                       mountain_steep, w_wall_pass, petals)
+
+BANDS[101] = ("布政司", "卷三", "课·宫室", [
+    (cell(stele, gate), "布政司，称为藩府，按察司，系是臬司。",
+     cell(peach_branch, qin), "潘岳种桃于满县，人称花县；子贱鸣琴以治邑，故曰琴堂。"),
+    (cell(gate, hut_fence), "潭府是仕宦之家，衙门乃隐逸之宅。",
+     cell(incense_burner, hut_tower), "贺人有喜，曰门阑蔼瑞；谢人过访，曰蓬荜生辉。"),
+    (cell(deep_pavilion, blossom), "美奂美仑，礼称屋宇之高华；肯构肯堂，书言父子之同志。",
+     cell(brush, palace), "土木方兴，曰经始；创造已毕，曰落成。"),
+])
+
+BANDS[102] = ("楼高摘星", "卷三", "课·宫室", [
+    (cell(tower, hut_tower), "楼高可以摘星，屋小仅堪容膝。",
+     cell(blossom, horse_mount), "寇莱公庭除之外，只可栽花；李文靖厅事之前，仅容旋马。"),
+    (cell(w_birds_pair, hut_fence), "恭贺屋成，曰燕贺；自谦屋小，曰蜗庐。",
+     cell(gate, red_door), "民家名曰闾阎，贵族称为阀阅。"),
+    (cell(red_door, hut_tower), "朱门乃富豪之第，白屋是布衣之家。",
+     cell(guest_bed, pavilion_farewell), "客舍曰逆旅，馆驿曰邮亭。"),
+])
+
+BANDS[103] = ("芸窗", "卷三", "课·宫室", [
+    (cell(book_window, gate), "书室曰芸窗，朝廷曰魏阙。",
+     cell(library_pavilion, hall_wind), "成均辟雍，皆国学之号；黉宫胶序，乃乡学之称。"),
+    (cell(hut_tower, red_door), "笑人善忘，曰徙宅忘妻；讥人不谨，曰开门揖盗。",
+     cell(mountain_steep, coins), "何楼所市，皆滥恶之物；垄断独登，讥专利之人。"),
+    (cell(hut_fence, gate), "荜门圭窦，系贫士之居；瓮牖绳枢，皆窭人之室。",
+     cell(gate, w_wall_pass), "宋寇准真是北门锁钥，檀道济不愧万里长城。"),
+])
