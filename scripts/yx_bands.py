@@ -1112,3 +1112,35 @@ BANDS[103] = ("芸窗", "卷三", "课·宫室", [
     (cell(hut_fence, gate), "荜门圭窦，系贫士之居；瓮牖绳枢，皆窭人之室。",
      cell(gate, w_wall_pass), "宋寇准真是北门锁钥，檀道济不愧万里长城。"),
 ])
+
+from dui_paint import (w_board_brush, w_chant, w_cane_zheng, qin, deep_pavilion, boatman)
+from dui_paint import (inkstone, scroll, brush_rack, fish_boat, boat_wave, w_courier_boat,
+                       fan, flute, qin_se, sword_sabre, cart, jade_bi, w_wine_pot_tea_stove, armor, bow,
+                       fish, curtain_pillow, w_cap_staff_water, w_bamboo_leaf_cup)
+
+BANDS[104] = ("管城中书", "卷三", "课·器用", [
+    (cell(person, w_board_brush), "一人之所需，百工斯为备。",
+     cell(brush, scroll), "但用则各适其用，而名则每异其名。"),
+    (cell(brush, inkstone), "管城子、中书君，悉为笔号；石虚中、即墨侯，皆为砚称。",
+     cell(inkstone, scroll), "墨为松使者，纸号楮先生。"),
+    (cell(scroll, inkstone), "纸曰剡藤，又曰玉版；墨曰陈玄，又曰龙脐。",
+     cell(brush, w_chant), "共笔砚，同富之谓；付衣钵，传道之称。"),
+])
+
+BANDS[105] = ("干将便面", "卷三", "课·器用", [
+    (cell(inkstone, sword_sabre), "笃志业儒，曰磨穿铁砚；弃文就武，曰安用毛锥。",
+     cell(sword, fan), "剑有干将镆鎁之名，扇有仁风便面之号。"),
+    (cell(fan, flute), "何谓箑，亦扇之名；何谓籁，有声之谓。",
+     cell(boatman, boat_wave), "小舟名蚱蜢，巨舰曰艨艟。"),
+    (cell(cart, jade_bi), "金根是皇后之车，菱花乃妇人之镜。",
+     cell(w_wine_pot_tea_stove, flute), "银凿落原是酒器，玉参差乃是箫名。"),
+])
+
+BANDS[106] = ("刻舟胶柱", "卷三", "课·器用", [
+    (cell(fish_boat, qin), "刻舟求剑，固而不通；胶柱鼓瑟，拘而不化。",
+     cell(w_bamboo_leaf_cup, deep_pavilion), "斗筲言其器小，梁栋谓是大材。"),
+    (cell(sword, bow), "铅刀无一割之利，强弓有六石之名。",
+     cell(w_cane_zheng, fish), "杖以鸠名，因鸠喉之不噎；钥同鱼样，取鱼目之常醒。"),
+    (cell(armor, w_wine_pot_tea_stove), "兜鍪系是头盔，叵罗乃为酒器。",
+     cell(sword_sabre, curtain_pillow), "短剑名匕首，毡毯曰氍毹。"),
+])
