@@ -957,3 +957,37 @@ BANDS[91] = ("徒读父书", "卷三", "课", [
     (cell(thorn_weed, flag), "拔去一丁，谓除一害；又生一秦，是增一仇。",
      cell(ear_three, crowd_door), "戒轻言，曰恐属垣有耳；戒轻敌，曰无谓秦无人。"),
 ])
+
+
+
+
+from dui_paint import (crowd_door, army_camp, mountain_layers, jia, moon_west, child_horns, kick_ball,
+                       lips, thunder_cloud, loom_cut, moon_water, grass_root, wine_house,
+                       porridge_pot, ivory_chopsticks, flame, leaves_falling, palace, armor,
+                       pillow_dream, w_birds_pair, w_ox, coins, sheep, grass, stele,
+                       stream_curves)
+
+BANDS[92] = ("助桀为虐", "卷三", "课", [
+    (cell(army_camp, mountain_layers), "同恶相帮，谓之助桀为虐；贪心无厌，谓之得陇望蜀。",
+     cell(jia, moon_west), "当知器满则倾，须知物极必反。"),
+    (cell(child_horns, kick_ball), "喜嬉戏名为好弄，好笑谑谓之诙谐。",
+     cell(lips, thunder_cloud), "谗口交加，市中可信有虎；众奸鼓衅，聚蚊可以成雷。"),
+    (cell(loom_cut, moon_water), "萋菲成锦，谓谮人之酿祸；含沙射影，言鬼蜮之害人。",
+     cell(grass_root, wine_house), "针砭所以治病；鸩毒必至杀人。"),
+])
+
+BANDS[93] = ("笑里藏刀", "卷三", "课", [
+    (cell(face_side, sword_sabre), "李义府阴柔害物，人谓之笑里藏刀；李林甫奸诡谄人，世谓之口蜜腹剑。",
+     cell(porridge_pot, ivory_chopsticks), "代人作事，曰代庖；与人设谋，曰借箸。"),
+    (cell(flame, leaves_falling), "见事极真，曰明若观火；对敌易胜，曰势若摧枯。",
+     cell(palace, armor), "汉武内多欲而外施仁义，廉颇先国难而后私仇。"),
+    (cell(pillow_dream, w_birds_pair), "卧榻之侧，岂容他人鼾睡，宋太祖之语；一统之世，真是胡越一家，唐太宗之时。",
+     cell(palace, w_ox), "至若景泰以吕易嬴，是嬴亡于庄襄之手：弱晋以牛易马，是马灭于怀愍之时。"),
+])
+
+BANDS[94] = ("中宗点筹", "卷三", "课", [
+    (cell(ivory_chopsticks, coins), "中宗亲为点筹于韦后，秽播千秋；明皇赐洗儿钱于贵妃，臭遗万代。",
+     cell(w_birds_pair, crowd_door), "非类相从，不如鹑鹊；父子同牝，谓之聚麀。"),
+    (cell(palace, grass), "以下淫上谓之烝，野合奸伦谓之乱。",
+     cell(stele, stream_curves), "从来淑慝殊途，惟在后人法戒；欺世情浊异品，全赖吾辈激扬。"),
+])
