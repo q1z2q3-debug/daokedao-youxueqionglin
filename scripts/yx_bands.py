@@ -928,3 +928,32 @@ BANDS[88] = ("季布一诺", "卷三", "课", [
     (cell(palace, w_four_books), "当今之世，不但君择臣，臣亦择君；受命之主，不独创业难，守成亦不易。",
      cell(stele, chest_four), "生平所为皆可对人言，司马光之自信；运用之妙惟存乎一心，岳武穆之论兵。"),
 ])
+
+from dui_paint import (bow, powder_rouge, tube_sky, seal_ribbon, boat_wave, mountain_steep, go_board, w_cross_hands, high_tower, w_visit)
+
+BANDS[89] = ("不修边幅", "卷三", "课", [
+    (cell(long_robe, mountain_steep), "不修边幅，谓人不饰仪容；不立崖岸，谓人天性和乐。",
+     cell(grass, thorn_weed), "蕞尔幺麽，言其甚小；卤莽灭裂，言其不精。"),
+    (cell(bamboo_book, moss_step), "误处皆缘不学，强作乃成自然。",
+     cell(moss_step, w_visit), "求事速成曰躐等，过于礼貌曰足恭。"),
+    (cell(face_side, high_tower), "假忠厚者谓之乡愿，出人群者谓之巨擘。",
+     cell(boat_wave, go_board), "孟浪由于轻浮，精详出于暇豫。"),
+])
+
+BANDS[90] = ("流芳百世", "卷三", "课", [
+    (cell(incense_burner, thorn_weed), "为善则流芳百世，为恶则遗臭万年。",
+     cell(grass, coins), "过多曰稔恶，罪满曰贯盈。"),
+    (cell(powder_rouge, hut_tower), "尝见冶容诲淫，须知慢藏诲盗。",
+     cell(tube_sky, water_clock), "管中窥豹，所见不多；坐井观天，知识不广。"),
+    (cell(sword_sabre, palace), "无势可乘，英雄无用武之地；有道则见，君子有展采之恩。",
+     cell(straw_sandal, ding), "求名利达，曰捷足先得；慰士迟滞，曰大器晚成。"),
+])
+
+BANDS[91] = ("徒读父书", "卷三", "课", [
+    (cell(bamboo_book, stele), "不知通变，曰徒读父书；自作聪明，曰徒执己见。",
+     cell(face_side, lips), "浅见曰肤见，俗言曰俚言。"),
+    (cell(high_tower, moon_west), "识时务者为俊杰，昧先几者非明哲。",
+     cell(brush, w_four_books), "村夫不识一丁，愚者岂无一得。"),
+    (cell(thorn_weed, flag), "拔去一丁，谓除一害；又生一秦，是增一仇。",
+     cell(ear_three, crowd_door), "戒轻言，曰恐属垣有耳；戒轻敌，曰无谓秦无人。"),
+])
