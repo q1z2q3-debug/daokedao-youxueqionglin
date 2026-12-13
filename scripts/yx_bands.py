@@ -1144,3 +1144,32 @@ BANDS[106] = ("刻舟胶柱", "卷三", "课·器用", [
     (cell(armor, w_wine_pot_tea_stove), "兜鍪系是头盔，叵罗乃为酒器。",
      cell(sword_sabre, curtain_pillow), "短剑名匕首，毡毯曰氍毹。"),
 ])
+
+from dui_paint import (paixiao, bridge, w_nets, nuan_xi, flag, w_drum_soldiers, hoe_man,
+                       w_child_hat_angler_coat, w_stove_lamp, water_clock, jade_gui, lamp)
+
+BANDS[107] = ("宝鸭烛奴", "卷三", "课·器用", [
+    (cell(qin, bow), "琴名绿绮焦桐，弓号乌号繁弱。",
+     cell(incense_burner, lamp), "香炉曰宝鸭，烛台曰烛奴。"),
+    (cell(incense_burner, boat_wave), "龙涎鸡舌，悉是香茗；鹢首鸭头，别为船号。",
+     cell(jade_bi, lamp), "寿光客，是妆台无尘之镜；长明公，是梵堂不灭之灯。"),
+    (cell(hoe_man, w_child_hat_angler_coat), "桔槔是田家之水车，袯襫是农夫之雨具。",
+     cell(porridge_pot, paixiao), "乌金，炭之美誉；忘归，矢之别名。"),
+])
+
+BANDS[108] = ("刁斗画图", "卷三", "课·器用", [
+    (cell(w_drum_soldiers, scroll), "夜可击，朝可炊，军中刁斗；云汉热，北风寒，刘褒画图。",
+     cell(w_cane_zheng, w_nets), "勉人发愤，曰猛着祖鞭；求人宥罪，曰幸开汤网。"),
+    (cell(flag, bow), "拔帜立帜，韩信之计甚奇；楚弓楚得，楚王所见未大。",
+     cell(qin, nuan_xi), "董安于性缓，常佩弦以自急；西门豹性急，常佩韦以自宽。"),
+    (cell(porridge_pot, sword_sabre), "汉孟敏尝堕甑不顾，知其无益；宋太祖谓犯法有剑，正欲立成。",
+     cell(fan, w_chant), "王衍清谈，常持麈尾；横渠讲易，每拥皋比。"),
+])
+
+BANDS[109] = ("燃犀方镜", "卷三", "课·器用", [
+    (cell(bridge, jade_gui), "尾生抱桥而死，固执不通；楚妃守符而亡，贞信可录。",
+     cell(lamp, jade_bi), "温桥昔燃犀，照见水族之鬼怪；秦政有方镜，照见世人之邪心。"),
+    (cell(cart, coins), "车载斗量之人，不可胜数；南金东箭之品，实是堪奇。",
+     cell(scroll, sword_sabre), "传檄可定，极言敌之易破；迎刃而解，甚言事之易为。"),
+    (cell(jade_bi, scroll), "以铜为鉴，可整衣冠；以古为鉴，可知兴替。"),
+])
