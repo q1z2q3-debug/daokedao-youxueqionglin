@@ -991,3 +991,36 @@ BANDS[94] = ("中宗点筹", "卷三", "课", [
     (cell(palace, grass), "以下淫上谓之烝，野合奸伦谓之乱。",
      cell(stele, stream_curves), "从来淑慝殊途，惟在后人法戒；欺世情浊异品，全赖吾辈激扬。"),
 ])
+
+from dui_paint import (w_feast_fairy, tea_wine, jia, w_wine_pot_tea_stove, wine_house,
+                       w_bamboo_leaf_cup, w_sorghum_melon, w_stove_lamp, w_chrys_wine,
+                       olive_grape, w_drunk_chess, dust_pot, w_books_wine, fish_jump,
+                       hut_fence, porridge_pot, flame, melon_fruit, lips, crowd_door,
+                       straw_sandal, grass_root, drum, incense_burner)
+
+BANDS[95] = ("甘脆肥脓", "卷三", "课·饮食", [
+    (cell(w_feast_fairy, w_sorghum_melon), "甘脆肥脓，命曰腐肠之药；羹藜含糗，难语太牢之滋。",
+     cell(tea_wine, w_sorghum_melon), "御食曰珍馐，白米曰玉粒。"),
+    (cell(jia, w_wine_pot_tea_stove), "好酒曰青州从事，次酒曰平原督邮。",
+     cell(wine_house, w_bamboo_leaf_cup), "鲁酒茅柴，皆为薄酒；龙团雀舌，尽是香茗。"),
+    (cell(w_stove_lamp, w_sorghum_melon), "待人礼衰，曰醴酒不设；款客甚薄，曰脱粟相留。",
+     cell(w_chrys_wine, olive_grape), "竹叶青，状元红，俱为美酒；葡萄绿，珍珠红，悉是香醪。"),
+])
+
+BANDS[96] = ("五斗解酲", "卷三", "课·饮食", [
+    (cell(w_drunk_chess, tea_wine), "五斗解酲，刘伶独溺于酒；两腋生风，卢仝偏嗜乎茶。",
+     cell(w_bamboo_leaf_cup, w_sorghum_melon), "茶曰酪奴，又曰瑞草；米曰白粲，又曰长腰。"),
+    (cell(jia, dust_pot), "太羹玄酒，亦可荐馨；尘饭涂羹，焉能充饿。",
+     cell(w_wine_pot_tea_stove, w_stove_lamp), "酒系杜康所造，腐乃淮南所为。"),
+    (cell(fish_jump, hut_fence), "僧谓鱼曰水梭花，僧谓鸡曰穿篱菜。",
+     cell(fish_jump, porridge_pot), "临渊羡鱼，不如退而结网；扬汤止沸，不如去火抽薪。"),
+])
+
+BANDS[97] = ("羔酒自劳", "卷三", "课·饮食", [
+    (cell(w_sorghum_melon, melon_fruit), "羔酒自劳，田家之乐；含哺鼓腹，盛世之风。",
+     cell(porridge_pot, lips), "人贪食曰徒餔餟，食不敬曰嗟来食。"),
+    (cell(w_feast_fairy, face_side), "多食不厌，谓之饕餮之徒；见食垂涎，谓有欲炙之色。",
+     cell(crowd_door, incense_burner), "未获同食，曰向隅；谢人赐食，曰饱德。"),
+    (cell(straw_sandal, melon_fruit), "安步可以当车，晚食可以当肉。",
+     cell(grass_root, porridge_pot), "饮食贫难，曰半菽不饱；厚恩图报，曰每饭不忘。"),
+])
