@@ -1416,3 +1416,59 @@ BANDS[136] = ("万里长城", "卷四", "课·制作", [
     (cell(inkstone, bamboo_book), "笔乃蒙恬所造，纸乃蔡伦所为。",
      cell(long_robe, scroll), "凡今人之利用，皆古圣之前民。"),
 ])
+
+BANDS[137] = ("岐轩之术", "卷四", "课·技艺", [
+    (cell(w_herb_bath, hut_tower), "医士业岐轩之术，称曰国手；地师习青乌之书，号曰堪舆。",
+     cell(w_herb_bath, scroll), "卢医扁鹊，古之名医；郑虔崔白，古之名画。"),
+    (cell(scroll, dragon), "晋郭璞得青囊经，故善卜筮地理；孙思邈得龙宫方，能医虎口龙鳞。",
+     cell(w_chant, scroll), "善卜者，是君平詹尹之流；善相者，即唐举子卿之亚。"),
+    (cell(sun_clear, silk_reel), "推命之士即星士，绘图之士曰丹青。",
+     cell(jade_bi, w_board_brush), "大风鉴，相士之称；大工师，木匠之誉。"),
+])
+
+BANDS[138] = ("公输木鸢", "卷四", "课·技艺", [
+    (cell(cart, long_robe), "若王良，若造父，皆善御之人；东方朔，淳于髡，系滑稽之辈。",
+     cell(cloud, scroll), "称善卜卦者，曰今之鬼谷；称善记怪者，曰古之董狐。"),
+    (cell(sun_clear, bamboo_book), "称诹日之人曰太史，称书算之人曰掌文。",
+     cell(coins, bow), "掷骰者，喝雉呼卢；善射者，穿杨贯虱。"),
+    (cell(w_board_brush, scroll), "樗蒱之戏，乃云双陆；橘中之乐，是说围棋。",
+     cell(long_robe, cart), "陈平作傀儡，解汉高白登之围；孔明造木牛，辅刘备运粮之计。"),
+    (cell(bird, dragon), "公输子削木鸢，飞天至三日而不下；张僧繇画壁龙，点睛则雷电而飞腾。",
+     cell(long_robe, scroll), "然奇技似无益于人，而百艺则有济于用。"),
+])
+
+BANDS[139] = ("桁杨雨润", "卷四", "课·讼狱", [
+    (cell(long_robe, jade_bi), "世人惟不平则鸣，圣人以无讼为贵。",
+     cell(stele, sun_clear), "上有恤刑之主，桁杨雨润；下无冤枉之民，肺石风清。"),
+    (cell(hut_tower, w_grasses), "虽囹圄便是福堂，而画地亦可为狱。",
+     cell(patched_child, cloud), "与人搆讼，曰鼠牙雀角之争；罪人诉冤，有抢地吁天之惨。"),
+    (cell(dragon, w_grasses), "狴犴猛犬而能守，故狱门画狴犴之形；棘木外刺而里直，故听讼在棘木之下。",
+     cell(stele, scroll), "乡亭之系有岸，朝廷之系有狱，谁敢作奸犯科；死者不可复生，刑者不可复续，上当原情定罪。"),
+])
+
+BANDS[140] = ("请公入瓮", "卷四", "课·讼狱", [
+    (cell(hut_tower, stele), "囹圄是周狱，羑里是商牢。",
+     cell(silk_reel, scroll), "桎梏之设，乃拘罪人之具；缧绁之中，岂无贤者之冤。"),
+    (cell(bird, fish), "两争不放，谓之鹬蚌相持；无辜牵连，谓之池鱼受害。",
+     cell(porridge_pot, cart), "请公入瓮，周兴自作其孽；下车泣罪，夏禹深痛其民。"),
+    (cell(scroll, w_grasses), "好讼曰健讼，挂告曰株连。",
+     cell(w_chant, stele), "为人息讼，谓之释纷；被人栽冤，谓之嫁祸。"),
+])
+
+BANDS[141] = ("桁杨雨润之治", "卷四", "课·讼狱", [
+    (cell(stele, armor), "徒配曰城旦，遣戍是问军。",
+     cell(bamboo_book, w_cane_zheng), "三尺乃朝廷之法，三木是罪人之刑。"),
+    (cell(scroll, flame), "古之五刑，墨劓剕宫大辟；今之律例，笞杖死罪徒流。",
+     cell(long_robe, stele), "上古时削木为吏，今日之淳风安在；唐太宗纵囚归狱，古人之诚信可嘉。"),
+    (cell(w_grasses, jade_bi), "花落讼庭间，草生囹圄静，歌何易治民之间；吏从冰上立，人在镜中行，颂卢奂折狱之清。",
+     cell(w_herb_bath, w_sorghum_melon), "可见治乱之药石，刑罚为重；兴平之梁肉，德教为先。"),
+])
+
+BANDS[142] = ("鹫岭祗园", "卷四", "课·释道鬼神", [
+    (cell(lotus, scroll), "如来释迦，即是牟尼，原系成佛之祖；老聃李耳，即是道君，乃是道教之宗。",
+     cell(hut_tower, w_sorghum_melon), "鹫岭祗园，皆属佛国；交梨火枣，尽是仙丹。"),
+    (cell(long_robe, incense_burner), "沙门称释，始于晋道安；中国有佛，始于汉明帝。",
+     cell(long_robe, cloud), "篯铿即是彭祖，八百高年；许逊原宰旌阳，一家超举。"),
+    (cell(cloud, hut_tower), "波罗犹云彼岸，紫府即是仙宫。",
+     cell(hut_tower, bell), "曰上方，曰梵刹，总是佛场；曰真宇，曰蕊珠，皆称仙境。"),
+])
