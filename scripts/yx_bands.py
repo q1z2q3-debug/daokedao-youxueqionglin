@@ -1310,3 +1310,30 @@ BANDS[124] = ("才储八斗", "卷四", "课·文事", [
     (cell(bird, scroll), "孔子作春秋，因获麟而绝笔，故曰麟经。",
      cell(scroll, sword_sabre), "荣于华衮，乃春秋一字之褒；严于斧铖，乃春秋一字之贬。"),
 ])
+
+BANDS[125] = ("七步奇才", "卷四", "课·文事", [
+    (cell(scroll, bird), "缣缃黄卷，总谓经书；雁帛鸾笺，通称简札。",
+     cell(scroll, inkstone), "锦心绣口，李太白之文章；铁画银钩，王羲之之字法。"),
+    (cell(scroll, cart), "雕虫小技，自谦文学之卑；倚马可待，羡人作文之速。",
+     cell(long_robe, stele), "称人近来进德，曰士别三日，当刮目相看；羡人学业精通，曰面璧九年，始有此神悟。"),
+    (cell(hut_tower, long_robe), "五凤楼手，称文字之精奇；七步奇才，羡天才之敏捷。",
+     cell(w_chant, scroll), "誉才高，曰今之班马；羡诗工，曰压倒元白。"),
+])
+
+BANDS[126] = ("青钱万选", "卷四", "课·文事", [
+    (cell(scroll, w_wine_pot_tea_stove), "汉晁错多智，景帝号为智囊；高仁裕多诗，时人谓之诗窖。",
+     cell(long_robe, w_chant), "骚客即是诗人，誉髦乃称美士。"),
+    (cell(scroll, inkstone), "自古诗称李杜，至今字仰钟王。",
+     cell(cloud, coins), "白雪阳春，是难和难赓之韵；青钱万选，乃屡试屡中之文。"),
+    (cell(cloud, qin), "惊神泣鬼，皆言词赋之雄豪；遏云绕梁，原是歌音之嘹喨。",
+     cell(scroll, w_chant), "涉猎不精，是多学之弊；吚唔呫哔，皆读书之声。"),
+])
+
+BANDS[127] = ("文不加点", "卷四", "课·文事", [
+    (cell(bamboo_book, scroll), "连篇累牍，总说多文；寸楮尺素，通称简札。",
+     cell(w_board_brush, coins), "以物求文，谓之润笔之资；因文得钱，乃曰稽古之力。"),
+    (cell(silk_reel, scroll), "文章全美，曰文不加点；文章奇异，曰机杼一家。",
+     cell(scroll, bamboo_rail), "应试无文，谓之曳白；书成绣梓，谓之杀青。"),
+    (cell(silk_reel, scroll), "袜线之才，自谦才短；记问之学，自愧学肤。",
+     cell(long_robe, cart), "裁诗曰推敲，旷学曰作辍。"),
+])
