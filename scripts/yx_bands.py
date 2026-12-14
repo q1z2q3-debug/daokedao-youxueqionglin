@@ -1,3 +1,4 @@
+from dui_paint import sun_crow, hen_pig, tiger, dragon
 from dui_paint import (melon_fruit, two_ducks, long_robe, w_auspice, w_moon_stars, stars_east,
                        w_sunset_cloud, white_general, eyes_brows, w_snow_frost_hair,
                        w_cane_zheng, w_dipper_sun, water_clock, stele, w_dawn_dusk,
@@ -15,9 +16,18 @@ from dui_paint import (melon_fruit, two_ducks, long_robe, w_auspice, w_moon_star
                        w_new_old, powder_rouge, wine_house, crowd_door, fan,
                        seal_ribbon, jade_gui, cart, w_visit, tea_wine, guest_bed, armor, coins, lamp, w_ink_paper,
                        w_horse_peng)
+from dui_paint import (w_scholar_monk, talisman, pagoda, dust_pot, goose, gourd_world, beast,
+                       qilin, phoenix, horse, horse_mount, ox_plow, sheep, duck_short, goose_flock,
+                       cat_sit, w_ant_bees, peacock, hare_fox, hound, deer, two_pheasants, gate,
+                       blossom, cloud, elephant, melon_fruit, two_ducks, swallow)
+
+from dui_paint import hat_robe, tea_wine, phoenix, patched_child, profile, ox_plow, sun_clear, gate,\
+    crowd_door, rabbit, sword, rainbow, coins, crane, armor, cricket, w_two_insects, bird, bird_wing, stele, horse
+
 # -*- coding: utf-8 -*-
 
 """幼学琼林「六格句图」画具分配：一课三排六格，一格一句（一句内含上下半句）。"""
+
 
 
 def cell(a, b):
@@ -1455,7 +1465,7 @@ BANDS[140] = ("请公入瓮", "卷四", "课·讼狱", [
      cell(w_chant, stele), "为人息讼，谓之释纷；被人栽冤，谓之嫁祸。"),
 ])
 
-BANDS[141] = ("桁杨雨润之治", "卷四", "课·讼狱", [
+BANDS[141] = ("三尺三木", "卷四", "课·讼狱", [
     (cell(stele, armor), "徒配曰城旦，遣戍是问军。",
      cell(bamboo_book, w_cane_zheng), "三尺乃朝廷之法，三木是罪人之刑。"),
     (cell(scroll, flame), "古之五刑，墨劓剕宫大辟；今之律例，笞杖死罪徒流。",
@@ -1471,4 +1481,83 @@ BANDS[142] = ("鹫岭祗园", "卷四", "课·释道鬼神", [
      cell(long_robe, cloud), "篯铿即是彭祖，八百高年；许逊原宰旌阳，一家超举。"),
     (cell(cloud, hut_tower), "波罗犹云彼岸，紫府即是仙宫。",
      cell(hut_tower, bell), "曰上方，曰梵刹，总是佛场；曰真宇，曰蕊珠，皆称仙境。"),
+])
+
+BANDS[143] = ("和南稽首", "卷四", "课·释道鬼神", [
+    (cell(w_scholar_monk, long_robe), "和尚拜礼曰和南，道士拜礼曰稽首。",
+     cell(pagoda, talisman), "曰圆寂，曰荼毗，皆言和尚之死；曰羽化，曰尸解，悉言道士之亡。"),
+    (cell(w_chant, talisman), "女道曰巫，男道曰觋，自古攸分；男僧曰僧，女僧曰尼，从来有别。",
+     cell(long_robe, lotus), "羽客黄冠，皆称道士；上人比丘，并美僧人。"),
+    (cell(w_chant, coins), "檀越檀那，僧家称施主；烧丹炼汞，道士学神仙。",
+     cell(cloud, long_robe), "和尚自谦，谓之空桑子；道士诵经，谓之步虚声。"),
+])
+
+BANDS[144] = ("龙象庄严", "卷四", "课·释道鬼神", [
+    (cell(lotus, jade_bi), "菩者普也，萨者济也，尊称神祗，故有菩萨之誉。",
+     cell(dragon, elephant), "水行龙力大，陆行象力大，负荷佛法，故有龙象之称。"),
+    (cell(sun_clear, dust_pot), "儒家谓之世，释家谓之劫，道家谓之尘，俱谓俗缘之未脱；儒家曰精一，释家曰三昧，道家曰贞一，总言奥义之无穷。",
+     cell(inkstone, talisman), "儒家曰精一，释家曰三昧，道家曰贞一，总言奥义之无穷。"),
+    (cell(hemp_shoe, cloud), "达摩死后，手携只履西归；王乔朝君，舄化双凫下降。",
+     cell(straw_sandal, lambda d,b: goose(d,b,0.5,0.55)), "王乔朝君，舄化双凫下降。"),
+    (cell(w_grasses, cloud), "辟谷绝粒，神仙能服气炼形；不灭不生，释氏惟明心见性。",
+     cell(mountain_layers, blossom), "梁高僧谈经入妙，可使岩石点头，天花坠地；张虚靖炼丹既成，能令龙虎并伏，鸡犬俱升。"),
+])
+
+BANDS[145] = ("载鬼一车", "卷四", "课·释道鬼神", [
+    (cell(melon_fruit, gourd_world), "藏世界于一粟，佛法何其大；贮乾坤于一壶，道法何其玄。",
+     cell(cart, cloud), "妄诞之言，载鬼一车；高明之家，鬼瞰其室。"),
+    (cell(scroll, hut_tower), "无鬼论，作于晋之阮瞻；搜神记，撰于晋之干宝。",
+     cell(stele, talisman), "颜子渊，卜子商，死为地下修文郎；韩擒虎，寇莱公，死为阴司阎罗王。"),
+    (cell(w_grasses, cloud), "至若土谷之神曰社稷，干旱之鬼曰旱魃。",
+     cell(lambda d,b: beast(d,b,(168,160,144)), horn_belt), "魑魅魍魉，山川之祟；神荼郁垒，啖鬼之神。"),
+    (cell(cloud, cloud), "仕途偃蹇，鬼神为之揶揄；心地光明，吉神自为之呵护。",),
+])
+
+BANDS[146] = ("毛虫之长", "卷四", "课·鸟兽", [
+    (cell(lambda d,b: beast(d,b,(196,176,146),horn=(30,40)), tiger), "麟为毛虫之长，虎乃兽中之王。",
+     cell(phoenix, tortoise_shell), "麟凤龟龙，谓之四灵；犬豕与鸡，谓之三物。"),
+    (cell(horse, horse_mount), "騄駬骅骝，良马之号；太牢大武，乃牛之称。",
+     cell(lambda d,b: beast(d,b,(186,170,150),horn=(40,60)), sheep), "羊曰柔毛，又曰长髯主簿；豕名刚鬣，又曰乌喙将军。"),
+    (cell(goose_flock, duck_short), "鹅名舒雁，鸭号家凫。",
+     cell(hen_pig, goose_flock), "鸡有五德，故称之为德禽；雁性随阳，因名之曰阳鸟。"),
+])
+
+BANDS[147] = ("狐假虎威", "卷四", "课·鸟兽", [
+    (cell(cat_sit, dog_sit), "家狸乌圆，乃猫之誉；韩卢楚犷，皆犬之名。",
+     cell(deer, w_ant_bees), "麒麟驺虞，皆好仁之兽；螟螣蟊贼，皆害苗之虫。"),
+    (cell(fish, peacock), "无肠公子，螃蟹之名；绿衣使者，鹦鹉之号。",
+     cell(hare_fox, tiger), "狐假虎威，谓借势而为恶；养虎贻患，谓留祸之在身。"),
+    (cell(hare_fox, hound), "犹豫多疑，喻人之不决；狼狈相倚，比人之颠连。",
+     cell(bird, hut_tower), "胜负未分，不知鹿死谁手；基业易主，正如燕入他家。"),
+])
+
+BANDS[148] = ("刻鹄类鹜", "卷四", "课·鸟兽", [
+    (cell(goose_flock, two_pheasants), "雁到南方，先至为主，后至为宾；雉名陈宝，得雄则王，得雌则霸。",
+     cell(bird, duck_short), "刻鹄类鹜，为学初成；画虎类犬，弄巧成拙。"),
+    (cell(seal_ribbon, dragon), "美恶不称，谓之狗尾续貂；贪图不足，谓之蛇欲吞象。",
+     cell(gate, tiger), "祸去祸又至，曰前门拒虎，后门进狼；除凶不畏凶，曰不入虎穴，焉得虎子。"),
+    (cell(w_ant_bees, ox_plow), "鄙众趋利，曰群蚁附膻；谦己爱儿，曰老牛舐犊。",
+     cell(dragon, sheep), "无中生有，曰画蛇添足；进退两难，曰羝羊触藩。"),
+])
+
+BANDS[149] = ("杯中蛇影", "卷四", "课·鸟兽", [
+    (cell(tea_wine, horse), "杯中蛇影，自起猜疑；塞翁失马，难分祸福。",
+     cell(dragon, phoenix), "龙驹凤雏，晋闵鸿夸吴中陆士龙之异；伏龙凤雏，司马徽称孔明庞士元之奇。"),
+    (cell(patched_child, lambda d,b: beast(d,b,(150,140,132))), "吕后断戚夫人手足，号曰人彘；胡人腌契丹王尸骸，谓之帝羓。",
+     cell(lambda d,b: beast(d,b,(150,140,132)), lambda d,b: beast(d,b,(120,110,104))), "人之狠恶，同于梼杌；人之凶暴，类于穷奇。"),
+    (cell(hat_robe, cricket), "王猛见桓温，扪虱而谈当世之务；宁戚遇齐桓，扣角而取卿相之荣。",
+     cell(cart, w_two_insects), "楚王轼怒蛙，以昆虫之敢死；丙吉问牛喘，恐阴阳之失时。"),
+])
+
+BANDS[150] = ("苛政猛于虎", "卷四", "课·鸟兽", [
+    (cell(crowd_door, tiger), "以十人而制千虎，比言事之难胜；走韩卢而搏蹇兔，喻言敌之易摧。",
+     cell(hound, rabbit), "走韩卢而搏蹇兔，喻言敌之易摧。"),
+    (cell(bird, lambda d,b: bird_wing(d,b,0.7,0.4)), "兄弟如鹡鸰之相亲，夫妇如鸾凤之配偶。",
+     cell(phoenix, crane), "夫妇如鸾凤之配偶。"),
+    (cell(horse, w_cane_zheng), "有势莫能为，曰虽鞭之长，不及马腹；制小不用大，曰割鸡之小，焉用牛刀。",
+     cell(hen_pig, sword), "制小不用大，曰割鸡之小，焉用牛刀。"),
+    (cell(sun_crow, lambda d,b: beast(d,b,(120,110,104))), "鸟食母者曰枭，兽食父者曰獍。",
+     cell(tiger, armor), "苛政猛于虎，壮士气如虹。"),
+    (cell(coins, crane), "腰缠十万贯，骑鹤上扬州，谓仙人而兼富贵；盲人骑瞎马，夜半临深池，是险语之逼人闻。",
+     cell(patched_child, horse), "盲人骑瞎马，夜半临深池，是险语之逼人闻。"),
 ])
