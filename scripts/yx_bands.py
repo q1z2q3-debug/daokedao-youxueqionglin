@@ -1497,7 +1497,16 @@ BANDS[142] = ("鹫岭祗园", "卷四", "课·释道鬼神", [
      cell(hut_tower, bell), "曰上方，曰梵刹，总是佛场；曰真宇，曰蕊珠，皆称仙境。"),
 ])
 
-BANDS[143] = ("和南稽首", "卷四", "课·释道鬼神", [
+BANDS[143] = ("伊蒲馔", "卷四", "课·释道鬼神", [
+    (quad(porridge_pot, lotus, w_sorghum_melon, incense_burner), "伊蒲馔可以斋僧，青精饭亦堪供佛。",
+     quad(hut_tower, bell, lambda dr,bx: beast(dr,bx,(196,176,146)), w_sorghum_melon), "香积厨僧家所备，仙麟脯仙子所餐。"),
+    (quad(lotus, porridge_pot, w_sorghum_melon, w_ant_bees), "佛图澄显神通，咒莲生钵；葛仙翁作戏术，吐饭成蜂。",
+     quad(stream_curves, hemp_shoe, tea_wine, flame), "达摩一苇渡江，栾巴噀酒灭火。"),
+    (quad(stream_curves, cloud, melon_fruit, jade_bi), "吴猛画江成路，麻姑掷米成珠。",
+     quad(cloud, bell, talisman, cloud), "飞锡挂锡，谓僧人之行止；导引胎息，谓道士之修持。"),
+])
+
+BANDS[144] = ("和南稽首", "卷四", "课·释道鬼神", [
     (cell(w_scholar_monk, long_robe), "和尚拜礼曰和南，道士拜礼曰稽首。",
      cell(pagoda, talisman), "曰圆寂，曰荼毗，皆言和尚之死；曰羽化，曰尸解，悉言道士之亡。"),
     (cell(w_chant, talisman), "女道曰巫，男道曰觋，自古攸分；男僧曰僧，女僧曰尼，从来有别。",
@@ -1506,18 +1515,16 @@ BANDS[143] = ("和南稽首", "卷四", "课·释道鬼神", [
      cell(cloud, long_robe), "和尚自谦，谓之空桑子；道士诵经，谓之步虚声。"),
 ])
 
-BANDS[144] = ("龙象庄严", "卷四", "课·释道鬼神", [
-    (cell(lotus, jade_bi), "菩者普也，萨者济也，尊称神祗，故有菩萨之誉。",
-     cell(dragon, elephant), "水行龙力大，陆行象力大，负荷佛法，故有龙象之称。"),
-    (cell(sun_clear, dust_pot), "儒家谓之世，释家谓之劫，道家谓之尘，俱谓俗缘之未脱；儒家曰精一，释家曰三昧，道家曰贞一，总言奥义之无穷。",
-     cell(inkstone, talisman), "儒家曰精一，释家曰三昧，道家曰贞一，总言奥义之无穷。"),
-    (cell(hemp_shoe, cloud), "达摩死后，手携只履西归；王乔朝君，舄化双凫下降。",
-     cell(straw_sandal, lambda d,b: goose(d,b,0.5,0.55)), "王乔朝君，舄化双凫下降。"),
-    (cell(w_grasses, cloud), "辟谷绝粒，神仙能服气炼形；不灭不生，释氏惟明心见性。",
-     cell(mountain_layers, blossom), "梁高僧谈经入妙，可使岩石点头，天花坠地；张虚靖炼丹既成，能令龙虎并伏，鸡犬俱升。"),
+BANDS[145] = ("龙象庄严", "卷四", "课·释道鬼神", [
+    (quad(lotus, jade_bi, dragon, elephant), "菩者普也，萨者济也，尊称神祗，故有菩萨之誉。",
+     quad(dragon, elephant, lotus, jade_bi), "水行龙力大，陆行象力大，负荷佛法，故有龙象之称。"),
+    (quad(sun_clear, dust_pot, inkstone, talisman), "儒家谓之世，释家谓之劫，道家谓之尘，俱谓俗缘之未脱；儒家曰精一，释家曰三昧，道家曰贞一，总言奥义之无穷。",
+     quad(hemp_shoe, cloud, straw_sandal, lambda dr,bx: goose(dr,bx,0.5,0.55)), "达摩死后，手携只履西归；王乔朝君，舄化双凫下降。"),
+    (quad(w_grasses, cloud, lotus, lamp), "辟谷绝粒，神仙能服气炼形；不灭不生，释氏惟明心见性。",
+     quad(mountain_layers, blossom, tiger, dragon), "梁高僧谈经入妙，可使岩石点头，天花坠地；张虚靖炼丹既成，能令龙虎并伏，鸡犬俱升。"),
 ])
 
-BANDS[145] = ("载鬼一车", "卷四", "课·释道鬼神", [
+BANDS[146] = ("载鬼一车", "卷四", "课·释道鬼神", [
     (cell(melon_fruit, gourd_world), "藏世界于一粟，佛法何其大；贮乾坤于一壶，道法何其玄。",
      cell(cart, cloud), "妄诞之言，载鬼一车；高明之家，鬼瞰其室。"),
     (cell(scroll, hut_tower), "无鬼论，作于晋之阮瞻；搜神记，撰于晋之干宝。",
@@ -1527,7 +1534,7 @@ BANDS[145] = ("载鬼一车", "卷四", "课·释道鬼神", [
     (cell(cloud, cloud), "仕途偃蹇，鬼神为之揶揄；心地光明，吉神自为之呵护。",),
 ])
 
-BANDS[146] = ("毛虫之长", "卷四", "课·鸟兽", [
+BANDS[147] = ("毛虫之长", "卷四", "课·鸟兽", [
     (cell(lambda d,b: beast(d,b,(196,176,146),horn=(30,40)), tiger), "麟为毛虫之长，虎乃兽中之王。",
      cell(phoenix, tortoise_shell), "麟凤龟龙，谓之四灵；犬豕与鸡，谓之三物。"),
     (cell(horse, horse_mount), "騄駬骅骝，良马之号；太牢大武，乃牛之称。",
@@ -1536,7 +1543,7 @@ BANDS[146] = ("毛虫之长", "卷四", "课·鸟兽", [
      cell(hen_pig, goose_flock), "鸡有五德，故称之为德禽；雁性随阳，因名之曰阳鸟。"),
 ])
 
-BANDS[147] = ("狐假虎威", "卷四", "课·鸟兽", [
+BANDS[148] = ("狐假虎威", "卷四", "课·鸟兽", [
     (cell(cat_sit, dog_sit), "家狸乌圆，乃猫之誉；韩卢楚犷，皆犬之名。",
      cell(deer, w_ant_bees), "麒麟驺虞，皆好仁之兽；螟螣蟊贼，皆害苗之虫。"),
     (cell(fish, peacock), "无肠公子，螃蟹之名；绿衣使者，鹦鹉之号。",
@@ -1545,7 +1552,7 @@ BANDS[147] = ("狐假虎威", "卷四", "课·鸟兽", [
      cell(bird, hut_tower), "胜负未分，不知鹿死谁手；基业易主，正如燕入他家。"),
 ])
 
-BANDS[148] = ("刻鹄类鹜", "卷四", "课·鸟兽", [
+BANDS[149] = ("刻鹄类鹜", "卷四", "课·鸟兽", [
     (cell(goose_flock, two_pheasants), "雁到南方，先至为主，后至为宾；雉名陈宝，得雄则王，得雌则霸。",
      cell(bird, duck_short), "刻鹄类鹜，为学初成；画虎类犬，弄巧成拙。"),
     (cell(seal_ribbon, dragon), "美恶不称，谓之狗尾续貂；贪图不足，谓之蛇欲吞象。",
@@ -1554,7 +1561,7 @@ BANDS[148] = ("刻鹄类鹜", "卷四", "课·鸟兽", [
      cell(dragon, sheep), "无中生有，曰画蛇添足；进退两难，曰羝羊触藩。"),
 ])
 
-BANDS[149] = ("杯中蛇影", "卷四", "课·鸟兽", [
+BANDS[150] = ("杯中蛇影", "卷四", "课·鸟兽", [
     (cell(tea_wine, horse), "杯中蛇影，自起猜疑；塞翁失马，难分祸福。",
      cell(dragon, phoenix), "龙驹凤雏，晋闵鸿夸吴中陆士龙之异；伏龙凤雏，司马徽称孔明庞士元之奇。"),
     (cell(patched_child, lambda d,b: beast(d,b,(150,140,132))), "吕后断戚夫人手足，号曰人彘；胡人腌契丹王尸骸，谓之帝羓。",
@@ -1563,7 +1570,7 @@ BANDS[149] = ("杯中蛇影", "卷四", "课·鸟兽", [
      cell(cart, w_two_insects), "楚王轼怒蛙，以昆虫之敢死；丙吉问牛喘，恐阴阳之失时。"),
 ])
 
-BANDS[150] = ("苛政猛于虎", "卷四", "课·鸟兽", [
+BANDS[151] = ("苛政猛于虎", "卷四", "课·鸟兽", [
     (quad(crowd_door, tiger, hound, rabbit), "以十人而制千虎，比言事之难胜；走韩卢而搏蹇兔，喻言敌之易摧。",
      quad(bird, lambda dr,bx: bird_wing(dr,bx,0.7,0.35), phoenix, crane), "兄弟如鹡鸰之相亲，夫妇如鸾凤之配偶。"),
     (quad(horse, w_cane_zheng, hen_pig, sword), "有势莫能为，曰虽鞭之长，不及马腹；制小不用大，曰割鸡之小，焉用牛刀。",
@@ -1572,7 +1579,7 @@ BANDS[150] = ("苛政猛于虎", "卷四", "课·鸟兽", [
      quad(coins, crane, patched_child, horse), "腰缠十万贯，骑鹤上扬州，谓仙人而兼富贵；盲人骑瞎马，夜半临深池，是险语之逼人闻。"),
 ])
 
-BANDS[151] = ("黔驴之技", "卷四", "课·鸟兽", [
+BANDS[152] = ("黔驴之技", "卷四", "课·鸟兽", [
     (quad(lambda dr,bx: beast(dr,bx,(150,142,130)), rabbit, w_two_insects, w_ant_bees), "黔驴之技，技止此耳；鼯鼠之技，技亦穷乎。",
      quad(fish, cloud, dog_sit, coins), "强兼并者曰鲸吞，为小贼者曰狗盗。"),
     (quad(tiger, lambda dr,bx: beast(dr,bx,(196,176,146)), crane, bird), "养恶人如养虎，当饱其肉，不饱则噬；养恶人如养鹰，饥之则附，饱之则飏。",
@@ -1581,7 +1588,7 @@ BANDS[151] = ("黔驴之技", "卷四", "课·鸟兽", [
      quad(hare_fox, cloud, bird, w_grasses), "心惑似狐疑，人喜如雀跃。"),
 ])
 
-BANDS[152] = ("爱屋及乌", "卷四", "课·鸟兽", [
+BANDS[153] = ("爱屋及乌", "卷四", "课·鸟兽", [
     (quad(hut_tower, bird, hen_pig, duck_short), "爱屋及乌，谓因此而惜彼；轻鸡爱鹜，谓舍此而图他。",
      quad(ape, trellis, fish, w_cane_zheng), "唆恶为非，曰教猱升木；受恩不报，曰得鱼忘筌。"),
     (quad(gate, hare_fox, hen_pig, dog_sit), "倚势害人，真似城狐社鼠；空存无用，何殊陶犬瓦鸡。",
@@ -1590,7 +1597,7 @@ BANDS[152] = ("爱屋及乌", "卷四", "课·鸟兽", [
      quad(bird, goose_flock, tiger, sheep), "小人不知君子之心，曰燕雀焉知鸿鹄志；君子不受小人之侮，曰虎豹岂受犬羊欺。"),
 ])
 
-BANDS[153] = ("跖犬吠尧", "卷四", "课·鸟兽", [
+BANDS[154] = ("跖犬吠尧", "卷四", "课·鸟兽", [
     (quad(dog_sit, sun_clear, bird, magpie_nest), "跖犬吠尧，吠非其主；鸠居鹊巢，安享其成。",
      quad(pine, fish, scroll, horse), "缘木求鱼，极言难得；按图索骥，甚言失真。"),
     (quad(tiger, mountain_steep, fish, sun_clear), "恶人借势，曰如虎负嵎；穷人无归，曰如鱼失水。",
@@ -1599,7 +1606,7 @@ BANDS[153] = ("跖犬吠尧", "卷四", "课·鸟兽", [
      quad(tiger, tiger, bow, bird), "卞庄勇能擒两虎，高骈一矢贯双雕。"),
 ])
 
-BANDS[154] = ("辽东之豕", "卷四", "课·鸟兽", [
+BANDS[155] = ("辽东之豕", "卷四", "课·鸟兽", [
     (quad(tiger, armor, dragon, long_robe), "司马懿畏蜀如虎，诸葛亮辅汉如龙。",
      quad(bird, pine, lambda dr,bx: beast(dr,bx,(150,142,130)), stream_curves), "鹪鹩巢林，不过一枝；鼹鼠饮河，不过满腹。"),
     (quad(bird, lambda dr,bx: beast(dr,bx,(150,142,130)), phoenix, dragon), "人弃甚易，曰孤雏腐鼠；文名共抑，曰起凤腾蛟。",
@@ -1608,7 +1615,7 @@ BANDS[154] = ("辽东之豕", "卷四", "课·鸟兽", [
      quad(lambda dr,bx: beast(dr,bx,(150,142,130)), stele, w_two_insects, hut_tower), "妄自称奇，谓之辽东豕；其见甚小，譬如井底蛙。"),
 ])
 
-BANDS[155] = ("鹤立鸡群", "卷四", "课·鸟兽", [
+BANDS[156] = ("鹤立鸡群", "卷四", "课·鸟兽", [
     (quad(ox_plow, patched_child, hen_pig, dog_sit), "父恶子贤，谓是犁牛之子；父谦子拙，谓是豚犬之儿。",
      quad(crane, hen_pig, two_pheasants, bird), "出人群而独异，如鹤立鸡群；非配偶以相从，如雉求牡匹。"),
     (quad(star_crown, lambda dr,bx: beast(dr,bx,(196,176,146)), horse, long_robe), "天上石麟，夸小儿之迈众；人中骐骥，比君子之超凡。",
@@ -1617,7 +1624,7 @@ BANDS[155] = ("鹤立鸡群", "卷四", "课·鸟兽", [
      quad(sheep, tiger, pine, rabbit), "羊质虎皮，讥其有文无实；守株待兔，言其守拙无能。"),
 ])
 
-BANDS[156] = ("虎生翼", "卷四", "课·鸟兽", [
+BANDS[157] = ("虎生翼", "卷四", "课·鸟兽", [
     (quad(tiger, wings_hair, crane, hut_fence), "恶人如虎生翼，势必择人而食；志士如鹰在笼，自是凌霄有志。",
      quad(fish, cart, dragon, cloud), "鲋鱼困涸辙，难待西江水，比人之甚窘；蛟龙得云雨，终非池中物，比人大有为。"),
     (quad(ox_plow, flag, horse, flag), "执牛耳，谓人主盟；附骥尾，望人引带。",
