@@ -1286,3 +1286,27 @@ BANDS[121] = ("翁仲铭旌", "卷三", "课·疾病死丧", [
     (cell(stele, flag), "墓前石人，原名翁仲；柩前功布，今日铭旌。",
      cell(long_robe, scroll), "挽歌始于田横，墓志创于傅奕。"),
 ])
+
+BANDS[122] = ("木本水源", "卷三", "课·疾病死丧", [
+    (cell(stele, hut_tower), "生坟曰寿藏，死墓曰佳城。",
+     cell(stele, cloud), "坟曰夜台，圹曰窀穸。"),
+    (cell(jade_bi, w_grasses), "已葬曰瘗玉，致祭曰束刍。",
+     cell(incense_burner, w_grasses), "春祭曰禴，夏祭曰禘，秋祭曰尝，冬祭曰烝。"),
+    (cell(w_bamboo_leaf_cup, scroll), "饮杯棬而抱痛，母之口泽如存；读父书以增伤，父之手泽未泯。",
+     cell(patched_child, stele), "子羔悲亲而泣血，子夏哭子而丧明。"),
+])
+
+BANDS[123] = ("慎终追远", "卷三", "课·疾病死丧", [
+    (cell(scroll, w_grasses), "王裒哀父之死，门人因废蓼莪诗；王修哭母之亡，邻里遂停桑柘社。",
+     cell(w_grasses, w_sorghum_melon), "树欲静而风不息，子欲养而亲不在，皋鱼增感；与其椎牛而祭墓，不如鸡豚之逮存，曾子兴思。"),
+    (cell(stele, incense_burner), "故为人子者，当思木本水源，须重慎终追远。"),
+])
+
+BANDS[124] = ("才储八斗", "卷四", "课·文事", [
+    (cell(scroll, cart), "多才之士，才储八斗；博学之德，学富五车。",
+     cell(scroll, bamboo_book), "三坟五典，乃三皇五帝之书；八索九丘，是八泽九州之志。"),
+    (cell(scroll, bamboo_book), "书经载上古唐虞三代之事，故曰尚书；易经乃姬周文王周公所系，故曰周易。",
+     cell(scroll, long_robe), "二戴曾删礼记，故曰戴礼；二毛曾注诗经，故曰毛诗。"),
+    (cell(bird, scroll), "孔子作春秋，因获麟而绝笔，故曰麟经。",
+     cell(scroll, sword_sabre), "荣于华衮，乃春秋一字之褒；严于斧铖，乃春秋一字之贬。"),
+])
