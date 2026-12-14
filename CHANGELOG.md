@@ -1,4 +1,10 @@
-## v0.52.0 · 合册（封面、扉页、前言、凡例、全卷 164 课）
+## v0.52.0 · 合册 + APK（封面、扉页、前言、凡例、全卷 164 课）
+
+- 安卓安装包 `daokedao-youxueqionglin-v0.52.0.apk`（27.9 MB，versionCode 520）：零权限、断网可读，包内 164 课＋合册＋双字重宋体子集；**为控体积，包内剥除 110 课的内嵌音轨（在线页与 book.html 音轨不动）**。
+- 图标：纸底＋朱双圈＋墨本字「幼」＋朱印「潤澤」（`scripts/mkicon.py`，5 档＋432 前景）。
+- 交付经五门验收：清单（label 道可道之幼学琼林／launchable＝com.runze.daokedaoyouxueqionglin.MainActivity／dex 无占位符）、签名（runze-release，`ab46bead…`，v1/v2/v3 全 true）、断链、字体、体积与零权限；`zipalign -c 4` 通过。
+- 站点挂 `docs/dl/`（APK＋SHA256SUMS），首页由 `build_site.py` 的 `apk_block()` 自动出下载块。
+
 
 - 新建 `scripts/build_book.py`（承增广同源），出 `book/润泽说 道可道之幼学琼林·通释.md`（母本，674 KB）与 `book/幼学琼林·阅读版.html`（单文件自包含 5.34 MB，164 图 base64 WebP，零外链零脚本），并 `cp` 至 `docs/book.html`。
 - 封面：竖排书名＋左右两列偈语（右列「去稂莠以植嘉禾／沃枝叶不如培根本」先读，左列「竹称君子／松号大夫」后读）＋赭印「蒙」＋底本行。

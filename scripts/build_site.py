@@ -358,7 +358,7 @@ def book_block():
 def apk_block():
     """安卓安装包下载块；包不存在则返回空串（重灌资产时会剥掉标记段）。"""
     import glob, hashlib
-    files = sorted(glob.glob(os.path.join(DOCS, "dl", "daokedao-zengguangxianwen-v*.apk")))
+    files = sorted(glob.glob(os.path.join(DOCS, "dl", "*.apk")), key=os.path.getmtime)
     if not files:
         return ""
     f = files[-1]
