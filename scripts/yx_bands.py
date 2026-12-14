@@ -1229,3 +1229,31 @@ BANDS[115] = ("悬磬儋石", "卷三", "课·贫富", [
     (cell(hut_fence, flame), "家徒壁立，司马相如之贫；扊扅为炊，秦百里奚之苦。",
      cell(patched_child, flame), "鹄形菜色，皆穷民饥饿之形；炊骨爨骸，谓军中乏粮之惨。"),
 ])
+
+BANDS[116] = ("剜肉医疮", "卷三", "课·贫富", [
+    (cell(patched_child, coins), "饿死留君臣之义，伯夷叔齐；资财敌王公之富，陶朱倚顿。",
+     cell(wine_house, coins), "石崇杀妓以侑酒，恃富行凶；何曾一食费万钱，奢侈过甚。"),
+    (cell(silk_reel, w_sorghum_melon), "二月卖新丝，五月粜新谷，真是剜肉医疮；三年耕而有一年之食，九年耕而有三年之食，庶几遇荒有备。",
+     cell(w_grasses, w_sorghum_melon), "贫士之肠习黎苋，富人之口厌膏梁。"),
+    (cell(flame, porridge_pot), "石崇以蜡代薪，王恺以饴沃釜。",
+     cell(porridge_pot, patched_child), "范丹土灶生蛙，破甑生尘；曾子捉襟见肘，纳履决踵，贫不胜言；韦庄数米而饮，称薪而爨，俭有可鄙。"),
+    (cell(w_chant, scroll), "总之饱德之士，不愿膏梁；闻誉之施，奚图文绣。"),
+])
+
+BANDS[117] = ("膏肓无恙", "卷三", "课·疾病死丧", [
+    (cell(sun_clear, stele), "福寿康宁，固人之所同欲；死亡疾病，亦人所不能无。",
+     cell(w_chant, jade_bi), "惟智者能调，达人自玉。"),
+    (cell(guest_bed, w_herb_bath), "问人病曰贵体违和，自谓疾曰偶沾微恙。",
+     cell(cloud, incense_burner), "罹病者，甚为造化小儿所苦；患病者，岂是实沈台骀为灾。"),
+    (cell(curtain_pillow, sun_clear), "病不可为，曰膏肓；平安无事，曰无恙。",
+     cell(w_grasses, fish), "采薪之忧，谦言抱病；河鱼之患，系是腹疾。"),
+])
+
+BANDS[118] = ("属纩易篑", "卷三", "课·疾病死丧", [
+    (cell(w_herb_bath, guest_bed), "可以勿药，喜其病安；厥疾勿瘳，言其病笃。",
+     cell(bird, jade_bi), "疟不病君子，病君子正为疟耳；卜所以决疑，既不疑复何卜哉？谢安梦鸡而疾不起，因太岁之在酉；楚王吞蛭而疾乃痊，因厚德之及人。"),
+    (cell(curtain_pillow, stele), "将属纩，将易篑，皆言人之将死；作古人，登鬼箓，皆言人之已亡。",
+     cell(stele, scroll), "亲死则丁忧，居丧则读礼。"),
+    (cell(guest_bed, stele), "在床谓之尸，在棺谓之柩。",
+     cell(scroll, incense_burner), "报孝书曰讣，慰孝子曰唁。"),
+])
