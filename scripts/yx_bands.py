@@ -24,11 +24,25 @@ from dui_paint import (w_scholar_monk, talisman, pagoda, dust_pot, goose, gourd_
 from dui_paint import hat_robe, tea_wine, phoenix, patched_child, profile, ox_plow, sun_clear, gate,\
     crowd_door, rabbit, sword, rainbow, coins, crane, armor, cricket, w_two_insects, bird, bird_wing, stele, horse
 
+from dui_paint import trellis, pine, magpie_nest, hall_wind, ape, hat, hut_fence, wings_hair, \
+    egg_case, mountain_steep, curtain_pillow, ellipse, bow, two_pheasants, child_loose
+
 # -*- coding: utf-8 -*-
 
 """幼学琼林「六格句图」画具分配：一课三排六格，一格一句（一句内含上下半句）。"""
 
 
+
+
+def quad(a, b, c, d):
+    def f(dr, box):
+        w = (box[2] - box[0]) / 2.0
+        h = (box[3] - box[1]) / 2.0
+        a(dr, (box[0], box[1], box[0] + w, box[1] + h))
+        b(dr, (box[0] + w, box[1], box[2], box[1] + h))
+        c(dr, (box[0], box[1] + h, box[0] + w, box[3]))
+        d(dr, (box[0] + w, box[1] + h, box[2], box[3]))
+    return f
 
 def cell(a, b):
     return duo(a, b, split_gap=0.06)
@@ -1550,14 +1564,65 @@ BANDS[149] = ("杯中蛇影", "卷四", "课·鸟兽", [
 ])
 
 BANDS[150] = ("苛政猛于虎", "卷四", "课·鸟兽", [
-    (cell(crowd_door, tiger), "以十人而制千虎，比言事之难胜；走韩卢而搏蹇兔，喻言敌之易摧。",
-     cell(hound, rabbit), "走韩卢而搏蹇兔，喻言敌之易摧。"),
-    (cell(bird, lambda d,b: bird_wing(d,b,0.7,0.4)), "兄弟如鹡鸰之相亲，夫妇如鸾凤之配偶。",
-     cell(phoenix, crane), "夫妇如鸾凤之配偶。"),
-    (cell(horse, w_cane_zheng), "有势莫能为，曰虽鞭之长，不及马腹；制小不用大，曰割鸡之小，焉用牛刀。",
-     cell(hen_pig, sword), "制小不用大，曰割鸡之小，焉用牛刀。"),
-    (cell(sun_crow, lambda d,b: beast(d,b,(120,110,104))), "鸟食母者曰枭，兽食父者曰獍。",
-     cell(tiger, armor), "苛政猛于虎，壮士气如虹。"),
-    (cell(coins, crane), "腰缠十万贯，骑鹤上扬州，谓仙人而兼富贵；盲人骑瞎马，夜半临深池，是险语之逼人闻。",
-     cell(patched_child, horse), "盲人骑瞎马，夜半临深池，是险语之逼人闻。"),
+    (quad(crowd_door, tiger, hound, rabbit), "以十人而制千虎，比言事之难胜；走韩卢而搏蹇兔，喻言敌之易摧。",
+     quad(bird, lambda dr,bx: bird_wing(dr,bx,0.7,0.35), phoenix, crane), "兄弟如鹡鸰之相亲，夫妇如鸾凤之配偶。"),
+    (quad(horse, w_cane_zheng, hen_pig, sword), "有势莫能为，曰虽鞭之长，不及马腹；制小不用大，曰割鸡之小，焉用牛刀。",
+     quad(sun_crow, lambda dr,bx: beast(dr,bx,(120,110,104)), lambda dr,bx: beast(dr,bx,(120,110,104)), sun_crow), "鸟食母者曰枭，兽食父者曰獍。"),
+    (quad(tiger, stele, armor, rainbow), "苛政猛于虎，壮士气如虹。",
+     quad(coins, crane, patched_child, horse), "腰缠十万贯，骑鹤上扬州，谓仙人而兼富贵；盲人骑瞎马，夜半临深池，是险语之逼人闻。"),
 ])
+
+BANDS[151] = ("黔驴之技", "卷四", "课·鸟兽", [
+    (quad(lambda dr,bx: beast(dr,bx,(150,142,130)), rabbit, w_two_insects, w_ant_bees), "黔驴之技，技止此耳；鼯鼠之技，技亦穷乎。",
+     quad(fish, cloud, dog_sit, coins), "强兼并者曰鲸吞，为小贼者曰狗盗。"),
+    (quad(tiger, lambda dr,bx: beast(dr,bx,(196,176,146)), crane, bird), "养恶人如养虎，当饱其肉，不饱则噬；养恶人如养鹰，饥之则附，饱之则飏。",
+     quad(jade_bi, bird, w_two_insects, porridge_pot), "随珠弹雀，谓得少而失多；投鼠忌器，恐因甲而害乙。"),
+    (quad(w_ant_bees, w_two_insects, w_two_insects, coins), "事多曰猬集，利小曰蝇头。",
+     quad(hare_fox, cloud, bird, w_grasses), "心惑似狐疑，人喜如雀跃。"),
+])
+
+BANDS[152] = ("爱屋及乌", "卷四", "课·鸟兽", [
+    (quad(hut_tower, bird, hen_pig, duck_short), "爱屋及乌，谓因此而惜彼；轻鸡爱鹜，谓舍此而图他。",
+     quad(ape, trellis, fish, w_cane_zheng), "唆恶为非，曰教猱升木；受恩不报，曰得鱼忘筌。"),
+    (quad(gate, hare_fox, hen_pig, dog_sit), "倚势害人，真似城狐社鼠；空存无用，何殊陶犬瓦鸡。",
+     quad(w_two_insects, cart, w_two_insects, cloud), "势弱难敌，谓之螳臂当辙；人生易死，乃曰蜉蝣在世。"),
+    (quad(hen_pig, egg_case, bird, phoenix), "小难制大，如越鸡难伏鹄卵；贱反轻贵，似鸴鸠反笑大鹏。",
+     quad(bird, goose_flock, tiger, sheep), "小人不知君子之心，曰燕雀焉知鸿鹄志；君子不受小人之侮，曰虎豹岂受犬羊欺。"),
+])
+
+BANDS[153] = ("跖犬吠尧", "卷四", "课·鸟兽", [
+    (quad(dog_sit, sun_clear, bird, magpie_nest), "跖犬吠尧，吠非其主；鸠居鹊巢，安享其成。",
+     quad(pine, fish, scroll, horse), "缘木求鱼，极言难得；按图索骥，甚言失真。"),
+    (quad(tiger, mountain_steep, fish, sun_clear), "恶人借势，曰如虎负嵎；穷人无归，曰如鱼失水。",
+     quad(hare_fox, sword, dragon, armor), "九尾狐，讥陈彭年素性谄而又奸；独眼龙，夸李克用一目眇而有勇。"),
+    (quad(deer, horse, stele, sheep), "指鹿为马，秦赵高之欺主；叱石成羊，黄初平之得仙。",
+     quad(tiger, tiger, bow, bird), "卞庄勇能擒两虎，高骈一矢贯双雕。"),
+])
+
+BANDS[154] = ("辽东之豕", "卷四", "课·鸟兽", [
+    (quad(tiger, armor, dragon, long_robe), "司马懿畏蜀如虎，诸葛亮辅汉如龙。",
+     quad(bird, pine, lambda dr,bx: beast(dr,bx,(150,142,130)), stream_curves), "鹪鹩巢林，不过一枝；鼹鼠饮河，不过满腹。"),
+    (quad(bird, lambda dr,bx: beast(dr,bx,(150,142,130)), phoenix, dragon), "人弃甚易，曰孤雏腐鼠；文名共抑，曰起凤腾蛟。",
+     quad(w_two_insects, gate, bird, deer), "为公乎，为私乎，惠帝问虾蟆；欲左左，欲右右，汤德及禽兽。"),
+    (quad(fish, porridge_pot, bird, curtain_pillow), "鱼游于釜中，虽生不久；燕巢于幕上，栖身不安。",
+     quad(lambda dr,bx: beast(dr,bx,(150,142,130)), stele, w_two_insects, hut_tower), "妄自称奇，谓之辽东豕；其见甚小，譬如井底蛙。"),
+])
+
+BANDS[155] = ("鹤立鸡群", "卷四", "课·鸟兽", [
+    (quad(ox_plow, patched_child, hen_pig, dog_sit), "父恶子贤，谓是犁牛之子；父谦子拙，谓是豚犬之儿。",
+     quad(crane, hen_pig, two_pheasants, bird), "出人群而独异，如鹤立鸡群；非配偶以相从，如雉求牡匹。"),
+    (quad(star_crown, lambda dr,bx: beast(dr,bx,(196,176,146)), horse, long_robe), "天上石麟，夸小儿之迈众；人中骐骥，比君子之超凡。",
+     quad(bird, hut_tower, porridge_pot, w_two_insects), "怡堂燕雀，不知后灾；翁里醯鸡，安有广见。"),
+    (quad(horse, long_robe, ape, hat), "马牛襟裾，骂人不识礼仪；沐猴而冠，笑人见不恢宏。",
+     quad(sheep, tiger, pine, rabbit), "羊质虎皮，讥其有文无实；守株待兔，言其守拙无能。"),
+])
+
+BANDS[156] = ("虎生翼", "卷四", "课·鸟兽", [
+    (quad(tiger, wings_hair, crane, hut_fence), "恶人如虎生翼，势必择人而食；志士如鹰在笼，自是凌霄有志。",
+     quad(fish, cart, dragon, cloud), "鲋鱼困涸辙，难待西江水，比人之甚窘；蛟龙得云雨，终非池中物，比人大有为。"),
+    (quad(ox_plow, flag, horse, flag), "执牛耳，谓人主盟；附骥尾，望人引带。",
+     quad(goose_flock, w_grasses, rabbit, hut_fence), "鸿雁哀鸣，比小民之失所；狡兔三窟，诮贪人之巧营。"),
+    (quad(horse, lambda dr,bx: beast(dr,bx,(186,170,150)), dragon, mountain_steep), "风马牛势不相及，常山蛇首尾相应。",
+     quad(w_ant_bees, w_two_insects, tortoise_shell, stele), "百足之虫，死而不僵，以其扶之者众；千岁之龟，死而留甲，因其卜之者灵。"),
+])
+
