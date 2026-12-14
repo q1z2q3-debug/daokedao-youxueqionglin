@@ -1370,7 +1370,7 @@ BANDS[127] = ("文不加点", "卷四", "课·文事", [
 
 BANDS[128] = ("染翰操觚", "卷四", "课·文事", [
     (cell(cloud, hut_tower), "文章浮薄，何殊月露风云；典籍储藏，皆在兰台石室。",
-     cell(flame, scroll), "秦始皇无道，焚书坑儒；唐太完好文，开科取士。"),
+     cell(flame, scroll), "秦始皇无道，焚书坑儒；唐太宗好文，开科取士。"),
     (cell(silk_reel, scroll), "花样不同，乃谓文章之异；燎草塞责，不求辞语之精。",
      cell(long_robe, scroll), "邪说曰异端，又曰左道；读书曰肄业，又曰藏修。"),
     (cell(inkstone, scroll), "作文曰染翰操觚，从师曰执经问难。",
