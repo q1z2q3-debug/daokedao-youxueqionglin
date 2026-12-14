@@ -27,6 +27,12 @@ from dui_paint import hat_robe, tea_wine, phoenix, patched_child, profile, ox_pl
 from dui_paint import trellis, pine, magpie_nest, hall_wind, ape, hat, hut_fence, wings_hair, \
     egg_case, mountain_steep, curtain_pillow, ellipse, bow, two_pheasants, child_loose
 
+from dui_paint import crabapple_bird, peony_butterfly, powder_rouge, shears_hair, celery, \
+    w_bend_willow, autumn_sun, path_flowers, blossom_willow, cassia_branch, chrys, w_herb_bath, \
+    thorn_weed, pine, bamboo, bamboo_rail, trellis, olive_grape, peach_branch, wutong_citrus, \
+    peony_butterfly as peony, w_sorghum_melon, w_grasses, grass_root, lotus, incense_burner, \
+    long_robe, hat_robe, sun_clear, moon_west, rain, snow_door, mountain_layers, flame
+
 # -*- coding: utf-8 -*-
 
 """幼学琼林「六格句图」画具分配：一课三排六格，一格一句（一句内含上下半句）。"""
@@ -1631,5 +1637,65 @@ BANDS[157] = ("虎生翼", "卷四", "课·鸟兽", [
      quad(goose_flock, w_grasses, rabbit, hut_fence), "鸿雁哀鸣，比小民之失所；狡兔三窟，诮贪人之巧营。"),
     (quad(horse, lambda dr,bx: beast(dr,bx,(186,170,150)), dragon, mountain_steep), "风马牛势不相及，常山蛇首尾相应。",
      quad(w_ant_bees, w_two_insects, tortoise_shell, stele), "百足之虫，死而不僵，以其扶之者众；千岁之龟，死而留甲，因其卜之者灵。"),
+])
+
+BANDS[158] = ("鸡口牛后", "卷四", "课·鸟兽", [
+    (quad(hen_pig, lambda dr,bx: beast(dr,bx,(186,170,150)), bird, wings_hair), "大丈夫宁为鸡口，毋为牛后；士君子岂甘雌伏，定要雄飞。",
+     quad(horse, cart, lambda dr,bx: beast(dr,bx,(186,170,150)), w_grasses), "毋局促如辕下驹，毋委靡如牛马走。"),
+    (quad(ape, lambda dr,bx: beast(dr,bx,(150,142,130)), peacock, bird), "猩猩能言，不离走兽；鹦鹉能言，不离飞鸟。",
+     quad(stele, w_two_insects, ape, bird), "人惟有礼，庶可免相鼠之刺；若徒能言，夫何异禽兽之心。"),
+])
+
+BANDS[159] = ("万卉百谷", "卷四", "课·花木", [
+    (quad(w_grasses, blossom, w_sorghum_melon, grass_root), "植物非一，故有万卉之名；谷种甚多，故有百谷之号。",
+     quad(w_sorghum_melon, grass_root, trellis, blossom), "如茨如梁，谓禾稼之蕃；惟夭惟乔，谓草木之茂。"),
+    (quad(lotus, long_robe, crabapple_bird, cloud), "莲乃花中君子，海棠花内神仙。",
+     quad(peony, coins, blossom_willow, jade_bi), "国色天香，乃牡丹之富贵；冰肌玉骨，乃梅萼之清奇。"),
+    (quad(w_grasses, incense_burner, chrys, hat_robe), "兰为王者之香，菊同隐逸之士。",
+     quad(bamboo, long_robe, pine, hat_robe), "竹称君子，松号大夫。"),
+])
+
+BANDS[160] = ("萱草忘忧", "卷四", "课·花木", [
+    (quad(spring_grass, cloud, w_grasses, stele), "萱草可忘忧，屈轶能指佞。",
+     quad(bamboo, bamboo_rail, cassia_branch, blossom), "筼筜，竹之别号；木樨，桂之别名。"),
+    (quad(chrys, sun_clear, pine, bamboo), "明日黄花，过时之物；岁寒松柏，有节之称。",
+     quad(thorn_weed, road_end, pine, trellis), "樗栎乃无用之散材，楩楠胜大用之良木。"),
+    (quad(bamboo_rail, bamboo, w_sorghum_melon, grass_root), "玉版，笋之异号；蹲鸱，芋之别名。",
+     quad(melon_fruit, road_end, chrys, peach_branch), "瓜田李下，事避嫌疑；秋菊春桃，时来尚早。"),
+])
+
+BANDS[161] = ("庾岭之梅", "卷四", "课·花木", [
+    (quad(blossom_willow, sun_clear, w_grasses, moon_west), "南枝先，北枝后，庾岭之梅；朔而生,望而落,尧阶蓂荚。",
+     quad(w_grasses, sun_clear, blossom, autumn_sun), "苾蒭背阴向阳，比僧人之有德；木槿朝开暮落，比荣华之不长。"),
+    (quad(thorn_hairpin, patched_child, w_herb_bath, w_grasses), "芒刺在背，言恐惧不安；薰莸异气，犹贤否有别。",
+     quad(peach_branch, path_flowers, olive_grape, road_end), "桃李不言，下自成蹊；道旁苦李，为人所弃。"),
+    (quad(w_bend_willow, patched_child, w_grasses, grass_root), "老人娶少妇，曰枯杨生稊；国家进多贤，曰拔茅连茹。",
+     quad(willow, autumn_sun, w_sorghum_melon, w_herb_bath), "蒲柳之姿，未秋先槁；姜桂之性，愈老愈辛。"),
+])
+
+BANDS[162] = ("势如破竹", "卷四", "课·花木", [
+    (quad(armor, bamboo, flag, melon_fruit), "王者之兵，势如破竹；七雄之国，地若瓜分。",
+     quad(mountain_steep, w_grasses, stele, thorn_weed), "苻坚望阵，疑草木皆是晋兵；索靖知亡，叹铜驼会在荆棘。"),
+    (quad(trellis, pine, cassia_branch, blossom), "王祜知子必贵，手植三槐；窦钧五子齐荣，人称五桂。",
+     quad(pine, armor, w_herb_bath, sword), "鉏麑触槐，不忍贼民之主；越王尝蓼，必欲复吴之仇。"),
+    (quad(w_grasses, patched_child, thorn_weed, sword), "修母画荻以教子，谁不称贤；廉颇负荆以请罪，善能悔过。",
+     quad(peach_branch, hat_robe, trellis, stele), "弥子瑕常恃宠，将馀桃以啖君；秦商鞅欲行令，使徙木以立信。"),
+])
+
+BANDS[163] = ("二桃杀三士", "卷四", "课·花木", [
+    (quad(olive_grape, coins, shears_hair, stele), "王戎卖李钻核，不胜鄙吝；成王剪桐封弟，因无戏言。",
+     quad(peach_branch, sword, lotus, powder_rouge), "齐景公以二桃杀三士，杨再思谓莲花似六郎。"),
+    (quad(w_sorghum_melon, sun_clear, olive_grape, porridge_pot), "倒啖蔗，渐入佳境；蒸哀梨，大失本真。",
+     quad(porridge_pot, flame, bamboo, bamboo_rail), "煮豆燃萁，比兄残弟；砍竹遮笋，弃旧怜新。"),
+    (quad(wutong_citrus, cart, cassia_branch, moon_west), "元素致江陵之柑，吴刚伐月中之桂。",
+     quad(coins, w_sorghum_melon, w_grasses, celery), "捐资济贫，当效尧夫之助麦；以物申敬，聊效野人之献芹。"),
+])
+
+BANDS[164] = ("冒雨剪韭", "卷四", "课·花木", [
+    (quad(celery, rain, blossom, snow_door), "冒雨剪韭，郭林宗款友情殷；踏雪寻梅，孟浩然自娱兴雅。",
+     quad(sun_clear, trellis, bamboo, w_grasses), "商太戊能修德，详桑自死；寇莱公有深仁，枯竹复生。"),
+    (quad(peach_branch, moon_west, pine, mountain_layers), "王母蟠桃，三千年开花，三千年结子，故人借以祝寿诞；上古大椿，八千岁为春，八千岁为秋，故人托以比严君。",
+     quad(thorn_weed, w_sorghum_melon, w_grasses, grass_root), "去稂莠正以植嘉禾，沃枝叶不如培根本。"),
+    (quad(thorn_weed, road_end, w_grasses, sun_clear), "世路之蓁芜当剔，人心之茅塞须开。",),
 ])
 
