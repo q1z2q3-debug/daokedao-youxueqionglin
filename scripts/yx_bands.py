@@ -1337,3 +1337,28 @@ BANDS[127] = ("文不加点", "卷四", "课·文事", [
     (cell(silk_reel, scroll), "袜线之才，自谦才短；记问之学，自愧学肤。",
      cell(long_robe, cart), "裁诗曰推敲，旷学曰作辍。"),
 ])
+
+BANDS[128] = ("染翰操觚", "卷四", "课·文事", [
+    (cell(cloud, hut_tower), "文章浮薄，何殊月露风云；典籍储藏，皆在兰台石室。",
+     cell(flame, scroll), "秦始皇无道，焚书坑儒；唐太完好文，开科取士。"),
+    (cell(silk_reel, scroll), "花样不同，乃谓文章之异；燎草塞责，不求辞语之精。",
+     cell(long_robe, scroll), "邪说曰异端，又曰左道；读书曰肄业，又曰藏修。"),
+    (cell(inkstone, scroll), "作文曰染翰操觚，从师曰执经问难。",
+     cell(scroll, hut_tower), "求作文，曰乞挥如椽笔；羡高文，曰才是大方家。"),
+])
+
+BANDS[129] = ("洛阳纸贵", "卷四", "课·文事", [
+    (cell(scroll, jade_bi), "竞尚佳章，曰洛阳纸贵；不嫌问难，曰明镜不疲。",
+     cell(bamboo_book, scroll), "称人书架曰邺架，称人嗜学曰书淫。"),
+    (cell(patched_child, scroll), "白居易生七月，便识之无二字；唐李贺才七岁，作高轩过一篇。",
+     cell(scroll, stele), "开卷有益，宋太宗之要语；不学无术，汉霍光之为人。"),
+    (cell(flame, scroll), "汉刘向校书于天禄，太乙燃藜；赵匡胤代位于后周，陶谷出诏。",
+     cell(inkstone, bird), "江淹梦笔生花，文思大进；扬雄梦吐白凤，词赋愈奇。"),
+])
+
+BANDS[130] = ("泰山北斗", "卷四", "课·文事", [
+    (cell(w_chant, scroll), "李守素通姓氏之学，敬宗名为人物志；虞世南晰古今之理，太宗号为行秘书。",
+     cell(scroll, w_grasses), "茹古含今，皆言学博；咀英嚼华，总曰文新。"),
+    (cell(hut_tower, jade_bi), "文望尊隆，韩退之若泰山北斗；涵养纯粹，程明道如良玉精金。",
+     cell(jade_bi, cloud), "李白才离，咳唾随风生珠玉；孙绰词丽，诗赋掷地作金声。"),
+])
