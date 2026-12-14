@@ -18,3 +18,9 @@
 - `scripts/`｜底本 `yx_source.py`（33 类 964 句）、抽取 `extract_source.py`、课骨架 `outline.py`、课页数据 `data_*.py`、画具 `dui_paint.py`＋`yx_bands.py`、装配 `build_site.py`
 - `docs/`｜线上站点（Pages 走 `main:/docs`）：课页、`img/` 句图、`fig/` 线谱
 - `配图/`｜1328×1776 六格句图原图；`音频/`｜朗诵音轨
+
+## 合册
+
+- 阅读版（单文件自包含）：`docs/book.html`（在线）｜ `book/幼学琼林·阅读版.html`
+- 母本：`book/润泽说 道可道之幼学琼林·通释.md`
+- 构建：`python3 scripts/build_book.py`（承 `增广贤文` 同源脚本）
