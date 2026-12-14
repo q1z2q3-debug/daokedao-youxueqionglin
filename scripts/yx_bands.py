@@ -1362,3 +1362,57 @@ BANDS[130] = ("泰山北斗", "卷四", "课·文事", [
     (cell(hut_tower, jade_bi), "文望尊隆，韩退之若泰山北斗；涵养纯粹，程明道如良玉精金。",
      cell(jade_bi, cloud), "李白才离，咳唾随风生珠玉；孙绰词丽，诗赋掷地作金声。"),
 ])
+
+BANDS[131] = ("独占鳌头", "卷四", "课·科第", [
+    (cell(w_grasses, hut_tower), "士人入学曰游泮，又曰采芹；士人登科曰释褐，又曰得隽。",
+     cell(scroll, bamboo_book), "宾兴即大比之年，贤书乃试录之号。"),
+    (cell(bird, w_chant), "鹿鸣宴，款文榜之贤；鹰扬宴，待武科之士。",
+     cell(long_robe, w_grasses), "文章入式，有朱衣以点头；经术既明，取青紫如拾芥。"),
+    (cell(cloud, hut_tower), "其家初中，谓之破天荒；士人超拔，谓之出头地。",
+     cell(fish, scroll), "中状元，曰独占鳌头；中解元，曰名魁虎榜。"),
+])
+
+BANDS[132] = ("雁塔题名", "卷四", "课·科第", [
+    (cell(w_chant, scroll), "琼林赐宴，宋太宗之伊始；临轩问策，宋神宗之开端。",
+     cell(long_robe, w_chant), "同榜之人，皆是同年；取中之官，谓之座主。"),
+    (cell(fish, bird), "应试见遗，谓之龙门点额；进士及第，谓之雁塔题名。",
+     cell(bird, scroll), "贺登科，曰荣膺鹗荐；入贡院，曰鏖战棘闱。"),
+    (cell(scroll, w_grasses), "金殿唱名曰传胪，乡会放榜曰撤棘。",
+     cell(cloud, silk_reel), "攀仙桂，步青云，皆言荣发；孙山外，红勒帛，总是无名。"),
+])
+
+BANDS[133] = ("英雄入彀", "卷四", "课·科第", [
+    (cell(bow, w_grasses), "英雄入吾彀，唐太宗喜得佳士；桃李属春官，刘禹锡贺得门生。",
+     cell(w_grasses, long_robe), "薪，采也，槱，积也，美文王作人之诗，故考士谓之薪槱之典；汇，类也，征，进也，是连类同进之象，故进贤谓之汇征之途。"),
+    (cell(long_robe, hut_tower), "赚了英雄，慰人下第；傍人门户，怜士无依。"),
+    (cell(flame, stele), "虽然有志者事竟成，伫看荣华之日；成丹者火候到，何惜烹炼之功。"),
+])
+
+BANDS[134] = ("结绳记事", "卷四", "课·制作", [
+    (cell(silk_reel, scroll), "上古结绳记事，苍颉制字代绳。",
+     cell(dragon, scroll), "龙马负图，伏羲因画八卦；洛龟呈瑞，大禹因列九畴。"),
+    (cell(sun_clear, scroll), "历日是神农所为，甲子乃大桡所作。",
+     cell(paixiao, scroll), "算数作于隶首，律吕造自伶伦。"),
+    (cell(armor, cart), "甲胄舟车，系轩辕之创始；权量衡度，亦轩辕之立规。",
+     cell(w_nets, bamboo_book), "伏羲氏造网罟，教佃渔以赡民用；唐太宗造册籍，编里甲以税田粮。"),
+])
+
+BANDS[135] = ("钻木取火", "卷四", "课·制作", [
+    (cell(hoe_man, qin), "兴贸易，制耒耜，皆由炎帝；造琴瑟，教嫁娶，乃是伏羲。",
+     cell(long_robe, silk_reel), "冠冕衣裳，至黄帝而始备；桑麻蚕绩，自元妃而始兴。"),
+    (cell(w_grasses, w_sorghum_melon), "神农尝百草，医药有方；后稷播百谷，粒食攸赖。",
+     cell(flame, hut_tower), "燧人氏钻木取火，烹饪初兴；有巢氏构木为巢，宫室始创。"),
+    (cell(incense_burner, bell), "夏禹欲通神祗，因铸镛钟于郊庙；汉明尊崇佛教，始立寺观于中朝。",
+     cell(cart, jade_bi), "周公作指南车，罗盘是其遗制；钱乐作浑天仪，历家始有所宗。"),
+])
+
+BANDS[136] = ("万里长城", "卷四", "课·制作", [
+    (cell(hut_tower, armor), "育王得疾，因造无量宝塔；秦政防胡，特筑万里长城。",
+     cell(long_robe, w_chant), "叔孙通制立朝仪，魏曹丕秩序官品。"),
+    (cell(qin, scroll), "周公独制礼乐，萧何造立律条。",
+     cell(w_board_brush, scroll), "尧帝作围棋，以教丹朱；武王作象棋，以象战斗。"),
+    (cell(scroll, w_chant), "文章取士，兴于赵宋；应制以诗，起于李唐。",
+     cell(w_chant, bamboo_book), "梨园子弟，乃唐明皇作始；资治通鉴，乃司马光所编。"),
+    (cell(inkstone, bamboo_book), "笔乃蒙恬所造，纸乃蔡伦所为。",
+     cell(long_robe, scroll), "凡今人之利用，皆古圣之前民。"),
+])
