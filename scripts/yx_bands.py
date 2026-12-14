@@ -1257,3 +1257,32 @@ BANDS[118] = ("属纩易篑", "卷三", "课·疾病死丧", [
     (cell(guest_bed, stele), "在床谓之尸，在棺谓之柩。",
      cell(scroll, incense_burner), "报孝书曰讣，慰孝子曰唁。"),
 ])
+
+BANDS[119] = ("寿终正寝", "卷三", "课·疾病死丧", [
+    (cell(long_robe, hut_tower), "往吊曰匍匐，庐墓曰倚庐。",
+     cell(nuan_xi, w_chant), "寝苫枕块，哀父母之在土；节哀顺变，劝孝子之惜身。"),
+    (cell(guest_bed, curtain_pillow), "男子死曰寿终正寝，女人死曰寿终内寝。",
+     cell(scroll, stele), "天子死曰崩，诸侯死曰薨，大夫死曰卒，士人死曰不禄，庶人死曰死，童子死曰殇。"),
+    (cell(stele, scroll), "自谦父死曰孤子，母死曰哀子，父母俱死曰孤哀子；自言父死曰失怙，母死曰失恃，父母俱死曰失怙恃。",
+     cell(long_robe, stele), "父死何谓考，考者成也，已成事业也；母死何谓妣，妣者媲也，克媲父美也。"),
+])
+
+BANDS[120] = ("斩衰齐衰", "卷三", "课·疾病死丧", [
+    (cell(patched_child, stele), "百日内曰泣血，百日外曰稽颡。",
+     cell(incense_burner, stele), "期年曰小祥，两期曰大祥。"),
+    (cell(long_robe, scroll), "不缉曰斩衰，缉之曰齐衰，论丧之有轻重；九月为大功，五月为小功，言服之有等伦。",
+     cell(silk_reel, incense_burner), "三月之服曰缌麻，三年将满曰禫礼。"),
+    (cell(w_cane_zheng, long_robe), "孙承祖服，嫡孙杖期；长子已死，嫡孙承重。",
+     cell(incense_burner, w_cane_zheng), "死者之器曰明器，待以神明之道；孝子之杖曰哀杖，为扶哀痛之躯。"),
+])
+
+from dui_paint import bamboo_rail
+
+BANDS[121] = ("翁仲铭旌", "卷三", "课·疾病死丧", [
+    (cell(bamboo_rail, w_cane_zheng), "父之节在外，故杖取乎竹；母之节在内，故杖取乎桐。",
+     cell(coins, jade_bi), "以财物助丧家，谓之赙；以车马助丧家，谓之赗；以衣殓死者之身，谓之禭；以玉实死者之口，谓之琀。"),
+    (cell(long_robe, cart), "送丧曰执绋，出柩曰驾輀。",
+     cell(stele, w_grasses), "吉地曰牛眠地，筑坟曰马鬣封。"),
+    (cell(stele, flag), "墓前石人，原名翁仲；柩前功布，今日铭旌。",
+     cell(long_robe, scroll), "挽歌始于田横，墓志创于傅奕。"),
+])
